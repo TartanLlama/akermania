@@ -129,6 +129,12 @@ bibliography:
     pages: 13-25
     tags:
       - Chantal Akerman
+      - bilderverbot
+      - Shoah
+      - autobiography
+      - motherhood
+      - exile
+      - postmemory
     films:
       - D'Est
       - La-bas
@@ -180,7 +186,26 @@ bibliography:
       - She makes a connection between *No Home Movie* and *News from Home*: "In [News from Home] Nelly's longing for her far away daughter is rendered on the soundtrack; Chantal reads her mother's letters from Nelly's unseen Brussels apartment as her camera discloses varied images of everyday New York. In her final film, it is Chantal who does most of the talking, either from within Nelly's apartment, or in Skyped conversations and deliberations with her editor over the video image."
       - "[The spaces in No Home Movie] are relatively empty spaces that we know are imbued with meaning. Now it is the mother who is visually embodied, present even as she is disappearing from life."
         - Strangled spaces, dead spaces, haunted spaces
-      - 
+      - She notes the classic observations about the multiple meanings of "No Home Movie":
+        - "a movie about 'No Home', about not having a home, a film about rootlessness."
+        - "also a movie about a place that is not a home."
+        - "also a movie about 'not-home', taht is, about the unrepresentable desire for the absent home."
+      - She quotes the New York Times interview about *No Home Movie*:
+        - "Even if I have a home in Paris and sometimes in New York, whenever I was saying I have to go home, it was going to my mother. And there is 'no home' anymore because she isn't there, and when I came the last time, the home was empty."
+        - TODO: read full article and wite up notes for it
+      - She connects one of the final shots of Akerman tying her shoelaces to her installation *To Walk Beside One's Shoelaces in an Empty Fridge*
+        - This installation focuses on Akerman's grandmother's notebook, which is also present in *Tomorrow We Move*
+        - It "begins a quest that *No Home Movie* can be said to resolve. the installation's probing of Natalia's silence and the first tentative moments of exchange terminating in the conversations that Chantal ultimately has with her mother in her final film."
+        - In it, Chantal gets Natalia to translate the first page from the notebook from Polish
+      - The essay discusses Marianne Lambert's *I Don't Belong Anywhere*, a documentary about Akerman and her work
+        - She situates this in the context of Akerman's quote about her primary concerns being "language, documentary, fiction, Jews, and the Second Commandment"
+        - She quotes Akerman from the documentary: "From the moment there were concentration camps there were things that could not be shown. Unbearable. A real shaking up of our European civilization, and things would never be the same after that. And that's the reason I film this way. There are things that can't be shown."
+          - This quote plays particularly into the Second Commandment/bilderverbot.
+        - Flitterman-Lewis quotes a long passage from the film of Akerman reciting the Chasidic tale, of the way that language, symbols, faith are passed down through generations and still hold their emotional and spiritual value, even if parts of them are lost through the imperfect transmissions
+      - She quotes the eulogy from Delphine Horvilleur that was read at Akerman's funeral:
+        - The child of a survivor. The child born after the catastrophe that we call the Shoah. A dark moment for humanity that she carried within her, everywhere she went. This is how, perhaps, the young girl, and then the young woman, learnt to live with her family,s ghosts, and the ghosts of a lost world [...]. How to speak of the void? How to speak of loss? Or rather, who will speak of it better than Chantal? How to make presence be, in fact, the constant reminder of absence? Chantal chose to respond to this metaphysical question through her filmmaking, through her oeuvre"
+        - This quote is very relevant to the way that postmemory interacts with Akerman as a person, which then flows into her films. It also touches on the Second Commandment and how Akerman's way of not showing can actually become a potent way of showing.
+        - TODO see if I can find a full reproduction of this
 
 
   - title: Moeder, Maman, Mom
@@ -189,6 +214,30 @@ bibliography:
     pages: 26-40
     tags:
       - Chantal Akerman
+      - motherhood
+      - Shoah
+      - postmemorial objects
+    notes: |
+      - "The past is irretrievable, but writing can provoke the bruising - give life's blood to the afterlives of those we mourn, including History herself"
+        - A really powerful quote that echoes the way that Akerman's work differs from Proust's (as I understand it): Akerman's past is not regained, but "irretrievable". It's presence in her art does not redeem it, it "provokes the bruising"
+      - Mavor references the diary of Anne Frank, and the way that Frank interacted with the different terms for "mum" in Dutch (Mams/Mum, Mansa/Mumsie, Mans/Mums)
+      - She references then Akerman's grandmother's diary, present in *To Walk Beside One's Shoelaces in an Empty Fridge* (and also in *Tomorrow We Move*, but she doesn't note this)
+        - She refers to this journal as "a mouthpiece to speak the unspeakable: Nelly's experiences at Auschwitz" (unspeakable both because Nelly would not speak about them, and because of how horrifying they are)
+      - The third diary she speaks of is one of her own mother
+        - She contrasts her own experiences of daughterhood with Akerman's in a way that is interesting to read, but I don't feel noting it captures much to draw upon
+      - She continually takes some very beautiful pieces of writing on bruises from writers like Duras
+        - Bruises are a common thread that weaves through this essay in a way I find quite striking
+      - Sidonie (Chantal's Grandmother), Nelly, Chantal, and Sylviane (Chantal's sister) have all written in the diary at one point or another
+        - A generational object of mothers, daughters, trauma, memory, a true postmemorial object
+      - She references *In Search for Lost Time*, comparing her experience of hearing her mother's voice in an audio recording as if hearing her for the first time, like Marcel hearing his grandmother's voice on the phone for the first time:
+        - "It is she, it is her voice that is speaking, that is there. But how far away it is"
+      - She references the concept of "desire for desire" in Adam Philips' book *On Kissing, Tickling and Being Bored: Psychoanalytic Essays on the Unexamined Life
+        - TODO see if I can find this and if it's worth reading
+      - She reproduces Louise Bourgeois' painting *Femme Maison*, which shows a woman's body attached to a little house, like a turtle shell. This recalls Chantal describing her mother as her home.
+      - "Nelly was sacrificed as a Jew during the war and as a woman-wife-mother in the post-war culture of 1950s middle-class life"                 
+      - I really love this essay, it does a great job at mixing insights about Akerman's work, personal stories, Anne Frank, all in a way that makes something cohesive
+
+
   - title: 'Smokescreens: Notes on Cigarettes in Chantal Akerman'
     author: Blackhurst, Alice
     in: afterlives
@@ -407,7 +456,6 @@ bibliography:
       - identity
       - autobiography
       - motherhood
-      - daughterhood
       - New York
       - architecture
       - urban space
@@ -705,12 +753,12 @@ tag_groups:
       - memory
       - desire
       - motherhood
-      - daughterhood
       - New York
       - architecture
       - urban space
       - exile
       - diaspora
+      - Shoah
   - name: Concepts & theory
     tags:
       - respectful distance
@@ -730,6 +778,7 @@ tag_groups:
       - scopophilia
       - structuralism
       - fact/fiction
+      - bilderverbot
   - name: Form
     tags:
       - interview
