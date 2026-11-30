@@ -1,62 +1,105 @@
 films:
-  - title: Saute ma ville
+  - title: "Bruxelles: À la Foire du Midi"
+    year: 1967
+  - title: "Bruxelles: La soeur et la mère de Marilyn"
+    year: 1967
+  - title: "Knokke: Une petite fiction"
+    year: 1967
+  - title: "Knokke: Une petite fiction 2"
+    year: 1967
+  - title: "Saute ma ville"
     year: 1968
-    tags: []
-    notes: ""
-  - title: The Beloved Child, or I Play at Being a Married Woman
+  - title: "The Beloved Child, or I Play at Being a Married Woman"
     year: 1971
-    tags: []
-    notes: ""
-  - title: Hotel Monterey
+  - title: "La chambre"
+    year: 1972
+  - title: "Hanging Out Yonkers"
     year: 1973
-    tags: []
-    notes: ""
-  - title: Je, tu, il, elle
+  - title: "Le 15/8"
+    year: 1973
+  - title: "Hotel Monterey"
+    year: 1973
+  - title: Je Tu Il Elle
     year: 1974
-    tags: []
-    notes: ""
-  - title: Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles
+  - title: "Jeanne Dielman, 23, quai de commerce, 1080 Bruxelles"
     year: 1975
-    tags: []
-    notes: ""
-  - title: News from Home
+  - title: News From Home
     year: 1976
-    tags: []
-    notes: ""
-  - title: Les rendez-vous d'Anna
+  - title: "Les rendez-vous d'Anna"
     year: 1978
-    tags: []
-    notes: ""
-  - title: Dis-moi
+  - title: "Dis-moi"
     year: 1980
-    tags: []
-    notes: ""
-  - title: D'Est
+  - title: Toute une nuit
+    year: 1982
+  - title: The Eighties
+    year: 1983
+  - title: The Man with the Suitcase
+    year: 1983
+  - title: "One Day Pina Asked..."
+    year: 1983
+  - title: The Man with the Suitcase
+    year: 1983
+  - title: The Eighties
+    year: 1983
+  - title: I’m Hungry, I’m Cold
+    year: 1984
+  - title: Family Business
+    year: 1984
+  - title: "Letter from a Filmmaker: Chantal Akerman"
+    year: 1984
+  - title: Golden Eighties
+    year: 1986
+  - title: Portrait of a Lazy Woman
+    year: 1986
+  - title: "Letters Home"
+    year: 1986
+  - title: "Mallet-Stevens Street"
+    year: 1986
+  - title: "The Hammer"
+    year: 1986
+  - title: "American Stories: Food, Family and Philosophy"
+    year: 1989
+  - title: "Three Stanzas on the Name of Sacher"
+    year: 1989
+  - title: "Franz Schubert’s Last Three Piano Sonatas"
+    year: 1989
+  - title: "Night and Day"
+    year: 1991
+  - title: "For Febe Elisabeth Velasquez, El Salvador"
+    year: 1991
+  - title: "From the East"
     year: 1993
-    tags: []
-    notes: ""
-  - title: Portrait of a Young Girl
+  - title: "Moving In"
+    year: 1993
+  - title: "Portrait of a Young Girl at the End of the 60s in Brussels"
     year: 1994
-    tags: []
-    notes: ""
-  - title: La captive
+  - title: "A Couch in New York"
+    year: 1996
+  - title: "Chantal Akerman by Chantal Akerman"
+    year: 1997
+  - title: "The Day When…"
+    year: 1997
+  - title: "South"
+    year: 1999
+  - title: "The Captive"
     year: 2000
-    tags: []
-    notes: ""
-  - title: Tomorrow We Move
+  - title: "From the Other Side"
+    year: 2002
+  - title: "With Sonia Wieder-Atherton"
+    year: 2003
+  - title: "Tomorrow We Move"
     year: 2004
-    tags: []
-    notes: ""
-  - title: La-bas
+  - title: "Down There"
     year: 2006
-    tags: []
-    notes: ""
-  - title: No Home Movie
+  - title: "Nightfall in Shanghai"
+    year: 2007
+  - title: "East with Sonia Wieder-Atherton"
+    year: 2009
+  - title: "Almayer’s Folly"
+    year: 2011
+  - title: "No Home Movie"
     year: 2015
-    tags: 
-      - motherhood
-    notes: ""
-
+  
 bibliography:
   - title: La Captive
     author: Smallwood, Christine
@@ -168,6 +211,7 @@ bibliography:
       - motherhood
       - exile
       - postmemory
+      - interior space
     films:
       - D'Est
       - La-bas
@@ -201,14 +245,14 @@ bibliography:
         - I don't think that's necessarily the case. Of course it strengthens the connection, but Akerman's work had referenced the Shoah in various ways prior to this installation, it has always been on the edges of the text of her films, and of course suffuses the subtext. But even from those edges of text, we can still interpret and engage with the Holocaust's impact on her work meaningfully without the necessity of this particular performance.
         - Golden Eighties came out several years before this installation, and is another example of a work that contains both subtle textual references to the Holocaust and deep engagement with its lingering effects in its construction and the psyches of the characters.
       - She quotes from Schmid's book:
-        - "*"D'Est* is arguably Chantal Akerman's most complex and representative work on time, space and memory. Expanding traditional boundaries of the documentary with her stylized images bordering on fiction and letting echoes of the past haunt her portrait of the present, the director creates a multi-layered work which collapses past, present and future into. a hallucinatory vision; a work replete with memory, but which eschews explicit commemoration and one which, through its haunted images of destitution, warns of humanity's fragility before the vagaries of History"
+        - "*D'Est* is arguably Chantal Akerman's most complex and representative work on time, space and memory. Expanding traditional boundaries of the documentary with her stylized images bordering on fiction and letting echoes of the past haunt her portrait of the present, the director creates a multi-layered work which collapses past, present and future into a hallucinatory vision; a work replete with memory, but which eschews explicit commemoration and one which, through its haunted images of destitution, warns of humanity's fragility before the vagaries of History"
         - I love this quote, especially "collapses past, present and future into a hallucinatory vision", which seems related to some of Walter Benjamin's ideas on history and memory, particularly his notion of the "dialectical image" 
         - This reminds me of the concept of a "lieu de mémoire", which refers to a site that acts as a container of memory, but it is very much in the sense of commemmoration, even state-sanctioned commemoration, which I feel takes some power away from the concept. Schmid's not about avoiding commemoration is a key one, as these landscapes evoke a more full, haunting engagement with memory that is not confined to official narratives.
       - She goes on to discuss Akerman's final installation, *NOW*:
         - She describes it as "the culmination of the injunction against image-idolatry that shaped the final sequence of *Bordering on Fiction* [...], and it finally makes sense as a guiding principle of Akerman's art."
         - "Here the brutalities of the memory of the Shoah [...] are suggested in a refusal of representation as the viewer is made to question the significance of these long travelling shots [...] while Akerman diffuses herself among the perplexing images, present only in the suggestions of authorship and a few whispered lines."
       - She describes *La-bas* as a "'subjective documentary', as much about Akerman's own complex histories as it is about the place that evokes them."
-      - She quotes Dana Gilerman's essay *In Exile: Here, There, and Everywhere", who describes the film as creating "a sense of strangled space"
+      - She quotes Dana Gilerman's essay *In Exile: Here, There, and Everywhere*, who describes the film as creating "a sense of strangled space"
         - This notion of "strangled space" seems a good descriptor for the space in many of her films. As if the space is not just confining the characters, but is also itself constricted. This also contributes to the idea of a character and their environment reciprocally shaping each other.
       - She also quotes Akerman from *La-bas*: "I don't feel like I belong. And that's without real pain, without pride. No, I'm just disconnected. From parctically everything. I have a few anchors. And sometimes I let them go or they let me go and I drift. That's most of the time. Sometimes I hang on. Far a few days, minutes, seconsd. Then I let go again."
         - Such a deeply sad and poignant quote
@@ -222,7 +266,7 @@ bibliography:
       - She notes the classic observations about the multiple meanings of "No Home Movie":
         - "a movie about 'No Home', about not having a home, a film about rootlessness."
         - "also a movie about a place that is not a home."
-        - "also a movie about 'not-home', taht is, about the unrepresentable desire for the absent home."
+        - "also a movie about 'not-home', that is, about the unrepresentable desire for the absent home."
       - She quotes the New York Times interview about *No Home Movie*:
         - "Even if I have a home in Paris and sometimes in New York, whenever I was saying I have to go home, it was going to my mother. And there is 'no home' anymore because she isn't there, and when I came the last time, the home was empty."
       - She connects one of the final shots of Akerman tying her shoelaces to her installation *To Walk Beside One's Shoelaces in an Empty Fridge*
@@ -235,7 +279,7 @@ bibliography:
           - This quote plays particularly into the Second Commandment/bilderverbot.
         - Flitterman-Lewis quotes a long passage from the film of Akerman reciting the Chasidic tale, of the way that language, symbols, faith are passed down through generations and still hold their emotional and spiritual value, even if parts of them are lost through the imperfect transmissions
       - She quotes the eulogy from Delphine Horvilleur that was read at Akerman's funeral:
-        - The child of a survivor. The child born after the catastrophe that we call the Shoah. A dark moment for humanity that she carried within her, everywhere she went. This is how, perhaps, the young girl, and then the young woman, learnt to live with her family,s ghosts, and the ghosts of a lost world [...]. How to speak of the void? How to speak of loss? Or rather, who will speak of it better than Chantal? How to make presence be, in fact, the constant reminder of absence? Chantal chose to respond to this metaphysical question through her filmmaking, through her oeuvre"
+        - The child of a survivor. The child born after the catastrophe that we call the Shoah. A dark moment for humanity that she carried within her, everywhere she went. This is how, perhaps, the young girl, and then the young woman, learnt to live with her family's ghosts, and the ghosts of a lost world [...]. How to speak of the void? How to speak of loss? Or rather, who will speak of it better than Chantal? How to make presence be, in fact, the constant reminder of absence? Chantal chose to respond to this metaphysical question through her filmmaking, through her oeuvre"
         - This quote is very relevant to the way that postmemory interacts with Akerman as a person, which then flows into her films. It also touches on the Second Commandment and how Akerman's way of not showing can actually become a potent way of showing.
 
 
