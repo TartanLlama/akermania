@@ -121,18 +121,18 @@ function formatBriefReference(item, refLookup) {
     return parts.join(' ');
 }
 
-function generateThemesHtml(themes) {
-    if (!themes || !themes.length) return '';
+function generateGlossaryHtml(glossary) {
+    if (!glossary || !glossary.length) return '';
 
     return `
-      <div id="themes">
-        ${themes.map((theme) => {
-        const notesHtml = theme.notes ? marked.parse(theme.notes) : '';
+      <div id="glossary">
+        ${glossary.map((entry) => {
+        const notesHtml = entry.notes ? marked.parse(entry.notes) : '';
 
         return `
-              <article class="theme-card">
-                <h3>${escapeHtml(theme.name)}</h3>
-                <p>${escapeHtml(theme.definition || '')}</p>
+              <article class="glossary-card">
+                <h3>${escapeHtml(entry.name)}</h3>
+                <p>${escapeHtml(entry.definition || '')}</p>
                 ${notesHtml}
               </article>
             `;
@@ -280,8 +280,8 @@ try {
           ${Array.from(films).map(film => `<button type="button" class="film" data-film="${escapeHtml(film)}">${escapeHtml(film)}</button>`).join('\n')}
         </div>
     `;
-    const themes = notes.themes_and_concepts;
-    const themesHtml = generateThemesHtml(themes);
+    const glossary = notes.glossary;
+    const glossaryHtml = generateGlossaryHtml(glossary);
     const bibliographyHtml = generateBibliographyHtml(bibliography, refLookup);
     const filmographyHtml = generateFilmographyHtml(notes.films);
     const toReadListHtml = generateToReadListHtml(toReadList);
@@ -298,8 +298,8 @@ try {
     const generated = template
         .replace('{{tags}}', tagHtml)
         .replace('{{films}}', filmHtml)
-        .replace('{{themes}}', themesHtml)
-        .replace('{{concepts_count}}', `${themes.length} ${themes.length === 1 ? 'entry' : 'entries'}`)
+        .replace('{{glossary}}', glossaryHtml)
+        .replace('{{glossary_count}}', `${glossary.length} ${glossary.length === 1 ? 'entry' : 'entries'}`)
         .replace('{{filmography}}', filmographyHtml)
         .replace('{{filmography_count}}', `${notes.films.length} ${notes.films.length === 1 ? 'film' : 'films'}`)
         .replace('{{to_read_list}}', toReadListHtml)

@@ -59,7 +59,7 @@
             <div class="content">
                 <div class="section-tabs" role="tablist" aria-label="Sections" hidden>
                     <button id="bibliography-tab" type="button" role="tab" aria-controls="bibliography" aria-selected="true">Bibliography</button>
-                    <button id="concepts-tab" type="button" role="tab" aria-controls="themes-section" aria-selected="false" tabindex="-1">Concepts</button>
+                    <button id="glossary-tab" type="button" role="tab" aria-controls="glossary-section" aria-selected="false" tabindex="-1">Glossary</button>
                     <button id="films-tab" type="button" role="tab" aria-controls="filmography" aria-selected="false" tabindex="-1">Films</button>
                     <button id="to-read-list-tab" type="button" role="tab" aria-controls="to-read-list" aria-selected="false" tabindex="-1">To Read</button>
                 </div>
@@ -68,10 +68,10 @@
                     <div id="results-count" class="section-count" aria-live="polite"></div>
                     {{bibliography}}
                 </div>
-                <div id="themes-section" role="tabpanel" aria-labelledby="concepts-tab" tabindex="0">
-                    <h2>Themes &amp; Concepts</h2>
-                    <div class="section-count">{{concepts_count}}</div>
-                    {{themes}}
+                <div id="glossary-section" role="tabpanel" aria-labelledby="glossary-tab" tabindex="0">
+                    <h2>Glossary</h2>
+                    <div class="section-count">{{glossary_count}}</div>
+                    {{glossary}}
                 </div>
                 <div id="filmography" role="tabpanel" aria-labelledby="films-tab" tabindex="0">
                     <h2>Films</h2>
