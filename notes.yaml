@@ -934,10 +934,17 @@ to_read_list:
     year: 1994
     publisher: Beacon Press
   - title: Thinking Cinema with Proust
-    author: Ffrench, Patrick
+    author: ffrench, Patrick
     year: 2020
     publisher: Legenda
   - title: Blanchot and the Moving Image
     author: Watt, Calum
     year: 2017
     publisher: Legenda
+  - title: "Chantal Akerman: An Experience of Immersion and Duration"
+    author: Blackhurst, Alice
+    in:
+      title: Luxury, Sensation and the Moving Image
+      year: 2021
+      publisher: Legenda
+    pages: 15-54
