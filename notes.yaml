@@ -320,6 +320,20 @@ bibliography:
     pages: 41-53
     tags:
       - Chantal Akerman
+      - corporeal cinema
+    films:
+      - Portrait of a Lazy Woman
+    notes: |
+      - Blackhurst argues that the usage of cigarettes in Akerman's films "mobilizes perennial Akerman questions of embodied experience --- or of how to confront the temporality and spatiality of existing as a body in the world --- alongside other, less theorized concerns."
+      - "A recurrent thematisation of smoking --- and specifically, of women smaking --- I argue, hazes Akerman's persistent labeling as a minimalist formalist, and, via questions of gratuitousness, time-wasting, and feckless indulgence that smoking unfolds, opens space to conceive her as a sensualist, or as someone who invests cinematic time in the afterlives of gestural desire."
+        - "hazes" is a word well-chosen here
+        - I totally buy the core thesis of the essay just from this quote
+        - I think it also runs up against the idea of corporeal cinema, feeling the film in your body
+      - She notes the "liminality" of cigarettes, which parallels Akerman's fascination with liminality in space
+      - "to smoke a cigarette [...] both functions as an indexing of time [...] but also as a means of circumventing it"
+      - She references Mary Ann Doane's book *The Emergence of Cinematic Time: Modernity, Contingency, the Archive*:
+        - TODO
+
   - title: "Ageless: Akerman's Avatars"
     author: Chamarette, Jenny
     in: afterlives
@@ -855,6 +869,7 @@ tag_groups:
       - structuralism
       - fact/fiction
       - bilderverbot
+      - corporeal cinema
   - name: Form
     tags:
       - interview
@@ -921,6 +936,10 @@ glossary:
 
 
 to_read_list:
+  - title: "The Emergence of Cinematic Time: Modernity, Contingency, the Archive"
+    author: Doane, Mary Ann
+    year: 2002
+    publisher: Harvard University Press
   - title: "Powers of Horror: An Essay of Abjection"
     author: Kristeva, Julia
     year: 1982
