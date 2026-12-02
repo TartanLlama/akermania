@@ -141,6 +141,17 @@ function generateThemesHtml(themes) {
     `;
 }
 
+function generateToReadListHtml(reading_list, refLookup) {
+    return reading_list.map((item) => {
+        return `
+            <article class="entry">
+                <h3 class="title">${escapeHtml(item.title)}</h3>
+                <p class="citation">${formatBriefReference(item, refLookup)}</p>
+            </article>
+        `;
+    }).join('\n');
+}
+
 function generateFilmographyHtml(films) {
     if (!Array.isArray(films)) throw new Error('films must be a list');
 
@@ -226,11 +237,14 @@ try {
         }
         bibliography.push(item);
     }
-    bibliography.sort((a, b) => {
+    const sorter = (a, b) => {
         const titleA = a.title.toLowerCase();
         const titleB = b.title.toLowerCase();
         return titleA.localeCompare(titleB);
-    });
+    };
+    bibliography.sort(sorter);
+    const toReadList = [...notes.to_read_list];
+    toReadList.sort(sorter);
 
     console.log('Unique tags:', Array.from(tags));
     console.log('Unique films:', Array.from(films));
@@ -270,6 +284,7 @@ try {
     const themesHtml = generateThemesHtml(themes);
     const bibliographyHtml = generateBibliographyHtml(bibliography, refLookup);
     const filmographyHtml = generateFilmographyHtml(notes.films);
+    const toReadListHtml = generateToReadListHtml(toReadList);
 
     fs.mkdirSync('dist', { recursive: true });
     fs.mkdirSync('dist/images', { recursive: true });
@@ -287,6 +302,8 @@ try {
         .replace('{{concepts_count}}', `${themes.length} ${themes.length === 1 ? 'entry' : 'entries'}`)
         .replace('{{filmography}}', filmographyHtml)
         .replace('{{filmography_count}}', `${notes.films.length} ${notes.films.length === 1 ? 'film' : 'films'}`)
+        .replace('{{to_read_list}}', toReadListHtml)
+        .replace('{{to_read_list_count}}', `${notes.to_read_list.length} ${notes.to_read_list.length === 1 ? 'entry' : 'entries'}`)
         .replace('{{bibliography}}', bibliographyHtml);
 
     const formatted = await format(generated, { parser: 'html' });

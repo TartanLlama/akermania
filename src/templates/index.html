@@ -61,6 +61,7 @@
                     <button id="bibliography-tab" type="button" role="tab" aria-controls="bibliography" aria-selected="true">Bibliography</button>
                     <button id="concepts-tab" type="button" role="tab" aria-controls="themes-section" aria-selected="false" tabindex="-1">Concepts</button>
                     <button id="films-tab" type="button" role="tab" aria-controls="filmography" aria-selected="false" tabindex="-1">Films</button>
+                    <button id="to-read-list-tab" type="button" role="tab" aria-controls="to-read-list" aria-selected="false" tabindex="-1">To-Read List</button>
                 </div>
                 <div id="bibliography" role="tabpanel" aria-labelledby="bibliography-tab" tabindex="0">
                     <h2>Bibliography</h2>
@@ -76,6 +77,11 @@
                     <h2>Films</h2>
                     <div class="section-count">{{filmography_count}}</div>
                     {{filmography}}
+                </div>
+                <div id="to-read-list" role="tabpanel" aria-labelledby="to-read-list-tab" tabindex="0">
+                    <h2>To-Read List</h2>
+                    <div class="section-count">{{to_read_list_count}}</div>
+                    {{to_read_list}}
                 </div>
             </div>
         </div>
