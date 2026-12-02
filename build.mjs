@@ -2,6 +2,7 @@ import { load } from 'js-yaml'
 import fs from 'fs'
 import { marked } from 'marked'
 import { format } from 'prettier'
+import { version } from 'punycode';
 
 function escapeHtml(value) {
     return String(value)
@@ -98,7 +99,7 @@ function formatBriefReference(item, refLookup) {
     }
 
     if (item.year) {
-        parts.push(`(${escapeHtml(item.year)})`);
+        parts.push(`(${escapeHtml(item.year)}).`);
     }
 
     if (editorText) {
@@ -281,6 +282,9 @@ try {
         </div>
     `;
     const glossary = notes.glossary;
+    glossary.sort((a, b) => {
+        return a.name.toLowerCase().localeCompare(b.name.toLowerCase());
+    });
     const glossaryHtml = generateGlossaryHtml(glossary);
     const bibliographyHtml = generateBibliographyHtml(bibliography, refLookup);
     const filmographyHtml = generateFilmographyHtml(notes.films);

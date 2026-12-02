@@ -250,7 +250,8 @@ figcaption {
     padding-right: 5px;
 }
 
-#bibliography h3 {
+#bibliography h3,
+#to-read-list h3 {
     margin-bottom: 0;
 }
 
