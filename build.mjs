@@ -185,7 +185,7 @@ function generateBibliographyHtml(bibliography, refLookup) {
     return bibliography.map((item) => {
         const entryNotes = resolveEntryNotes(item);
         const notesHtml = entryNotes
-            ? `<details class="notes-panel">
+            ? `<details class="notes-panel" open>
                 <summary>Notes</summary>
                 <div class="notes">${marked.parse(entryNotes)}</div>
               </details>`
