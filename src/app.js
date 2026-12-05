@@ -304,9 +304,28 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('resize', setAnchorOffset);
     setAnchorOffset();
 
-    // Re-scroll to any linked bibliography entry once the tabs have settled the layout
-    if (location.hash) {
-        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-        if (target && target.closest('#bibliography')) target.scrollIntoView();
+    // Anchor links can point into a hidden tabpanel (e.g. glossary notes
+    // linking to bibliography entries), so reveal the right section first.
+    function revealHashTarget(hash, scroll) {
+        if (!hash) return;
+        const target = document.getElementById(decodeURIComponent(hash.replace(/^#/, '')));
+        if (!target) return;
+        const panel = target.closest('[role="tabpanel"]');
+        if (panel) {
+            const tab = sectionTabs.find(tab => tab.getAttribute('aria-controls') === panel.id);
+            if (tab) selectSection(tab);
+        }
+        if (scroll) target.scrollIntoView();
     }
+
+    // On clicks, just unhide the panel; the browser then handles the hash
+    // update and scrolling
+    document.addEventListener('click', event => {
+        const anchor = event.target.closest('a[href^="#"]');
+        if (anchor) revealHashTarget(anchor.getAttribute('href'), false);
+    });
+    window.addEventListener('hashchange', () => revealHashTarget(location.hash, true));
+
+    // Re-scroll to any linked entry once the tabs have settled the layout
+    revealHashTarget(location.hash, true);
 });

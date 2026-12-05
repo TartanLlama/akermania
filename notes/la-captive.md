@@ -60,7 +60,7 @@
   - She notes that Proust doesn't depict Albertine as doomed in quite the same way, and that she is free to leave 
 - "On the one hand, Simon and Ariane's relationship is pathological; on the other, it is a beautiful fantasy about true domestic harmony. All I want is for the people I live with to sleep when I tell them to sleep. To close their eyes and not open them until I say so."
   - This touches on the relationship between fantasy and control, how the projection of a fantasy can be a way of controlling the world or people around us
-  - Even if a fantasy is "beautiful", it can still be oppressive
+  - **Even if a fantasy is "beautiful", it can still be oppressive**
 - Smallwood highlights that Ariane finds pleasure in the sleep-humping that Simon does
   - This is important: several accounts of the film I have read suggest that Ariane is a pure victim to these acts, but I think Smallwood is correct in pointing out the reciprocity at play, and the fact that Ariane is extracting her own value out of what appears to be an act of exploitation and even violence
 - "because Ariane is asleep, she is both easy to possess and can never be entirely possessed"
@@ -172,7 +172,7 @@
   - Akerman clearly identifies more with Ariane, who says (and this is quoted later in the next chapter):
     - "I love you because there's a part of you I don't know. I imagine you've this world I cannot enter. It intrigues me. That it's closed to me only pleases me."
 - "Life with Albertine brings Marcel boredom and pain. We never see Simon bored. This must be because of the secret, the singular something that only Testud knows about Ariane. [...] It's all stupid and hopeless, because without Ariane's secret [...] Simon would lose all interest."
-  - Ariane is not the object of desire, she is the object-cause of desire
+  - **Ariane is not the object of desire, she is the object-cause of desire**
   - If Simon totally obtained her, the *agalma* would vanish and his desire would simply pick a new target, or rather, his desire would be produced by some other object
 - She quotes Anne Carson's poem "The Albertine Workout":
   - "There are four ways Albertine is able to avoid becoming entirely possessable [...]: by sleeping, by lying, by being a lesbian, or by being dead."
@@ -206,7 +206,7 @@
   - I think yes and no: to me, the core of the film is not just that "Simon is actually the captive", but that it forces us to wrestle with the ways in which the two of them interact with the concept of captivity
 - "The first year I was writing this essay I thought that the viewer could never know whether Ariane went into the ocean intending to die or not - that the ending was designed to put the viewer in the same paranoid position as Simon, to give us the feeling of wanting and being unable to know the truth. But I don't think that anymore. Now I think that Ariane isn't trying to die at all; she just wants to get away from Simon. [...] But Akerman won't let her be free any more than she will let Simon be innocent. Akerman may not want to kill Ariane so much as she wants to implicate Simon."
   - I think this is an interesting perspective, but I find myself more closely aligned with Smallwood's earlier interpretation
-  - I think the first interpretation runs more in tandem with the themes of the film, and that it implicates our own desires as viewers with those of Simon, and makes us question how we project our desires onto art, as well as elsewhere in our lives
+  - I think the first interpretation runs more in tandem with the themes of the film, and that **it implicates our own desires as viewers with those of Simon, and makes us question how we project our desires onto art**, as well as elsewhere in our lives
   - The second feels a bit like making Ariane into a simple plot device through which to explore Simon's actions and psyche, rather than a fully realised character in her own right
   - Of course, Akerman could be doing this in a kind of ironic way, emptying Ariane of her own agency to make a point about Simon's desire and the way that it is projected onto her, but I think that the first interpretation is more in line with Akerman's general approach to characterisation and interiority.
   - Maybe in a year I too will align with Smallwood's second version
