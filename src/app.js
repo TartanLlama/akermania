@@ -290,4 +290,23 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     selectSection(sectionTabs[0]);
     sectionTabList.hidden = false;
+
+    // The section tabs are sticky, so anchored titles must land just below
+    // them to be fully visible. Track their real height (it changes when the
+    // tabs wrap) and expose it to the scroll-margin-top rule in the CSS.
+    const setAnchorOffset = () => {
+        const height = sectionTabList.getBoundingClientRect().height;
+        document.documentElement.style.setProperty('--anchor-offset', `${height}px`);
+    };
+    if (typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(setAnchorOffset).observe(sectionTabList);
+    }
+    window.addEventListener('resize', setAnchorOffset);
+    setAnchorOffset();
+
+    // Re-scroll to any linked bibliography entry once the tabs have settled the layout
+    if (location.hash) {
+        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target && target.closest('#bibliography')) target.scrollIntoView();
+    }
 });

@@ -255,6 +255,27 @@ figcaption {
     margin-bottom: 0;
 }
 
+.entry .title {
+    scroll-margin-top: var(--anchor-offset, 0px);
+}
+
+.title-anchor {
+    color: inherit;
+    text-decoration: none;
+}
+
+.title-anchor:hover,
+.title-anchor:focus-visible {
+    text-decoration: underline;
+}
+
+.title-anchor:hover::after,
+.title-anchor:focus-visible::after {
+    content: '  #';
+    color: var(--secondary);
+    text-decoration: none;
+}
+
 .bibliography-actions {
     display: flex;
     gap: 0.5rem;

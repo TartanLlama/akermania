@@ -8,7 +8,7 @@
   - I feel like usually anyone who tries to reduce Akerman to a single stylistic or thematic concern is just betraying their lack of familiarity with her work (not the case for Rosenbaum, but I still think it's a reductive statement)
   - He also suggested her cinema be summarised as "the discomfort of bodies in rooms" or "the discomfort of bodies in shots"
   - This is also reductive, but I don't hate it as a verbalisation of certain aspects of her work
-- The housekeeper in La Captive is called Françoise. This is the housekeeper that is so loved in Swann's Way and is very touched by being acknowledged
+- The housekeeper in La Captive is called Françoise. This is the housekeeper that is so loved in [Swann's Way](#in-search-of-lost-time-the-way-by-swanns) and is very touched by being acknowledged
 - Smallwood notes that the workmen in the flat exist to give us the measure of the place, map it out in our head
 
 ### Chapter 2
@@ -45,7 +45,7 @@
 - She also references Alice Blackurst, who says that Akerman's films possess "luxurious contemplation" and "voluptuous capacity for reverie and drift"
   - That sounds very Proustian to me
   - The quote comes from Blackhurst's book "Luxury, Sensation and the Moving Image", which contains a chapter on Akerman titled "Chantal Akerman: An Experience of Immersion and Duration"
-    - I found a review of this book by Marion Schmid (author of an entire book on Akerman and co-editor of Afterlives from the same publisher as Blackhurst's book) that has the following to say:
+    - I found a review of this book by Marion Schmid (author of an entire book on Akerman and co-editor of [Afterlives](#chantal-akerman-afterlives) from the same publisher as Blackhurst's book) that has the following to say:
       - "Blackhurst identifies luxury in the protracted ways in which these films immerse their spectators in a 'thick time and space', affording them more consciously embodied modes of sensing and seeing."
   - I recall reading somewhere that Akerman herself used the word "voluptuous" to describe parts of her work, but I can't find the quote now, perhaps it came to me in a dream
 - Another quote she takes from Blackhurst:
@@ -67,7 +67,7 @@
   - I like how this quote sums up the way that desire functions in this film, how it is tied to the dual senses of desire for possession and possession as impossible.
 - I enjoy the sidebars about the nature of writing, especially during the early days of COVID-19:
   - "When writing has occurred one can never say exactly how it happened; it seems to require some amount of disappearing from the experience itself; writing gets done in the absence of the writer."
-- She discusses how Simon is like *In Search of Lost Time*'s Marcel without the genius; if he would never become the man who would one day create a great work of art
+- She discusses how Simon is like [*In Search of Lost Time*](#in-search-of-lost-time)'s Marcel without the genius; if he would never become the man who would one day create a great work of art
   - "Simon is not transformed or redeemed by art"
 - She discusses a quote from Elstir in *In Search of Lost Time*:
   - "There is no man, however wise, who has not at some period of his youth said things, or lived a life, the memory of which is so unpleasant to him in later life that he would gladly expunge it. And yet he ought not entirely to regret it [...] We do not receive wisdom, we must discover it for ourselves, after a journey through the wilderness which no one else can make for us, which no one can spare us, for our wisdom is the point of view from which we come at last to regard the world."
@@ -166,7 +166,7 @@
 ### Chapter 7
 
 - "A mystery can be solved - by a detective, a lover, or a critic. But according to Akerman, a secret can, or should, never be revealed. The secret of a character - what is happening in her mind and in her heart - is known only to the actor who portrays her, so the actor must act in a way that implies the existence of the secre but does not reveal its content. [...]. There must be something that the viewer can't have. That something is what captivates them, holds them captive."
-  - This, she exegetes from her interview "Getting Ready for the Golden Eighties: A Conversation with Chantal Akerman", which I quote elsewhere in my notes, particularly this piece:
+  - This, she exegetes from her interview ["Getting Ready for the Golden Eighties: A Conversation with Chantal Akerman"](#getting-ready-for-the-golden-eighties-a-conversation-with-chantal-akerman), which I quote elsewhere in my notes, particularly this piece:
     - "People were a little bit angry at me because of the murder at the end of Jeanne Dielman . . . She does it and then she sits for seven minutes. And then you don't understand her. You will never. I hope you never will—that's the strength of the film. You will never know what is happening in her mind and in her heart. I don't know either. It's the secret of Delphine Seyrig, not the character she's playing. It's not Jeanne Dielman's secret, it's Delphine's secret."
   - This really neatly criticises Simon's relationship to interiority, and how he is in direct conflict with Akerman: he seeks to know and control the inner life of others, whereas Akerman insists on the unknowability of her characters' inner lives.
   - Akerman clearly identifies more with Ariane, who says (and this is quoted later in the next chapter):

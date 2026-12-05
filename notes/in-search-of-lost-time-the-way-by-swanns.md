@@ -20,7 +20,7 @@
   - Imagine watching a new film without having seen Boss Baby
 - Marcel's mother reads to him, but elides the love scenes, thus replacing love with a kind of profound mystery
   - This brings to mind Akerman's interactions with Bilderverbot: elision of the image to mystify it
-  - It also reminds me of the way Calum Neill describes Lacan's *objet petit a* as a kind of black hole that cannot be perceived directly, but is only known through its effects on surrounding objects
+  - It also reminds me of the way [Calum Neill](#jacques-lacan-the-basics) describes Lacan's *objet petit a* as a kind of black hole that cannot be perceived directly, but is only known through its effects on surrounding objects
 - The whole Madeleine section is absurdly beautiful, and is also very Akerman-esque:
   - "The past is hidden outside the realm of our intelligence and beyond its reach, in some material object [...] which we do not suspect."
   -  But at the very instant when the mouthful of tea mixed with cake crumbs touched my palate, I quivered, attentive to the extraordinary thing that was happening inside me. A delicious pleasure had invaded me, isolated me, without my having any notion as to its cause. It had immediately rendered the vicissitudes of life unimportant to me, its disasters innocuous, its brevity illusory, acting in the same way that love acts, by filling me with a precious essence: or rather this essence was not merely inside me, it was me."

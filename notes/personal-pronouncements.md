@@ -5,11 +5,11 @@
 - Akerman's self suffuses the film even though she seemingly covers it in a veneer of fiction, and this is achieved through several techniques of artificiality and abstraction that create further links between Akerman the director and Akerman/Julie        
   - "even as the self is disguised by these ruses of language, the body of the author dominates the images"
 - Invokes the psychoanalytic concept of "acting out" (mettre en acte, ageren), indicating "actions taken by a subject in the grip of [their] unconscious wishes and fantasies"
-- The way the essay discusses the alternation between the textual character's voice and the authorial voice reminds me of the way Margulies describes oscillation between literal and figurative registers
+- The way the essay discusses the alternation between the textual character's voice and the authorial voice reminds me of the way [Margulies](#nothing-happens-chantal-akermans-hyperrealist-everyday) describes oscillation between literal and figurative registers
   - "the revelation of her character's unconscious desires is shadowed by the hint of a revelation of an authorial, personal, autobiographical unconscious, as the space between fictive character and authorial voice is alternatively collapsed and expanded in the film's unfolding"
 - "Julie methodically pursues communication in the form of a letter-writing destined always to be rewritten and never to be sent. The only revelation of self she seems capable of committing consists of the merely physical."
   - Or in other words, she is unable to express her interiority through language, and instead expresses it through her body and the space she inhabits
-- Highlights Judith Mayne's assertion that the reading of the film as moving from isolation to "hesitant heterosexuality" to "triumphant lesbianism" is overly simplistic, and that the film denies this by its non-linear structure
+- Highlights [Judith Mayne](#women-at-the-keyhole-feminism-and-womens-cinema)'s assertion that the reading of the film as moving from isolation to "hesitant heterosexuality" to "triumphant lesbianism" is overly simplistic, and that the film denies this by its non-linear structure
   - "the film never seems to address a particular audience, never employs codes meant to offer it a privileged identification; this may account for Mayne's hesitation in calling the film a 'lesbian film'"
 - She also highlights Mayne's allusion to the fact that voice and image in the first section are not in sync
   - For example, Julie says she paints the furniture blue the first day, then green the second, but we never see the act of painting, nor the colours
@@ -25,8 +25,8 @@
 - She discusses the concept of "filmic writing"
   - She notes that the hesitiation in writing offers a visual pun on the concept of "filmic writing"
   - Particularly, she compares it to Robert Bresson's *l'écriture filmique*, which is Bresson's term for what is elsewhere called the "caméra-stylo" (camera-pen)
-    - *Caméra-stylo* is a term advanced by Alexandre Astruc in 1948 in his essay "The Birth of a New Avant-Garde: The Camera-Pen", which argues that cinema can be used to tackle any subject, not simply tell visual stories
-    - Curiously, Turim cites Bresson's *Notes on Cinematography* as the source of the term, but I cannot find a mention of this term in the book, as wonderful as it is. I even read the same translation that Turim cites.
+    - *Caméra-stylo* is a term advanced by Alexandre Astruc in 1948 in his essay ["The Birth of a New Avant-Garde: The Camera-Pen"](#the-birth-of-a-new-avant-garde-la-camera-stylo), which argues that cinema can be used to tackle any subject, not simply tell visual stories
+    - Curiously, Turim cites Bresson's [*Notes on Cinematography*](#notes-on-cinematography) as the source of the term, but I cannot find a mention of this term in the book, as wonderful as it is. I even read the same translation that Turim cites.
 - Invokes Julia Kristeva's term "soleil noir" (black sun): the dark lens through which desire is filtered
   - This is a concept discussed in Kristeva's book *Black Sun: Depression and Melancholia*, which is a psychoanalytic study of depression and melancholia
 - Turim links feeding with desire: desire for nurturance to desire for the breast
@@ -34,7 +34,7 @@
 - Compares the film to Godard, Warhol, Bresson, Antonioni, Deren, and Resnais
 - She notes how the sex sequence breaks the usual model of lesbian relationships as "always emotionally articulate", and instead presents inarticulate bodies and desire, thus breaking with traditional modes by which lesbianism is put on display for a third party audience, potentially male
   - "Only when they arrive at orality, at the former lover's embrace of Julie's labia, does the segment move from a quasi-wrestling match to a defined sex act, but, even so, the usual codes of sexual portrayals in filmic images are so avoided that viewers are left with a singular depiction of sex. This singularity is less that of women, of lesbian love, than that of a style of filmic writing that traces the awkward through to its own poetics, that refuses any romanticism in the flirtation with the physical, that troubles one's tactile imagination, one's imaginary and identificatory insertion into touch-portrayed as touch-felt."
-  - The above quote also reflect the anti-pornographic presentation of the sex scene, similar to discussions in the Mayne and Narboni essays
+  - The above quote also reflect the anti-pornographic presentation of the sex scene, similar to discussions in the [Mayne](#women-at-the-keyhole-feminism-and-womens-cinema) and [Narboni](#the-fourth-person-singular-je-tu-il-elle) essays
 - "Julie arrives unnanounced because a letter could not be written and could not be sent; the body arrrives at the destination of the errant letter"
   - Derrida's *destinerrance*?
 - The most interesting part of this essay, I feel, is the musings on the troublement of gender in the film:

@@ -2,6 +2,7 @@ import { load } from 'js-yaml'
 import fs from 'fs'
 import { marked } from 'marked'
 import { format } from 'prettier'
+import slugify from 'slugify'
 import { version } from 'punycode';
 
 function escapeHtml(value) {
@@ -182,7 +183,15 @@ function resolveEntryNotes(item) {
 }
 
 function generateBibliographyHtml(bibliography, refLookup) {
+    const usedIds = new Set();
+
     return bibliography.map((item) => {
+        const entryId = slugify(item.title, { lower: true, strict: true });
+        if (usedIds.has(entryId)) {
+            throw new Error(`Duplicate bibliography slug "${entryId}" for title "${item.title}"`);
+        }
+        usedIds.add(entryId);
+
         const entryNotes = resolveEntryNotes(item);
         const notesHtml = entryNotes
             ? `<details class="notes-panel" open>
@@ -203,7 +212,7 @@ function generateBibliographyHtml(bibliography, refLookup) {
 
         return `
             <article class="entry" data-tags="${tagsData}" data-films="${filmsData}">
-                <h3 class="title">${escapeHtml(item.title)}</h3>
+                <h3 class="title" id="${entryId}"><a class="title-anchor" href="#${entryId}">${escapeHtml(item.title)}</a></h3>
                 <p class="citation">${formatBriefReference(item, refLookup)}</p>
                 ${tagsHtml}
                 ${filmsHtml}

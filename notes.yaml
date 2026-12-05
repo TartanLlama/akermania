@@ -164,6 +164,20 @@ bibliography:
     publisher: Legenda
     tags:
       - Chantal Akerman
+    notes: |
+      - Chapters:
+        - [A Tree in the Wind: Chantal Akerman's Later Self-Portraits in Installation and Film](#a-tree-in-the-wind-chantal-akermans-later-self-portraits-in-installation-and-film)
+        - [Moeder, Maman, Mom](#moeder-maman-mom)
+        - [Smokescreens: Notes on Cigarettes in Chantal Akerman](#smokescreens-notes-on-cigarettes-in-chantal-akerman)
+        - [Ageless: Akerman's Avatars](#ageless-akermans-avatars)
+        - [Real Estates: The Comedy of Spaces and Things in Chantal Akerman's Demain on déménage](#real-estates-the-comedy-of-spaces-and-things-in-chantal-akermans-demain-on-demenage)
+        - [Diaries, Thresholds and Gazes as Anamnesis in Chantal Akerman's Cinema](#diaries-thresholds-and-gazes-as-anamnesis-in-chantal-akermans-cinema)
+        - [Unknown Deaths in La Captive](#unknown-deaths-in-la-captive)
+        - [Texas (is not Paris) is Burning: The Drag of Dis/Orientation in Chantal Akerman's Sud](#texas-is-not-paris-is-burning-the-drag-of-disorientation-in-chantal-akermans-sud)
+        - [Vocal Landscapes: Framing Mutable Stories in De l'autre côté (2002) and Une voix dans le désert (2002)](#vocal-landscapes-framing-mutable-stories-in-de-lautre-cote-2002-and-une-voix-dans-le-desert-2002)
+        - ['Like a Musical Piece': Akerman and Musicality](#like-a-musical-piece-akerman-and-musicality)
+        - [Light out of Joint](#light-out-of-joint)
+        - [Chantal Akerman: Filmmaker, Video Artist, Writer](#chantal-akerman-filmmaker-video-artist-writer)
   - title: "Chantal Akerman Takes Emotional Path in Film About 'Maman'"
     author: Rapold, Nicholas
     url: https://www.nytimes.com/2015/08/06/arts/international/chantal-akerman-takes-emotional-path-in-film-about-maman.html
@@ -276,7 +290,7 @@ bibliography:
         - She quotes Akerman from the documentary: "From the moment there were concentration camps there were things that could not be shown. Unbearable. A real shaking up of our European civilization, and things would never be the same after that. And that's the reason I film this way. There are things that can't be shown."
           - This quote plays particularly into the Second Commandment/bilderverbot.
         - Flitterman-Lewis quotes a long passage from the film of Akerman reciting the Chasidic tale, of the way that language, symbols, faith are passed down through generations and still hold their emotional and spiritual value, even if parts of them are lost through the imperfect transmissions
-      - She quotes the eulogy from Delphine Horvilleur that was read at Akerman's funeral:
+      - She quotes [the eulogy from Delphine Horvilleur](#chantal-akermans-eulogy) that was read at Akerman's funeral:
         - The child of a survivor. The child born after the catastrophe that we call the Shoah. A dark moment for humanity that she carried within her, everywhere she went. This is how, perhaps, the young girl, and then the young woman, learnt to live with her family's ghosts, and the ghosts of a lost world [...]. How to speak of the void? How to speak of loss? Or rather, who will speak of it better than Chantal? How to make presence be, in fact, the constant reminder of absence? Chantal chose to respond to this metaphysical question through her filmmaking, through her oeuvre"
         - This quote is very relevant to the way that postmemory interacts with Akerman as a person, which then flows into her films. It also touches on the Second Commandment and how Akerman's way of not showing can actually become a potent way of showing.
 
@@ -324,6 +338,8 @@ bibliography:
       - corporeal cinema
     films:
       - Portrait of a Lazy Woman
+      - Jeanne Dielman
+      - Toute une nuit
     notes: |
       - Blackhurst argues that the usage of cigarettes in Akerman's films "mobilizes perennial Akerman questions of embodied experience --- or of how to confront the temporality and spatiality of existing as a body in the world --- alongside other, less theorized concerns."
       - "A recurrent thematisation of smoking --- and specifically, of women smaking --- I argue, hazes Akerman's persistent labeling as a minimalist formalist, and, via questions of gratuitousness, time-wasting, and feckless indulgence that smoking unfolds, opens space to conceive her as a sensualist, or as someone who invests cinematic time in the afterlives of gestural desire."
@@ -351,15 +367,63 @@ bibliography:
           - Smoking---being associated with passing time idly, with useless luxury---being carried out by a mother is an act of taking time and pleasure for themselves rather than being subject to the whims of the child
           - The "disjunctive image" that she identifies is the one of a person who has responsibility and is expected to sacrifice for another, but does not do so entirely at the expense of her own desires
           - This is also the "pressure on prescribed feminine domestic roles": she's not necessarily expected to "not smoke", more that the ideas associated with smoking are counter to the expectations put upon her
-      - Blackhurst references Lesley Stern's essay *Paths That Wind Through the Thicket of Things* (I assume this is the one, it's titled *Paths Through the Thicket of Things* in the bibliography)
+      - Blackhurst references Lesley Stern's essay [*Paths That Wind Through the Thicket of Things*](#paths-that-wind-through-the-thicket-of-things) (though referenced as *Paths Through the Thicket of Things* in the bibliography)
         - Stern suggests that "where the gestural often goes unnoticed in the everyday, in the cinema [...] it moves into visibility"
         - Blackhurst's follow up is very true:
           - "To give shape to minor gestural economies and to render visible the 'images between the images' often elided by the history of film-making was a well-known aim of Chantal Akerman's broad corpus".
-            - The "images between the images" is a reference to Margulies' book
+            - The "images between the images" is a reference to [Margulies' book](#nothing-happens-chantal-akermans-hyperrealist-everyday)
         - She says that Akerman had the ability to "locate lyricism in the ordinary, and vitality in finite, perishable objects which circumscribe desires to withdraw from the world through temporal suspension, and reaffirm connection with it via an embodied, sensory and tactile act."
           - This also brings corporeal cinema to mind
         - TODO more
-
+        
+  - title: '"Paths That Wind through the Thicket of Things"'
+    author: Stern, Lesley
+    in:
+      title: Critical Inquiry
+      volume: 28
+      issue: 1
+      year: 2001
+    pages: 317-354
+    tags:
+      - desire
+      - Jacques Lacan
+    notes: |
+      - The title is a quote from Siegfried Kracauer's book *Theory of Film: The Redemption of Physical Reality*:
+        - "Guided by film, then, we approach, if at all, ideas no longer on highways leading through the void but on paths that wind through the thicket of things."
+        - In other words, cinema grants us access to concepts through immersion in concrete, messy, material details rather than pure intellectual thought.
+      - Stern discusses *The Maltese Falcon* and the poem *The Gutman Variations*, which was inspired by it
+        - The bird in the film is not really a bird, it's a statuette
+        - "It is a thing that makes other things [...] happen [...] its value is functional, and its function [...] is primarily narrative. [...] The bird is his desire, but it is desire objectified."
+          - Pseudo-Lacanian for sure, but "object of desire" rather than "object-cause of desire"
+        - She questions whether "objects of desire" are all "commodities", drawing on concepts from Arjun Appadurai's essay *Introduction: commodities and the politics of value* from the book *The Social Life of Things: Commoditions in Cultural Perspective*
+          - See my [notes on the essay](#introduction-commodities-and-the-politics-of-value) for my wrestling with some of the concepts.
+          - She notes that the falcon was produced for purposes other than trade, but then becomes "diverted [...] into a trade trajectory."
+            - This idea of diversion is taken from Appadurai's essay, and simply means that the thing has strayed from the path usually followed by similar objects, and has become an object of trade, given value.
+      - Next, Stern looks at the "mutability" of things in the cinema, keeping the Maltese falcon as an example:
+        - "It is not fixed in its identity but has the capacity to be different things, sometimes simultaneously, but also at different times."
+        - Examples of these "different things" are the physical statue, the object of desire, a sign, an everyday object
+        - She invokes the language of anthropology to consider how things move in and out of different "regimes of value" and "spheres of exchange"
+      - Where the essay gets very relevant to Akerman is the next bit on reference and indexicality:
+        - "the moving image has a capacity to move the spectator, to generate affect. This cannot be explained merely by invoking referentiality. More plausible is the proposition that while the indexicality of the cinematic image creates an effect of material presence, the movement of the image simultaneously renders that presence potentially unstable and ephemeral. [...] the *movement* of the image invests the delineation of things with a particular affectivity."
+        - Take, for example, *D'est*. The direct gaze of the camera looking at a social reality indexes that social reality, which reflexively grants the filmed frame materiality as we have a stable point of reference from which we can orient what we are looking at. However, the constant movement away from a given frame forces that materiality to slip into the past, which charges it with a sense of loss and affect.
+  - title: "Introduction: commodities and the politics of value"
+    author: Appadurai, Arjun
+    in:
+      title: "The Social Life of Things: Commoditions in Cultural Perspective"
+      year: 1986
+      publisher: Cambridge
+    pages: 3-63
+    notes: |
+      - Appadurai summarises his argument like so:
+        - "Economic exchange creates value. Value is embodied in commodities that are exchanged. Focusing on the things that are exchanged, rather than simply on the forms or functions of exchange, makes it possible to argue that what creates the link between exchange and value is *politics*."
+        - In this way, he argues that "commodities, like persons, have social lives"
+      - He discusses the concepts of "paths" and "diversions"
+        - The flow of commodities is "a shifting compromise between socially regulated paths and competitively inspired diversions"
+        - My understanding is that things have paths that they usually follow, depending on their form, production, sociopolitical situation, but they may be diverted onto other paths through several different mechanisms
+        - For example, "enclaved commodities" that are normally held firm in some place due to religious or political value (idols, royal jewels) may be "diverted" to become "mobile commodities" if they are stolen and sold, or if the crown needs the cash.
+      - The relevance to art is what he calls "commoditization by diversion", where "value [...] is accelerated or enhanced by placing objects and things in unlikely contexts. It is the aesthetics of decontextualization [...]. that is at the heart of the display, in highbrow Western homes, of the tools and artifacts of the 'other'"
+        - That is, taking cultural items and commoditising them outwith their usual "path"
+        
   - title: "Ageless: Akerman's Avatars"
     author: Chamarette, Jenny
     in: afterlives
@@ -842,6 +906,15 @@ bibliography:
       - He believed that avant-garde neo-documentary was the only truly revolutionary filmmaking practice
       - Like Akerman, he denied a purely objective truth, and instead focused on the viewer's subjectivity, unsettling their habitual perception, and implicating them in the construction of meaning
       - The sections on Vertov and Godard would also be relevant, but I find the connection to Matsumoto more compelling
+  - title: In Search of Lost Time
+    author: Proust, Marcel
+    tags:
+      - Marcel Proust
+      - time
+      - memory
+    notes: |
+      - Volumes:
+        - [The Way by Swann's](#in-search-of-lost-time-the-way-by-swanns)
   - title: "In Search of Lost Time: The Way by Swann's"
     author: Proust, Marcel
     translator: Davis, Lydia
