@@ -300,12 +300,10 @@ try {
     const toReadListHtml = generateToReadListHtml(toReadList, refLookup);
 
     fs.mkdirSync('dist', { recursive: true });
-    fs.mkdirSync('dist/images', { recursive: true });
 
-    // TODO: maybe make this less hardcoded
-    fs.copyFileSync('src/style.css', 'dist/style.css');
-    fs.copyFileSync('src/app.js', 'dist/app.js');
-    fs.copyFileSync('src/images/je-tu-il-elle.jpg', 'dist/images/je-tu-il-elle.jpg');
+    for (const asset of ['style.css', 'app.js', 'images', 'fonts']) {
+        fs.cpSync(`src/${asset}`, `dist/${asset}`, { recursive: true });
+    }
 
     // TODO: this will do for now, but I should think about a more structured solution
     const generated = template

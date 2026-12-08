@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const sectionTabs = [...sectionTabList.querySelectorAll('[role="tab"]')];
     const tagButtons = [...document.querySelectorAll('.tag')];
     const filmButtons = [...document.querySelectorAll('.film')];
-    const entries = [...document.querySelectorAll('.entry')];
+    const entries = [...document.querySelectorAll('#bibliography .entry')];
     const resultCount = document.getElementById('results-count');
     const filterSidebar = document.querySelector('.filter-sidebar');
     const filterControls = document.querySelector('.filter-controls');
@@ -141,9 +141,13 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const normalise = (value = '') => String(value).trim().toLowerCase();
+    let requestedSection = null;
+    const sectionName = tab => tab.id.replace(/-tab$/, '');
 
-    function syncUrlWithFilters() {
+    function syncUrlWithState() {
         const params = new URLSearchParams();
+        const selectedTab = sectionTabs.find(tab => tab.getAttribute('aria-selected') === 'true');
+        if (selectedTab && selectedTab !== sectionTabs[0]) params.set('section', sectionName(selectedTab));
         if (state.query.trim()) params.set('q', state.query.trim());
         for (const tag of state.tags) params.append('tag', tag);
         for (const film of state.films) params.append('film', film);
@@ -154,6 +158,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function restoreFiltersFromUrl() {
         const params = new URLSearchParams(location.search);
 
+        requestedSection = params.get('section');
         state.query = params.get('q') || '';
         searchInput.value = state.query;
 
@@ -223,7 +228,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         updateResultsCount(visible);
-        syncUrlWithFilters();
+        syncUrlWithState();
     }
 
     searchInput.addEventListener('input', (event) => {
@@ -294,6 +299,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (!showFilters) closeFilterDrawer(false);
         updateFilterAvailability();
+        syncUrlWithState();
         if (reveal && changed) {
             const contentTop = sectionTabList.parentElement.getBoundingClientRect().top;
             if (contentTop < 0) window.scrollBy(0, contentTop);
@@ -318,7 +324,7 @@ document.addEventListener('DOMContentLoaded', () => {
             nextTab.focus();
         });
     }
-    selectSection(sectionTabs[0]);
+    selectSection(sectionTabs.find(tab => sectionName(tab) === requestedSection) ?? sectionTabs[0]);
     sectionTabList.hidden = false;
 
     // The section tabs are sticky, so anchored titles must land just below
