@@ -279,7 +279,7 @@ try {
                 ${group.tags
                     .filter(tag => tags.has(tag))
                     .sort(compareText)
-                    .map(tag => `<button type="button" class="tag" data-tag="${escapeHtml(tag)}">${escapeHtml(tag)}</button>`)
+                    .map(tag => `<button type="button" class="tag" data-tag="${escapeHtml(tag)}" aria-pressed="false">${escapeHtml(tag)}</button>`)
                     .join('\n')}
               </div>
             </section>
@@ -288,7 +288,7 @@ try {
     `;
     const filmHtml = `
         <div class="filter-list">
-          ${Array.from(films).sort(compareText).map(film => `<button type="button" class="film" data-film="${escapeHtml(film)}">${escapeHtml(film)}</button>`).join('\n')}
+          ${Array.from(films).sort(compareText).map(film => `<button type="button" class="film" data-film="${escapeHtml(film)}" aria-pressed="false">${escapeHtml(film)}</button>`).join('\n')}
         </div>
     `;
     const glossary = notes.glossary;

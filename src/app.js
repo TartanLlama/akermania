@@ -141,6 +141,11 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const normalise = (value = '') => String(value).trim().toLowerCase();
+
+    function setFilterButtonState(button, active) {
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
+    }
     let requestedSection = null;
     const sectionName = tab => tab.id.replace(/-tab$/, '');
 
@@ -168,10 +173,10 @@ document.addEventListener('DOMContentLoaded', () => {
         state.films = new Set(params.getAll('film').filter(film => validFilms.has(film)));
 
         for (const button of tagButtons) {
-            button.classList.toggle('active', state.tags.has(button.dataset.tag));
+            setFilterButtonState(button, state.tags.has(button.dataset.tag));
         }
         for (const button of filmButtons) {
-            button.classList.toggle('active', state.films.has(button.dataset.film));
+            setFilterButtonState(button, state.films.has(button.dataset.film));
         }
     }
 
@@ -188,11 +193,11 @@ document.addEventListener('DOMContentLoaded', () => {
         searchInput.value = '';
 
         for (const button of tagButtons) {
-            button.classList.remove('active');
+            setFilterButtonState(button, false);
         }
 
         for (const button of filmButtons) {
-            button.classList.remove('active');
+            setFilterButtonState(button, false);
         }
 
         applyFilters();
@@ -244,7 +249,7 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 state.tags.add(tag);
             }
-            button.classList.toggle('active', state.tags.has(tag));
+            setFilterButtonState(button, state.tags.has(tag));
             applyFilters();
         });
     }
@@ -257,7 +262,7 @@ document.addEventListener('DOMContentLoaded', () => {
             } else {
                 state.films.add(film);
             }
-            button.classList.toggle('active', state.films.has(film));
+            setFilterButtonState(button, state.films.has(film));
             applyFilters();
         });
     }
@@ -361,6 +366,17 @@ document.addEventListener('DOMContentLoaded', () => {
         if (anchor) revealHashTarget(anchor.getAttribute('href'), false);
     });
     window.addEventListener('hashchange', () => revealHashTarget(location.hash, true));
+
+    const backToTop = document.querySelector('.back-to-top');
+    const toggleBackToTop = () => {
+        backToTop.hidden = window.scrollY < window.innerHeight;
+    };
+    backToTop.addEventListener('click', () => {
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
 
     // Re-scroll to any linked entry once the tabs have settled the layout
     revealHashTarget(location.hash, true);

@@ -369,6 +369,26 @@ figcaption {
     border-bottom: 1px solid var(--light-border);
 }
 
+.back-to-top {
+    position: fixed;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 1;
+    width: 3rem;
+    height: 3rem;
+    padding: 0;
+    border: 1px solid var(--dark-border);
+    background: var(--background);
+    color: var(--primary);
+    font: inherit;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.back-to-top:hover {
+    background: var(--control-hover);
+}
+
 @media (max-width: 900px) {
     .site-intro {
         grid-template-columns: minmax(0, 1fr);
