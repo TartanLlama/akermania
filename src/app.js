@@ -142,9 +142,37 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const normalise = (value = '') => String(value).trim().toLowerCase();
 
+    function syncUrlWithFilters() {
+        const params = new URLSearchParams();
+        if (state.query.trim()) params.set('q', state.query.trim());
+        for (const tag of state.tags) params.append('tag', tag);
+        for (const film of state.films) params.append('film', film);
+        const query = params.toString();
+        history.replaceState(null, '', location.pathname + (query ? `?${query}` : '') + location.hash);
+    }
+
+    function restoreFiltersFromUrl() {
+        const params = new URLSearchParams(location.search);
+
+        state.query = params.get('q') || '';
+        searchInput.value = state.query;
+
+        const validTags = new Set(tagButtons.map(button => button.dataset.tag));
+        const validFilms = new Set(filmButtons.map(button => button.dataset.film));
+        state.tags = new Set(params.getAll('tag').filter(tag => validTags.has(tag)));
+        state.films = new Set(params.getAll('film').filter(film => validFilms.has(film)));
+
+        for (const button of tagButtons) {
+            button.classList.toggle('active', state.tags.has(button.dataset.tag));
+        }
+        for (const button of filmButtons) {
+            button.classList.toggle('active', state.films.has(button.dataset.film));
+        }
+    }
+
     function updateResultsCount(count) {
         if (!resultCount) return;
-        resultCount.textContent = `${count} results`;
+        resultCount.textContent = `${count} ${count === 1 ? 'result' : 'results'}`;
     }
 
     function clearAllFilters() {
@@ -195,6 +223,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         updateResultsCount(visible);
+        syncUrlWithFilters();
     }
 
     searchInput.addEventListener('input', (event) => {
@@ -242,6 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
     expandAllButton.addEventListener('click', expandAll);
     collapseAllButton.addEventListener('click', collapseAll);
 
+    restoreFiltersFromUrl();
     applyFilters();
 
     function updateFilterAvailability() {
