@@ -3,7 +3,6 @@ import fs from 'fs'
 import { marked } from 'marked'
 import { format } from 'prettier'
 import slugify from 'slugify'
-import { version } from 'punycode';
 
 function escapeHtml(value) {
     return String(value)
@@ -13,6 +12,12 @@ function escapeHtml(value) {
         .replaceAll('"', '&quot;')
         .replaceAll("'", '&#39;');
 }
+
+const collator = new Intl.Collator('en', { sensitivity: 'base', ignorePunctuation: true });
+const compareText = (a, b) => collator.compare(String(a ?? ''), String(b ?? ''));
+const byTitle = (a, b) => compareText(a.title, b.title);
+const byName = (a, b) => compareText(a.name, b.name);
+const byYear = (a, b) => (a.year || 0) - (b.year || 0) || byTitle(a, b);
 
 // In case I forget to format names properly, make sure they're in "Last, First" format
 function formatName(value) {
@@ -247,14 +252,10 @@ try {
         }
         bibliography.push(item);
     }
-    const sorter = (a, b) => {
-        const titleA = a.title.toLowerCase();
-        const titleB = b.title.toLowerCase();
-        return titleA.localeCompare(titleB);
-    };
-    bibliography.sort(sorter);
+    
+    bibliography.sort(byTitle);
     const toReadList = [...notes.to_read_list];
-    toReadList.sort(sorter);
+    toReadList.sort(byTitle);
 
     console.log('Unique tags:', Array.from(tags));
     console.log('Unique films:', Array.from(films));
@@ -277,7 +278,7 @@ try {
               <div class="filter-list">
                 ${group.tags
                     .filter(tag => tags.has(tag))
-                    .sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base' }))
+                    .sort(compareText)
                     .map(tag => `<button type="button" class="tag" data-tag="${escapeHtml(tag)}">${escapeHtml(tag)}</button>`)
                     .join('\n')}
               </div>
@@ -287,17 +288,16 @@ try {
     `;
     const filmHtml = `
         <div class="filter-list">
-          ${Array.from(films).map(film => `<button type="button" class="film" data-film="${escapeHtml(film)}">${escapeHtml(film)}</button>`).join('\n')}
+          ${Array.from(films).sort(compareText).map(film => `<button type="button" class="film" data-film="${escapeHtml(film)}">${escapeHtml(film)}</button>`).join('\n')}
         </div>
     `;
     const glossary = notes.glossary;
-    glossary.sort((a, b) => {
-        return a.name.toLowerCase().localeCompare(b.name.toLowerCase());
-    });
+    glossary.sort(byName);
     const glossaryHtml = generateGlossaryHtml(glossary);
     const bibliographyHtml = generateBibliographyHtml(bibliography, refLookup);
-    const filmographyHtml = generateFilmographyHtml(notes.films);
-    const toReadListHtml = generateToReadListHtml(toReadList);
+    const filmography = [...notes.films].sort(byYear);
+    const filmographyHtml = generateFilmographyHtml(filmography);
+    const toReadListHtml = generateToReadListHtml(toReadList, refLookup);
 
     fs.mkdirSync('dist', { recursive: true });
     fs.mkdirSync('dist/images', { recursive: true });
