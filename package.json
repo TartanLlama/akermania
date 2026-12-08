@@ -10,12 +10,14 @@
     "type": "git",
     "url": "git+https://github.com/TartanLlama/akermania.git"
   },
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "CC-BY-4.0",
   "author": "Sy Brand",
   "type": "commonjs",
   "main": "build.mjs",
   "scripts": {
     "build": "node build.mjs",
+    "check": "cspell --no-progress notes.yaml \"notes/**/*.md\"",
+    "extract-notes": "node extract-notes.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
@@ -23,5 +25,9 @@
     "marked": "^18.2.0",
     "prettier": "^3.10.1",
     "slugify": "^1.6.9"
+  },
+  "devDependencies": {
+    "@cspell/dict-fr-fr": "^2.3.2",
+    "cspell": "^10.7.0"
   }
 }

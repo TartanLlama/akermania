@@ -23,7 +23,7 @@
 - "How would I describe myself? [...] I'm a Jewish girl. [But if you asked me] what it means to be Jewish? I wouldn't be able to tell you"
 - **"Even her films that are not explicitly about the Holocaust have a way of being about the Holocaust**"
   - Very true, even more than I've seen some scholars acknowledge
-  - I recall reading somewhere that said it was generally agreed that *D'est" was the first of her films to be indirectly about the Holocaust, which I think is an absurd claim
+  - I recall reading somewhere that said it was generally agreed that *D'Est* was the first of her films to be indirectly about the Holocaust, which I think is an absurd claim
 
 ### Chapter 3
 - "One might expect that Akerman, when asked why she adapted Proust, would say something like 'Marcel Proust is the only artist in the history of the world as obsessed with his mother as I am with mine. [...] We are both interested in the passing of time." But instead she said, 'that apartment, and a corridor'"
@@ -42,7 +42,7 @@
   - **"Film is a very Proustian medium. At any given moment, you can be kidnapped by the past."**
 - She references Genevieve Yue's assertion that two of Akerman's abiding concerns are "distance and confinement"
   - This is a quote from her essay The Lights of Home, in Even Magazine, issue 3, which looks at *No Home Movie*
-- She also references Alice Blackurst, who says that Akerman's films possess "luxurious contemplation" and "voluptuous capacity for reverie and drift"
+- She also references Alice Blackhurst, who says that Akerman's films possess "luxurious contemplation" and "voluptuous capacity for reverie and drift"
   - That sounds very Proustian to me
   - The quote comes from Blackhurst's book "Luxury, Sensation and the Moving Image", which contains a chapter on Akerman titled "Chantal Akerman: An Experience of Immersion and Duration"
     - I found a review of this book by Marion Schmid (author of an entire book on Akerman and co-editor of [Afterlives](#chantal-akerman-afterlives) from the same publisher as Blackhurst's book) that has the following to say:
@@ -104,13 +104,13 @@
   - Then she talks about how "like" also suggests Simon's problem with similarity and distance
   - But then she goes back on all of this because "like" isn't in the film, he says "je vous aime bien"
   - I guess the point is that sometimes ideas and language can be useful jumping off points for analysis and generating thought, even if they turn out to be not entirely tied to the source; they're more prompts for exploration
-  - She does talk draw the connection between the literal projection occuring and the very Proustian idea of projecting an image of a person onto the real person, which is a comparison well made
+  - She does draw the connection between the literal projection occurring and the very Proustian idea of projecting an image of a person onto the real person, which is a comparison well made
   - I feel like she could have analysed the French that Simon uses rather than the English translation, since the choice of "je vous aime bien" is also interesting:
     - It conveys a sense of formal distance rather than of intimacy, which aligns with Simon's following of Ariane at a remove, how he can only have sex with her with clothing and sleep between them
     - Even in privacy, in his fantasy, he doesn't permit himself a full "je t'aime", or even a "je t'aime bien" 
 - She quotes Wittgenstein: "A picture held us captive. And we could not get outside it, for it lay in our language and language seemed to repeat it to us inexorably."
   - From *Philosophical Investigations*
-- Several comparisons to *Vertigo* are made: the following around, a Hotel pursuit, Ariane's spiral bun in the museum, and, of course Madeleine to Proust's madeline
+- Several comparisons to *Vertigo* are made: the following around, a Hotel pursuit, Ariane's spiral bun in the museum, and, of course Madeleine to Proust's madeleine
   - She pulls in a quote from Alex Ross, discussing the score of *Vertigo*, where he describes it as "music of expectation, which also somehow communicates a visitation from the past"
   - A "visitation from the past" could hardly be more Proustian if it tried
 - "For Proust, music exists both out there in the world and already within us: the composer discovers a combination of notes that corresponds to our emotional life"
@@ -133,23 +133,23 @@
 - The original story has a partition between Albertine and Marcel, which Akerman replaces with frosted glass
 - Smallwood suggests that Simon is allergic to biological reproduction, as pollen is a fertilising agent
 - She quotes psychoanalyst Adam Phillips:
-  - "So if we think of sleep as an experience, it must radically change our sense of what an experience can be; if we think of it as an object of knowledge, it confirms our dependence on others for knowledge as is available; and **if we think of sleep as an object of desire [...] we may end up radically redescribing the obscurity of such objects**"
+  - "So if we think of sleep as an experience, it must radically change our sense of what an experience can be; if we think of it as an object of knowledge, it confirms our dependence on others for such knowledge as is available; and **if we think of sleep as an object of desire [...] we may end up radically redescribing the obscurity of such objects**"
   - From his essay [On Sleep](https://www.threepennyreview.com/on-sleep-2/)
   - Sleep as an object of desire is a fascinating concept for this film, there's a lot to this quote
     - Simon relentlessly interrogates Ariane while she is awake to uncover her secret life and past relationships with women, yet he never gets a straight answer. Watching her sleep represents his desperate attempt to extract truth from her body
     - Ariane's closed eyes shut Simon out of her inner world, reminding him that even when physically trapped in his apartment, her mind remains completely opaque to him.
   - Smallwood comments that "Sleep must be our original and easily lost experience of an absence that is not a form of waiting"
 - **"It could be that Ariane's ability to fall asleep quickly suggests that she does not have trouble satisfying her desires. That she has a way of getting what she wants, even - especially when what she wants is nothing."**
-  - This is an important point that a lot of commentary on the film misses: that Ariane is far more in tune with her desires that Simon is. Simon is held captive by his desire; Ariane is not.
+  - This is an important point that a lot of commentary on the film misses: that Ariane is far more in tune with her desires than Simon is. Simon is held captive by his desire; Ariane is not.
 - "One could [...] read what Marcel/Simon does to Albertine/Ariane as rape. [...] But the way Akerman films Ariane's pleasure invites us to see it not as an act of violence, but as Ariane's own fantasy - gratification without effort."
   - This is so true, and one should not read this as rape apologism or anything of the sort. It is a complex situating of desire and agency
 - **"Who has the greater power here - the one who can command sleep, or the one who can achieve it?"**
-  - This also a great quote that correctly posits that the power relations between Ariane and Simon are not as simple and hierarchical as a surface reading would imply
+  - This is also a great quote that correctly posits that the power relations between Ariane and Simon are not as simple and hierarchical as a surface reading would imply
 - **"Sleep annihilates time"**
   - This brings to mind Akerman's thoughts about time flying when watching certain films. One could say that the art in such cases is not redeeming the time, but annihilating it
 
 ### Chapter 6
-- "In the novel, Marcel's Grandmother is dead by the time of the events of *The Prisoner* and his mother is in mourning. In *La Captive*, Akerman eliminates the mother and resurrrects the grandmother."
+- "In the novel, Marcel's Grandmother is dead by the time of the events of *The Prisoner* and his mother is in mourning. In *La Captive*, Akerman eliminates the mother and resurrects the grandmother."
   - Smallwood notes that Akerman usually does not shy away from involving the mother in the erotic, e.g. in *Tomorrow We Move*'s mother-daughter sharing of erotic words, in the bedroom scene of *Les rendez-vous d'Anna*
 - She quotes J. Hoberman: "[*La captive* is] a great negative love story and so in a sense is *No Home Movie*. As Simon interrogates Ariane, so (far more gently) Chantal questions her mother, and as Ariane leaves Simon, so (with a terrible finality) Nelly will leave her daughter. And then Chantal left us."
   - Oof, this quote made me a bit emotional
@@ -181,9 +181,9 @@
   - To support this, she looks at the scene where Ariane sings off-pitch out of the window in a duet with the woman across the street
   - (I adore that scene, one of my favourite moments in all of Akerman's filmography)
   - She notes that the neighbour is singing the same song that Ariane was practicing one morning, Mozart's *Così fan tutte*
-  - She suggests that it is highly improbably that the neighbour would just happen to be singing the same song, and there's no evidence that the neighbour is connected to Ariane, so the implication is that the sequence must be "a fantasy, the return of the repressed, a dream"
+  - She suggests that it is highly improbable that the neighbour would just happen to be singing the same song, and there's no evidence that the neighbour is connected to Ariane, so the implication is that the sequence must be "a fantasy, the return of the repressed, a dream"
     - This is not a reading that I had considered, I saw it as a concrete moment in the film's diegesis
-    - Rewatching the scene, I can see how one could read it is this way, but I think the improbability of the coincidence is not enough to make it a fantasy
+    - Rewatching the scene, I can see how one could read it in this way, but I think the improbability of the coincidence is not enough to make it a fantasy
     - That said, the "making art as a fifth way to avoid being possessed" is a point that interacts with some of the details of the scene:
       - Ariane is singing off-pitch, whereas the neighbour is clearly trained and singing in tune
       - However, Ariane's balcony is free and open, whereas the neighbour is singing from a window covered by steel bars, which is a very interesting contrast
@@ -204,7 +204,7 @@
 - "Could perhaps Ariane once in a while ask Simon what he is thinking. Could she, now and again, feign interest in his dreams? (The brutality of 'I ask you nothing'!)"
   - Hm, perhaps the "perfect" does lie somewhere in the middle, between Ariane's contentment with complete opacity and Simon's total rejection of it. But I think the point is that **Ariane's happiness is a more sustainable and healthy position than Simon's**. Even if Ariane is maybe not interacting with the relationship in the way that Simon would want, she isn't captive to her desire in the way that Simon is, and is able to find fulfillment in her own way.
 - "Ariane, *à rien*" 
-  - There's a few layers here: **Ariane being content with nothing, Ariene being filled with nothing, Ariane being a representation of lack, void**
+  - There's a few layers here: **Ariane being content with nothing, Ariane being filled with nothing, Ariane being a representation of lack, void**
 - "Isn't the point that Simon is the prisoner - that *he's* the one who can't leave"
   - I think yes and no: to me, **the core of the film is not just that "Simon is actually the captive", but that it forces us to wrestle with the ways in which the two of them interact with the concept of captivity**
 - "The first year I was writing this essay I thought that the viewer could never know whether Ariane went into the ocean intending to die or not - that the ending was designed to put the viewer in the same paranoid position as Simon, to give us the feeling of wanting and being unable to know the truth. But I don't think that anymore. Now I think that Ariane isn't trying to die at all; she just wants to get away from Simon. [...] But Akerman won't let her be free any more than she will let Simon be innocent. Akerman may not want to kill Ariane so much as she wants to implicate Simon."

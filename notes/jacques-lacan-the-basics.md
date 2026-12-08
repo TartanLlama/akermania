@@ -1,9 +1,9 @@
 - Introduction notes that Lacan wrote in a purposefully challenging style so as to force the reader to work hard to understand his ideas.
   - This is not mentioned in the book, but this is based on a tradition that comes from other philosophers, such as Hegel, and the concept of *Bildung* (self-cultivation through study and reflection)
-- An important aspect of the Mirror Stage that a lot of resources seem to elide is that, Lacan isn't saying that the mirror stage is a one-time event, but rather that it is a stage that we go through multiple times in our lives, and it doesn't even need to involve a literal mirror.
+- An important aspect of the Mirror Stage that a lot of resources seem to elide is that Lacan isn't saying that the mirror stage is a one-time event, but rather that it is a stage that we go through multiple times in our lives, and it doesn't even need to involve a literal mirror.
 - The knot referred to in the book is the Borromean knot, which is a knot of three rings that are linked in such a way that if any one of the rings is cut, the other two will also become unlinked. This is used as a metaphor for the relationship between the Real, the Imaginary, and the Symbolic:
 - The chapter on *l'objet petit a* is quite wonderful, and the aspect of Lacan's work that I find most interesting
-  - Since I'm concurrently reading In Search for Lost Time, it is very clear that Proust's ideas of desire are very similar, or at least complementary
+  - Since I'm concurrently reading In Search of Lost Time, it is very clear that Proust's ideas of desire are very similar, or at least complementary
   - The book is very good at explaining the difference between desire, need, and demand:
     - Need is a biological or physiological requirement, such as food, water, or shelter
     - Demand is a social or cultural requirement, such as the need for love, attention, or recognition

@@ -21,7 +21,7 @@ films:
     year: 1973
   - title: Je Tu Il Elle
     year: 1974
-  - title: "Jeanne Dielman, 23, quai de commerce, 1080 Bruxelles"
+  - title: "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles"
     year: 1975
   - title: News From Home
     year: 1976
@@ -36,8 +36,6 @@ films:
   - title: "One Day Pina Asked..."
     year: 1983
   - title: The Man with the Suitcase
-    year: 1983
-  - title: The Eighties
     year: 1983
   - title: I’m Hungry, I’m Cold
     year: 1984
@@ -141,7 +139,7 @@ bibliography:
       - Chantal Akerman
   - title: My Mother Laughs
     author: Akerman, Chantal
-    translator: Shrier, Daniella
+    translator: Shreir, Daniella
     year: 2019
     publisher: Silver Press
     tags:
@@ -229,75 +227,7 @@ bibliography:
       - La-bas
       - No Home Movie
       - News from Home
-    notes: |
-      #### Installations and the self
-      - "[The themes she explores] radiate from Akerman's central project of continually defining and communicating her complex and contradictory self, a self profoundly embedded in history and intensely cognizant of contemporary realities, especially those impacting on her life as a Jewish woman."
-      - "*No Home Movie* and *La-bas* are also the films that most reflect an inner subjective core at one with a landscape that Akerman doesn't wholly own"
-        - Hmmmmmmmm
-        - Hmmmmmmmmmmmmm
-        - Hmmmmmmmmmmmmmmmmmmmmmmmmmmm
-        - Yeah, I think this is true
-      - "Akerman has stated her preference for installation art because it is more direct, more expressive of her sense of self-in-relation, and more evocative of the intersections of the personal and the social."
-      - She says Akerman's installations **"absorb their viewers in a palpable experience of emotional time"**
-        - Beautiful quote
-      - In her later work she "finds new ways to articulate the unspeakable, to philosophise absence, and to explore the depths of the ever-present unseen"
-      #### The Shoah and bilderverbot
-      - She knotes Cecile Chich: "Chantal's films are always about the unfathomable void which is the mark of her mother's direct experience of the Holocaust"
-        - Absolutely correct
-        - This is from a private conversation with Cecile Chich, I can't find any written record for it
-      - "While many of Akerman's early films [...] contain oblique references to the psychic wound of the Shoah, she does not specifically treat it literally until the question emerges in the space between film and installation begun with the due D'Est (1993) and D'Est: au bord de la fiction (1995)"
-        - This doesn't seem right to me
-        - I would argue that *Les Rendez-vous d'Anna* is a very fairly direct engagement with the "psychic wound of the Shoah", as some of the characters note its impact on them - sure, obliquely, but I think that with the direct motivation of the textual reference, the effects of the Holocaust on that film are more literal than suggested here
-        - If not *Les Rendez-vous d'Anna*, then *Dis-moi* absolutely engages literally with it, going so far as to have interviews with people who speak explicitly about their family members being gassed at Auschwitz.
-      - Of *American Histories*, Bérénice Reynaud says "[this] is a film of phantoms, filmed in a phantom city, that confronts [...] the symbolic work of death [...] trying to answer the essential question of our time: **'how can one make cinema after Auschwitz?'**"
-        - This is in an essay published alongside Akerman's *Autoportrait en cinéaste*
-      - Flitterman-Lewis suggests that Akerman's installation *Au bord de la fiction* pairs the footage of *D'Est* with a "meditation on the (largely unanswered) questions of both Jewish identity and the Shoah", which imbues the earlier footage with a new significance.
-        - Later in the essay, she explains how the installation consists of 24 screens showing elements of *D'Est*, with an additional 25th screen in a separate room where Akerman reads the 2nd commandment (Bilderverbot), and includes personal reflections:
-        - "Yesterday, today, and tomorrow, there were, there will be, there are right now, even, people that history (without a capital H) comes to strike. People who are there, rounded up in herds, waiting to be killed, hit, or starved; people who walk without knowing where they're going, in a group or alone."
-      - Of *D'est*, she says: "The film itself literally retraces in reverse direction [...] the migration of the Jews as they fled westward from the violence of pograms and anti-Semitic riots."
-      - Of *Au bord de la fiction*: "without ever stating it explicitly, in this installation Akerman's virtual confession evokes the Shoah, whose implicit presence in the film must await the *performance* of this intimate and specific anxiety to gain its meaning"
-        - I don't think that's necessarily the case. Of course it strengthens the connection, but Akerman's work had referenced the Shoah in various ways prior to this installation, it has always been on the edges of the text of her films, and of course suffuses the subtext. But **even from those edges of text, we can still interpret and engage with the Holocaust's impact on her work meaningfully without the necessity of this particular performance**.
-        - Golden Eighties came out several years before this installation, and is another example of a work that contains both subtle textual references to the Holocaust and deep engagement with its lingering effects in its construction and the psyches of the characters.
-      - She quotes from Schmid's book:
-        - "*D'Est* is arguably Chantal Akerman's most complex and representative work on time, space and memory. Expanding traditional boundaries of the documentary with her stylized images bordering on fiction and letting echoes of the past haunt her portrait of the present, the director creates a multi-layered work which **collapses past, present and future into a hallucinatory vision**; a work replete with memory, but which eschews explicit commemoration and one which, through its haunted images of destitution, warns of humanity's fragility before the vagaries of History"
-        - I love this quote, especially the part I bolded, which seems related to some of Walter Benjamin's ideas on history and memory, particularly his notion of the "dialectical image" 
-        - This reminds me of the concept of a "lieu de mémoire", which refers to a site that acts as a container of memory, but it is very much in the sense of commemmoration, even state-sanctioned commemoration, which I feel takes some power away from the concept. Schmid's not about avoiding commemoration is a key one, as these landscapes evoke a more full, haunting engagement with memory that is not confined to official narratives.
-      - She goes on to discuss Akerman's final installation, *NOW*:
-        - She describes it as "the culmination of the injunction against image-idolatry that shaped the final sequence of *Bordering on Fiction* [...], and it finally makes sense as a guiding principle of Akerman's art."
-        - "Here the brutalities of the memory of the Shoah [...] are suggested in a refusal of representation as the viewer is made to question the significance of these long travelling shots [...] while Akerman diffuses herself among the perplexing images, present only in the suggestions of authorship and a few whispered lines."
-      #### Exile, strangled space, no home
-      - She describes *La-bas* as a "'subjective documentary', as much about Akerman's own complex histories as it is about the place that evokes them."
-      - She quotes Dana Gilerman's essay *In Exile: Here, There, and Everywhere*, who describes the film as creating "a **sense of strangled space**"
-        - This notion of "strangled space" seems a good descriptor for the space in many of her films. As if the space is not just confining the characters, but is also itself constricted. This also contributes to the idea of a character and their environment reciprocally shaping each other.
-      - She also quotes Akerman from *La-bas*: **"I don't feel like I belong. And that's without real pain, without pride. No, I'm just disconnected. From parctically everything. I have a few anchors. And sometimes I let them go or they let me go and I drift. That's most of the time. Sometimes I hang on. Far a few days, minutes, seconds. Then I let go again."**
-        - Such a deeply sad and poignant quote
-        - It could also describe the state of many of her characters (or rather, the substitution of a character for Akerman is often clear in their sense of rootlessness)
-        - On the anchors, Flitterman-Lewis quotes the Pajama interview: "The only subject of my films is my mother"
-      - "Because of the inherited memory of the Shoah, Chantal places herself in a line of matrilineal suffering that embraces her mother, her (unknown) grandmother, and that community of women [...] who share, whether articulated or not, stories and memories of an unspeakable past."
-      - On *No Home Movie*: "It is here that the nexus of Mother, Memory, Shoah and Home coalesce in what will be a final and finite representation."
-      - She makes a connection between *No Home Movie* and *News from Home*: "In [News from Home] Nelly's longing for her far away daughter is rendered on the soundtrack; Chantal reads her mother's letters from Nelly's unseen Brussels apartment as her camera discloses varied images of everyday New York. In her final film, it is Chantal who does most of the talking, either from within Nelly's apartment, or in Skyped conversations and deliberations with her editor over the video image."
-      - "[The spaces in No Home Movie] are relatively empty spaces that we know are imbued with meaning. Now it is the mother who is visually embodied, present even as she is disappearing from life."
-        - Strangled spaces, dead spaces, haunted spaces
-      - She notes the classic observations about the multiple meanings of "No Home Movie":
-        - "a movie about 'No Home', about not having a home, a film about rootlessness."
-        - "also a movie about a place that is not a home."
-        - "also a movie about 'not-home', that is, about the unrepresentable desire for the absent home."
-      - She quotes the New York Times interview about *No Home Movie*:
-        - **"Even if I have a home in Paris and sometimes in New York, whenever I was saying I have to go home, it was going to my mother. And there is 'no home' anymore because she isn't there, and when I came the last time, the home was empty."**
-      - She connects one of the final shots of Akerman tying her shoelaces to her installation *To Walk Beside One's Shoelaces in an Empty Fridge*
-        - This installation focuses on Akerman's grandmother's notebook, which is also present in *Tomorrow We Move*
-        - It "begins a quest that *No Home Movie* can be said to resolve. the installation's probing of Natalia's silence and the first tentative moments of exchange terminating in the conversations that Chantal ultimately has with her mother in her final film."
-        - In it, Chantal gets Natalia to translate the first page from the notebook from Polish
-      #### Bilderverbot redux, death
-      - The essay discusses Marianne Lambert's *I Don't Belong Anywhere*, a documentary about Akerman and her work
-        - She situates this in the context of Akerman's quote about her **primary concerns being "language, documentary, fiction, Jews, and the Second Commandment"**
-        - She quotes Akerman from the documentary: "From the moment there were concentration camps there were things that could not be shown. Unbearable. A real shaking up of our European civilization, and things would never be the same after that. And that's the reason I film this way. **There are things that can't be shown.**"
-          - This quote plays particularly into the Second Commandment/bilderverbot.
-        - Flitterman-Lewis quotes a long passage from the film of Akerman reciting the Chasidic tale, of the way that language, symbols, faith are passed down through generations and still hold their emotional and spiritual value, even if parts of them are lost through the imperfect transmissions
-      - She quotes [the eulogy from Delphine Horvilleur](#chantal-akermans-eulogy) that was read at Akerman's funeral:
-        - The child of a survivor. The child born after the catastrophe that we call the Shoah. A dark moment for humanity that **she carried within her, everywhere she went**. This is how, perhaps, the young girl, and then the young woman, learnt to live with her family's ghosts, and the ghosts of a lost world [...]. How to speak of the void? How to speak of loss? Or rather, who will speak of it better than Chantal? How to make presence be, in fact, the constant reminder of absence? Chantal chose to respond to this metaphysical question through her filmmaking, through her oeuvre"
-        - This quote is very relevant to the way that postmemory interacts with Akerman as a person, which then flows into her films. It also touches on the Second Commandment and how Akerman's way of not showing can actually become a potent way of showing.
-
+    notes_file: notes/a-tree-in-the-wind.md
 
   - title: Moeder, Maman, Mom
     author: Mavor, Carol
@@ -310,7 +240,7 @@ bibliography:
       - postmemorial objects
     notes: |
       - **"The past is irretrievable, but writing can provoke the bruising - give life's blood to the afterlives of those we mourn, including History herself"**
-        - A really powerful quote that echoes the way that Akerman's work differs from Proust's (as I understand it): Akerman's past is not regained, but "irretrievable". It's presence in her art does not redeem it, it "provokes the bruising"
+        - A really powerful quote that echoes the way that Akerman's work differs from Proust's (as I understand it): Akerman's past is not regained, but "irretrievable". Its presence in her art does not redeem it, it "provokes the bruising"
       - Mavor references the diary of Anne Frank, and the way that Frank interacted with the different terms for "mum" in Dutch (Mams/Mum, Mansa/Mumsie, Mans/Mums)
       - She references then Akerman's grandmother's diary, present in *To Walk Beside One's Shoelaces in an Empty Fridge* (and also in *Tomorrow We Move*, but she doesn't note this)
         - She refers to this journal as **"a mouthpiece to speak the unspeakable: Nelly's experiences at Auschwitz"** (unspeakable both because Nelly would not speak about them, and because of how horrifying they are)
@@ -320,12 +250,12 @@ bibliography:
         - Bruises are a common thread that weaves through this essay in a way I find quite striking
       - Sidonie (Chantal's grandmother), Nelly, Chantal, and Sylviane (Chantal's sister) have all written in the diary at one point or another
         - A generational object of mothers, daughters, trauma, memory, a true postmemorial object
-      - She references *In Search for Lost Time*, comparing her experience of hearing her mother's voice in an audio recording as if hearing her for the first time, like Marcel hearing his grandmother's voice on the phone for the first time:
+      - She references *In Search of Lost Time*, comparing her experience of hearing her mother's voice in an audio recording as if hearing her for the first time, like Marcel hearing his grandmother's voice on the phone for the first time:
         - "It is she, it is her voice that is speaking, that is there. But how far away it is"
-      - She references the concept of "desire for desire" in Adam Philips' book *On Kissing, Tickling and Being Bored: Psychoanalytic Essays on the Unexamined Life
+      - She references the concept of "desire for desire" in Adam Phillips' book *On Kissing, Tickling and Being Bored: Psychoanalytic Essays on the Unexamined Life*
       - She reproduces Louise Bourgeois' painting *Femme Maison*, which shows a woman's body attached to a little house, like a turtle shell. This recalls Chantal describing her mother as her home.
       - "Nelly was sacrificed as a Jew during the war and as a woman-wife-mother in the post-war culture of 1950s middle-class life"
-      - She references the concept of a "transitional object", which was a term invented by Donald Winnicott in the essay *Transitional Objects and *Transitional Phenomena* from his book *Playing and Reality*:
+      - She references the concept of a "transitional object", which was a term invented by Donald Winnicott in the essay *Transitional Objects and Transitional Phenomena* from his book *Playing and Reality*:
         - She discusses Akerman's installation *To Walk Next to One's Shoelaces in an Empty Fridge*, and how Chantal brings out Sidonie's journal to "play" with Nelly, making the diary into a kind of transitional object
         - However, Nelly, being broken by the camps, could not figure out how to play, and stays firmly in reality
       - Chantal was made to eat by Nelly, because Nelly had had times of not being able to. This made Chantal anxious about food, although she was just trying to please her mother.
@@ -344,41 +274,7 @@ bibliography:
       - Portrait of a Lazy Woman
       - Jeanne Dielman
       - Toute une nuit
-    notes: |
-      - Blackhurst argues that the usage of cigarettes in Akerman's films "mobilizes perennial Akerman questions of embodied experience --- or of how to confront the temporality and spatiality of existing as a body in the world --- alongside other, less theorized concerns."
-      - "A recurrent thematisation of smoking --- and specifically, of women smaking --- I argue, **hazes Akerman's persistent labeling as a minimalist formalist, and, via questions of gratuitousness, time-wasting, and feckless indulgence that smoking unfolds, opens space to conceive her as a sensualist**, or as someone who invests cinematic time in the afterlives of gestural desire."
-        - "hazes" is a word well-chosen here
-        - I totally buy the core thesis of the essay just from this quote
-        - I think it also runs up against the idea of corporeal cinema, feeling the film in your body
-      - She notes the "liminality" of cigarettes, which parallels Akerman's fascination with liminality in space
-      - "to smoke a cigarette [...] both functions as an indexing of time [...] but also as a means of circumventing it"
-      - She references Mary Ann Doane's book *The Emergence of Cinematic Time: Modernity, Contingency, the Archive* in speaking about "moments of contingency"
-        - "A cigarette --- a break in the circuit of the everyday, or in *Portrait d'une paresseuse*, a willful deferral of domestic labour --- telegraphs the contingency of a desire, or the fugitive life-span of pleasure"
-        - I struggle to understand exactly what Blackhurst is saying here. Perhaps reading some of the book that she references would help.
-      - She notes that smoking's **"unique gestural economy sections or apportions time"**, which is a phrase I like a lot
-        - Smoking is certainly different from other acts of the body like eating or drinking, in that the cigarette continues to burn: it measures time itself
-        - Of course food may get cold, or a drink lose its fizz, but it's not going to burn our fingers if we leave it, and won't go out of existence (at least in the amount of time in which we'd be looking at it)
-        - It also brings to mind the "cigarette break"; is this some action that is breaking up the time around it, or is the time around it just building towards the next cigarette break
-      - "smoking is an act not only fetishized by Akerman herself, but indelibly associated with maternal modes of agency"
-        - To support this, she invokes the notion of the "good-enough mother" from Melanie Klein and Donald Winnicott
-          - There is a hefty note on this, referencing Klein's essay *Notes on some Schizoid Mechanisms*, which suggests that a child is "besieged by primitive aggressive wishes towards the maternal subject".
-          - She noted two separate drives: one towards destroying, controling, possessing the mother; one toward accepting her as independent
-          - Apparently Klein was not talking about literal mothers, rather "the internal *maternal imago* organising the attendant traffic of the subject's psychic drives"
-          - Winnicott, a student of Klein's, then applied this to literal mothers, and developed the concept of "the good enough mother" in his essay *The Capacity to be Alone*
-          - The good-enough mother cultivates a separate sense of self in the child by slowly "disappointing" them
-        - "the disjunctive image of the mother who smokes, resonating with the oscillation between drives that marks Klein's thesis, persists as motif, putting pressure on prescribed feminine domestic roles"
-        - With these details, I begin to understand Blackhurst's note on the relationship between smoking and "maternal agency":
-          - Smoking---being associated with passing time idly, with useless luxury---being carried out by a mother is an **act of taking time and pleasure for themselves rather than being subject to the whims of the child**
-          - The "disjunctive image" that she identifies is the one of a person who has responsibility and is expected to sacrifice for another, but does not do so entirely at the expense of her own desires
-          - This is also the "pressure on prescribed feminine domestic roles": she's not necessarily expected to "not smoke", more that the ideas associated with smoking are counter to the expectations put upon her
-      - Blackhurst references Lesley Stern's essay [*Paths That Wind Through the Thicket of Things*](#paths-that-wind-through-the-thicket-of-things) (though referenced as *Paths Through the Thicket of Things* in the bibliography)
-        - Stern suggests that "where the gestural often goes unnoticed in the everyday, in the cinema [...] it moves into visibility"
-        - Blackhurst's follow up is very true:
-          - "To give shape to minor gestural economies and to render visible the 'images between the images' often elided by the history of film-making was a well-known aim of Chantal Akerman's broad corpus".
-            - The "images between the images" is a reference to [Margulies' book](#nothing-happens-chantal-akermans-hyperrealist-everyday)
-        - She says that Akerman had the ability to **"locate lyricism in the ordinary, and vitality in finite, perishable objects which circumscribe desires to withdraw from the world through temporal suspension, and reaffirm connection with it via an embodied, sensory and tactile act."**
-          - This also brings corporeal cinema to mind
-        - TODO more
+    notes_file: notes/smokescreens.md
         
   - title: '"Paths That Wind through the Thicket of Things"'
     author: Stern, Lesley
@@ -393,45 +289,12 @@ bibliography:
       - Jacques Lacan
     films:
       - Jeanne Dielman
-    notes: |
-      - The title is a quote from Siegfried Kracauer's book *Theory of Film: The Redemption of Physical Reality*:
-        - "Guided by film, then, we approach, if at all, ideas no longer on highways leading through the void but on paths that wind through the thicket of things."
-        - In other words, cinema grants us access to concepts through immersion in concrete, messy, material details rather than pure intellectual thought.
-      - Stern discusses *The Maltese Falcon* and the poem *The Gutman Variations*, which was inspired by it
-        - The bird in the film is not really a bird, it's a statuette
-        - "It is a thing that makes other things [...] happen [...] its value is functional, and its function [...] is primarily narrative. [...] The bird is his desire, but it is desire objectified."
-          - Pseudo-Lacanian for sure, but "object of desire" rather than "object-cause of desire"
-        - She questions whether "objects of desire" are all "commodities", drawing on concepts from Arjun Appadurai's essay *Introduction: commodities and the politics of value* from the book *The Social Life of Things: Commoditions in Cultural Perspective*
-          - See my [notes on the essay](#introduction-commodities-and-the-politics-of-value) for my wrestling with some of the concepts.
-          - She notes that the falcon was produced for purposes other than trade, but then becomes "diverted [...] into a trade trajectory."
-            - This idea of diversion is taken from Appadurai's essay, and simply means that the thing has strayed from the path usually followed by similar objects, and has become an object of trade, given value.
-      - Next, Stern looks at the "mutability" of things in the cinema, keeping the Maltese falcon as an example:
-        - "It is not fixed in its identity but has the capacity to be different things, sometimes simultaneously, but also at different times."
-        - Examples of these "different things" are the physical statue, the object of desire, a sign, an everyday object
-        - She invokes the language of anthropology to consider how things move in and out of different "regimes of value" and "spheres of exchange"
-      - Where the essay gets very relevant to Akerman is the next bit on reference and indexicality:
-        - "the moving image has a capacity to move the spectator, to generate affect. This cannot be explained merely by invoking referentiality. More plausible is the proposition that while the indexicality of the cinematic image creates an effect of material presence, the movement of the image simultaneously renders that presence potentially unstable and ephemeral. [...] the *movement* of the image invests the delineation of things with a particular affectivity."
-        - Take, for example, *D'est*. **The direct gaze of the camera looking at a social reality indexes that social reality, which reflexively grants the filmed frame materiality as we have a stable point of reference from which we can orient what we are looking at. However, the constant movement away from a given frame forces that materiality to slip into the past, which charges it with a sense of loss and affect.**
-      - Also relevant is the tying of objects in the film world to the senses of the viewer:
-        - "He holds in his hands something trussed up in old newspaper [...] so too at this moment do we feel it---the weight of it, its size, the feel of it all trussed up in paper and string. The affect of the moment is the ability of the image to elicit from us a sensory response."
-      - "gestural attention elicits a certain quality of thingness"
-      - "the quotidian provides a particularly illuminating way into understanding, first, certain cinematic operations and, second, the mutability of things in the cinema."
-      - "The terms *quotidian* and *histrionic* serve to delineate two fundamental but paradoxical cinematic propensities. My contention is not that these are two utterly distinct modalities but that they are two impulses always and to varying degrees present in cinema."
-      - She directly references *Jeanne Dielman*: "a fiction film preoccupied by the quotidian, a drama that assimilates to itself a range of documentary techniques but that is nevertheless far removed from 'everyday' cinema [...]"
-        - She describes Akerman's direction as "more demonstrative, more ostensive", in that it inserts itself into the space rather than trying to remain invisible
-      - She defines another axis separate from quotidian/histrionic, labeled *inflation* and *deflation*:
-        - "Inflation involves as ostensive propensity, an exaggeration or foregrounding of the cinematic codes [...]. Deflation, on the other hand, involves a playing down of the codes, an intensive, rather than ostensive, propensity."
-      - She suggests that, in *Jeanne Dielman*, "all the cinematic codes are inflated." I wouldn't say so. Certainly some are, but many are intentionally deflated: no dramatic camera movement, inflated score, in-your-face editing.
-        - She defends this position with "a diegetic obsessiveness is reiterated by several cinematic codes, the conflation serving to generate in incipiently histrionic propensity"
-        - I think it's more that the **deflated cinematic codes in the film *heighten* the inflated aspects, and therefore also serve to push dramatic aspects that would seem just out of the realms of the quotidian in the context of most other films into the realm of histrionics**.
-          - I think this is ultimately what Stern is getting at, but some of her assertions don't lead me down that path easily.
-      - Stern discusses how quotidian objects in the cinema become "invested with drama, histrionically inflected"
-      - **"Some objects seem to want, more than other objects, to be there"**
+    notes_file: notes/paths-that-wind-through-the-thicket-of-things.md
         
   - title: "Introduction: commodities and the politics of value"
     author: Appadurai, Arjun
     in:
-      title: "The Social Life of Things: Commoditions in Cultural Perspective"
+      title: "The Social Life of Things: Commodities in Cultural Perspective"
       year: 1986
       publisher: Cambridge
     pages: 3-63
@@ -577,11 +440,11 @@ bibliography:
     pages: 31-37
     notes: |
       - Originally published in 1948 in *L'Écran français*
-      - This was one of the foundational essays that lead to auteur theory
+      - This was one of the foundational essays that led to auteur theory
       - Argues that cinema can be used to tackle any subject, not simply tell visual stories
         - This is very relevant for Akerman, who encodes deep philosophical and literary ideas into her films
       - This is a very concise and clear essay, very worth reading in its entirety
-      - Astruc gives the film *L'Espoir* (1939) as an example of a film in which the cinematic language is exactly equivalent of literary language, suggesting that it may be the first film to do so
+      - Astruc gives the film *L'Espoir* (1939) as an example of a film in which the cinematic language is exactly equivalent to literary language, suggesting that it may be the first film to do so
       - Interestingly, he speaks with some disdain of "poetic documentaries" and Surrealist films and the suggestion that these are the only way to break free of regular commercial filmmaking
       - "[...] I would like to call this new age of cinema the age of caméra-stylo (camera-pen). This metaphor has a very precise sense. By it I mean that the cinema will gradually break free from the tyranny of what is visual, from the image for its own sake, from the immediate and concrete demands of the narrative, to become **a means of writing just as flexible and subtle as written language**."
       - "It must be understood that up to now the cinema has been nothing more than a show. This is due to basic fact that all films are projected in an auditorium. But with the development of 16mm and television, the day is not far off when everyone will possess a projector, will go to the local bookstore and hire films written on any subject, of any form, from literary criticism and novels to mathematics, history, and general science. From that moment on, it will no longer be possible to speak cinema. There will be several cinemas just as today there are several literatures, for the cinema, like literature, is not so much a particular art as a language which can express any sphere of thought."
@@ -641,7 +504,7 @@ bibliography:
       - Rather than the formal techniques employed representing a sense of interiority, the camera is held at a distance, and the interiority is represented by the performance and text:
         - "the emphasis on depicting unconscious processes, as opposed to evoking the unconscious through organised structures of the gaze"
       - Denying a "point-of-view" perspective and instead being an observer
-      - Subjectivity constructed through sustained duration that invite's the viewer's speculation about Jeanne's thoughts
+      - Subjectivity constructed through sustained duration that invites the viewer's speculation about Jeanne's thoughts
       - Says that Jeanne's "desires escape articulation", which I think is connected to Lacanian ideas of desire and lack, l'objet petit a, etc.
       - Discusses the absolute truth of an event, how the film conceptualises this as impossible, and that it places the viewer in the centre of meaning-making rather than being authoritative
       - This last point also reminds me of Toshio Matsumoto's ideas about subjectivity and involving the viewer in meaning-making to push for political engagement
@@ -680,7 +543,7 @@ bibliography:
         - "**The act of walking is to the urban system what the speech act is to language or to the statements uttered.** At the most elementary level, it has a triple 'enunciative' function: it is a process of appropriation of the topographical system on the part of the pedestrian (just as the speaker appropriates and takes on the language); it is a spatial acting-out of the place (just as the speech act is an acoustic acting-out of language); and it implies relations among differentiated positions, that is, among pragmatic 'contracts' in the form of movements (just as verbal enunciation is an 'allocution,' 'posits another opposite' the speaker and puts contracts between interlocutors into action). It thus seems possible to give a preliminary definition of walking as a space of enunciation."
         - Akerman is very concerned with communication, or blockages in communication, and this posits that her interest in cities and the relationship between them and the body/mind is also a furtherance of this concern
       - "**By constructing her own autobiography through the reading of her mother's words, by thus paralleling their autobiographical acts, Akerman demonstrates that subjectivity is a function of connections to others**, is constructed within a social context, that it arises and articulates itself only through its relation to others."
-      - Addresses Giuliana Burno's idea of "the touristic gaze"
+      - Addresses Giuliana Bruno's idea of "the touristic gaze"
       - Defines the architect-subject as generally male and the pedestrian-subject as generally female
         - "The construction of the self becomes a spatial issue; gender relations are written onto the body of the city, shaping it and shaped by it."
       - Identifies the spaces hidden at the high vantage point as female, by way of the female gendering of "chora" (via Elizabeth Grosz); I'm not sure I totally buy this, but it's something to ponder
@@ -712,7 +575,7 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: My Mother's Prison
-    author: Shrier, Daniella
+    author: Shreir, Daniella
     in:
       title: London Review of Books
       volume: 48
@@ -828,7 +691,7 @@ bibliography:
     notes: |
       - Short article preceding an interview with Akerman
       - There is a strong, terse description of how the film constructs subjectivity through non-traditional means
-        - "The system of subjective shots is eliminated and with it a logic of spatial matches rationalized by the interest of various characters, The logic of the organization of shots reverts to the camera and its marked controller, a feminist filmmaker."
+        - "The system of subjective shots is eliminated and with it a logic of spatial matches rationalized by the interest of various characters. The logic of the organization of shots reverts to the camera and its marked controller, a feminist filmmaker."
         - That is, **because the film denies a subject, Akerman herself becomes the subject by default**
   - title: Chantal Akerman on Jeanne Dielman
     in:
@@ -879,7 +742,7 @@ bibliography:
       - Franz Kafka
       - Deleuze & Guattari
     notes: |
-      - Akerman says she had only seen a couple of Warhol films, counter to what a some sources say about her being heavily influenced by his work
+      - Akerman says she had only seen a couple of Warhol films, counter to what some sources say about her being heavily influenced by his work
       - "when I first did [Hotel Monterey], I didn't know exactly how it would look. But I directed the shots like this: I put the camera down, found the frame, and when I felt the shot was finished, stopped it. So the shots are exactly as long as I had the feeling of them inside myself."
         - This reminds me of the [Every Frame a Painting video essay on editing](https://www.youtube.com/watch?v=3Q3eITC01Fg)
       - "When you look at a picture, if you look just one second, you get the information, 'that's a corridor.' But after a while you forget it's a corridor; you just see that it's yellow, red; that it's lines; and then again it comes back as a corridor. If you don't stay long enough, if you don't stare, you will never forget that this is information about a corridor"
@@ -1054,7 +917,7 @@ to_read_list:
     author: Doane, Mary Ann
     year: 2002
     publisher: Harvard University Press
-  - title: "Powers of Horror: An Essay of Abjection"
+  - title: "Powers of Horror: An Essay on Abjection"
     author: Kristeva, Julia
     year: 1982
     publisher: Columbia University Press

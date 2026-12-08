@@ -1,0 +1,33 @@
+- The title is a quote from Siegfried Kracauer's book *Theory of Film: The Redemption of Physical Reality*:
+  - "Guided by film, then, we approach, if at all, ideas no longer on highways leading through the void but on paths that wind through the thicket of things."
+  - In other words, cinema grants us access to concepts through immersion in concrete, messy, material details rather than pure intellectual thought.
+- Stern discusses *The Maltese Falcon* and the poem *The Gutman Variations*, which was inspired by it
+  - The bird in the film is not really a bird, it's a statuette
+  - "It is a thing that makes other things [...] happen [...] its value is functional, and its function [...] is primarily narrative. [...] The bird is his desire, but it is desire objectified."
+    - Pseudo-Lacanian for sure, but "object of desire" rather than "object-cause of desire"
+  - She questions whether "objects of desire" are all "commodities", drawing on concepts from Arjun Appadurai's essay *Introduction: commodities and the politics of value* from the book *The Social Life of Things: Commodities in Cultural Perspective*
+    - See my [notes on the essay](#introduction-commodities-and-the-politics-of-value) for my wrestling with some of the concepts.
+    - She notes that the falcon was produced for purposes other than trade, but then becomes "diverted [...] into a trade trajectory."
+      - This idea of diversion is taken from Appadurai's essay, and simply means that the thing has strayed from the path usually followed by similar objects, and has become an object of trade, given value.
+- Next, Stern looks at the "mutability" of things in the cinema, keeping the Maltese falcon as an example:
+  - "It is not fixed in its identity but has the capacity to be different things, sometimes simultaneously, but also at different times."
+  - Examples of these "different things" are the physical statue, the object of desire, a sign, an everyday object
+  - She invokes the language of anthropology to consider how things move in and out of different "regimes of value" and "spheres of exchange"
+- Where the essay gets very relevant to Akerman is the next bit on reference and indexicality:
+  - "the moving image has a capacity to move the spectator, to generate affect. This cannot be explained merely by invoking referentiality. More plausible is the proposition that while the indexicality of the cinematic image creates an effect of material presence, the movement of the image simultaneously renders that presence potentially unstable and ephemeral. [...] the *movement* of the image invests the delineation of things with a particular affectivity."
+  - Take, for example, *D'est*. **The direct gaze of the camera looking at a social reality indexes that social reality, which reflexively grants the filmed frame materiality as we have a stable point of reference from which we can orient what we are looking at. However, the constant movement away from a given frame forces that materiality to slip into the past, which charges it with a sense of loss and affect.**
+- Also relevant is the tying of objects in the film world to the senses of the viewer:
+  - "He holds in his hands something trussed up in old newspaper [...] so too at this moment do we feel it---the weight of it, its size, the feel of it all trussed up in paper and string. The affect of the moment is the ability of the image to elicit from us a sensory response."
+- "gestural attention elicits a certain quality of thingness"
+- "the quotidian provides a particularly illuminating way into understanding, first, certain cinematic operations and, second, the mutability of things in the cinema."
+- "The terms *quotidian* and *histrionic* serve to delineate two fundamental but paradoxical cinematic propensities. My contention is not that these are two utterly distinct modalities but that they are two impulses always and to varying degrees present in cinema."
+- She directly references *Jeanne Dielman*: "a fiction film preoccupied by the quotidian, a drama that assimilates to itself a range of documentary techniques but that is nevertheless far removed from 'everyday' cinema [...]"
+  - She describes Akerman's direction as "more demonstrative, more ostensive", in that it inserts itself into the space rather than trying to remain invisible
+- She defines another axis separate from quotidian/histrionic, labeled *inflation* and *deflation*:
+  - "Inflation involves an ostensive propensity, an exaggeration or foregrounding of the cinematic codes [...]. Deflation, on the other hand, involves a playing down of the codes, an intensive, rather than ostensive, propensity."
+- She suggests that, in *Jeanne Dielman*, "all the cinematic codes are inflated." I wouldn't say so. Certainly some are, but many are intentionally deflated: no dramatic camera movement, inflated score, in-your-face editing.
+  - She defends this position with "a diegetic obsessiveness is reiterated by several cinematic codes, the conflation serving to generate an incipiently histrionic propensity"
+  - I think it's more that the **deflated cinematic codes in the film *heighten* the inflated aspects, and therefore also serve to push dramatic aspects that would seem just out of the realms of the quotidian in the context of most other films into the realm of histrionics**.
+    - I think this is ultimately what Stern is getting at, but some of her assertions don't lead me down that path easily.
+- Stern discusses how quotidian objects in the cinema become "invested with drama, histrionically inflected"
+- **"Some objects seem to want, more than other objects, to be there"**

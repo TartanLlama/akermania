@@ -19,10 +19,10 @@
   - For example, this quote: "Actor. The 'to-and-fro of the character in front of his nature' forces the public to look for talent on his face, instead of the enigma peculiar to each living creature."
   - This is directly counter to much of the acting performances in Akerman's work, which, as [Margulies](#nothing-happens-chantal-akermans-hyperrealist-everyday) notes, oscillate between literal and figurative registers
   - Ultimately, I think **Bresson and Akerman often reach a similar end effect, but it seems that it is through very different, almost opposite means**
-  - One could say that they both reach a level of opacity in the presentation of the character, but the opacity is achieved is informed by conflicting philosophical approaches
+  - One could say that they both reach a level of opacity in the presentation of the character, but how the opacity is achieved is informed by conflicting philosophical approaches
   - However, they both align on the idea that the actor should have some secret that is not revealed to the audience, and may not even be fully known to the actor themselves
 - "What is for the eye must not duplicate what is for the ear"
-  - This is a great quote for Je, te, il, elle, and the unsynced voiceover in the first section
+  - This is a great quote for Je, tu, il, elle, and the unsynced voiceover in the first section
 - The whole book is filled with gems; Bresson had quite the talent for stripped down writing as well as images. Here are some of my other choice quotes:
   - "Cinematograph is a writing with images in movement and with sounds."
   - "An actor in cinematography might as well be in a foreign country. He does not speak its language"

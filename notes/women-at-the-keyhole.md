@@ -1,6 +1,6 @@
 #### Autobiography and authorial fiction
 
-- I read the chapter "Mistresses of Discrepancy", which focuses *Je, tu, il, elle* and Ulrike Ottinger's *Ticket of No Return*
+- I read the chapter "Mistresses of Discrepancy", which focuses on *Je, tu, il, elle* and Ulrike Ottinger's *Ticket of No Return*
 - Begins with reference to Dorothy Arzner, who worked within the Hollywood studio system in the golden age
 - Considers female friendship and lesbian marginality
 - Argues that, while some lesbian autobiographical filmmakers, like Diane Kurys, have their self-representation "wrapped in a fiction of the author that is totally compatible with the fictions of narrative cinema" whereas Akerman appears "in ways that expose and undermine those fictions, not only because of the explicit lesbian desire which defines the relationship of [Akerman to her film text], but more specifically because of how that desire is represented, through the exposition of pain, narcissism, infantilism, and neediness"
@@ -14,7 +14,7 @@
     - Rolling around in a somewhat violent, animalistic manner
     - Slow, sensuous kissing
     - Oral
-  - I certainly see how the third part mirrors the eating sequence that directly preceeds the sex scene, but the first two parts seem less clearly connected to me
+  - I certainly see how the third part mirrors the eating sequence that directly precedes the sex scene, but the first two parts seem less clearly connected to me
   - Regardless, it's an interesting observation. I guess one could see the rolling around, the "friction" as the friction that "Julie" feels against her place in life and her own body in the first segment. I would hardly describe the second act as like sensuous kissing though.
 - "**Lesbian representation highlights contradiction in particularly strong ways, for lesbianism is both lure and threat for patriarchal culture as well as for feminism**, and it challenges a model of signification in which masculinity and activity, femininity and passivity, are always symmetrically balanced."
   - Points to the rejection of binaries in sexuality and gender in their political dimension
@@ -35,7 +35,7 @@
 - The ideas about control over a space is interesting: how Akerman/Julie shifts between different amounts of authorship/control over the physical places she inhabits
   - **"Akerman is defined both as contained by—and occasionally even imprisoned by—the space that surrounds her, and as a powerful controller of that space."**
   - Mayne argues that "in the first [part] Akerman seems more contained by her surroundings, and in the last she exercises more control over them"
-  - I disagree with this. I think that in the first part, she is in control of her space is as much as she reconfigures it to represent her interiority. In the last part, she is a guest, and only for some time (as she explicitly says she will be leaving in the morning).
+  - I disagree with this. I think that in the first part, she is in control of her space in as much as she reconfigures it to represent her interiority. In the last part, she is a guest, and only for some time (as she explicitly says she will be leaving in the morning).
   - Mayne thinks that the second part is somewhere in-between, which I'm also not sure I agree with, as she is in a very transitory space that is not of her design
   - She also discusses the primary female gendering of the space in the first segment, by way of Lacan's symbolic order:
     - "[the film evokes] a female world that exists prior to or outside the realm of the symbolic order, an order determined by the regulation of the body and the simultaneous economy of the family and the word"
