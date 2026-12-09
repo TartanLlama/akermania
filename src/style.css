@@ -59,6 +59,26 @@ body {
     line-height: 1.6;
 }
 
+.skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 4;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--dark-border);
+    background: var(--background);
+    color: var(--primary);
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: none;
+}
+
+.content:focus {
+    outline: none;
+}
+
 button,
 input {
     font-family: inherit;

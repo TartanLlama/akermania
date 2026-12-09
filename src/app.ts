@@ -327,6 +327,62 @@ document.addEventListener('DOMContentLoaded', () => {
     expandAllButton.addEventListener('click', expandAll);
     collapseAllButton.addEventListener('click', collapseAll);
 
+    function makeFilterListNavigable(list: HTMLElement) {
+        const buttons = [...list.querySelectorAll('button')] as HTMLElement[];
+        if (!buttons.length) return;
+        for (const [index, button] of buttons.entries()) {
+            button.tabIndex = index === 0 ? 0 : -1;
+        }
+        list.addEventListener('keydown', event => {
+            const index = buttons.indexOf(document.activeElement as HTMLElement);
+            if (index === -1) return;
+            let nextIndex;
+            switch (event.key) {
+                case 'ArrowRight': case 'ArrowDown': nextIndex = (index + 1) % buttons.length; break;
+                case 'ArrowLeft': case 'ArrowUp': nextIndex = (index - 1 + buttons.length) % buttons.length; break;
+                case 'Home': nextIndex = 0; break;
+                case 'End': nextIndex = buttons.length - 1; break;
+                default: return;
+            }
+            event.preventDefault();
+            buttons[index].tabIndex = -1;
+            buttons[nextIndex].tabIndex = 0;
+            buttons[nextIndex].focus();
+        });
+    }
+    for (const list of document.querySelectorAll('.filter-list')) {
+        makeFilterListNavigable(list as HTMLElement);
+    }
+
+    // '/' jumps to the search box from anywhere outside a text field
+    document.addEventListener('keydown', event => {
+        if (event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey) {
+            const active = document.activeElement;
+            if (active instanceof HTMLInputElement || active instanceof HTMLTextAreaElement) return;
+            event.preventDefault();
+            // On mobile the search lives in the drawer, so open it first
+            if (mobileFilters.matches && !filters.classList.contains('is-open')) filterToggle.click();
+            searchInput.focus();
+            searchInput.select();
+        }
+        if (event.key === 'Escape' && filters.classList.contains('is-open')) {
+            closeFilterDrawer();
+        }
+    });
+
+    // Escape in the search box clears it first, then blurs
+    searchInput.addEventListener('keydown', event => {
+        if (event.key !== 'Escape') return;
+        if (searchInput.value) {
+            event.stopPropagation();
+            searchInput.value = '';
+            state.query = '';
+            applyFilters();
+        } else {
+            searchInput.blur();
+        }
+    });
+
     restoreFiltersFromUrl();
     applyFilters();
 
