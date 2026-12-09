@@ -187,6 +187,16 @@ function resolveEntryNotes(item) {
     return item.notes || '';
 }
 
+function validateInternalAnchors(html) {
+    const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));
+    const brokenAnchors = [...html.matchAll(/\bhref="#([^"]+)"/g)]
+        .map(match => match[1])
+        .filter(anchor => !ids.has(anchor));
+    if (brokenAnchors.length) {
+        throw new Error(`Internal links to missing anchors: ${[...new Set(brokenAnchors)].map(a => `#${a}`).join(', ')}`);
+    }
+}
+
 function generateBibliographyHtml(bibliography, refLookup) {
     const usedIds = new Set();
 
@@ -318,6 +328,9 @@ try {
         .replace('{{bibliography}}', bibliographyHtml);
 
     const formatted = await format(generated, { parser: 'html' });
+
+    validateInternalAnchors(formatted);
+
     fs.writeFileSync('dist/index.html', formatted);
     console.log('index.html generated successfully.');
 } catch (e) {
