@@ -13,6 +13,9 @@
   "license": "CC-BY-4.0",
   "author": "Sy Brand",
   "main": "scripts/build.mts",
+  "engines": {
+    "node": ">=24"
+  },
   "type": "commonjs",
   "scripts": {
     "build": "node scripts/build.mts",
