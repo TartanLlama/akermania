@@ -1,29 +1,30 @@
-import { load } from 'js-yaml'
-import fs from 'fs'
-import { execFileSync } from 'child_process'
-import { marked } from 'marked'
-import { smartypants } from 'smartypants'
-import mustache from 'mustache'
-import { format } from 'prettier'
-import slugify from 'slugify'
-import { Cite, plugins } from '@citation-js/core'
-import '@citation-js/plugin-csl'
-import { parse as parseCslName } from '@citation-js/name'
-import escapeHtml from 'escape-html'
-import { parse as parseHtml, HTMLElement, TextNode } from 'node-html-parser'
-import type { Entry, Container, Film, GlossaryEntry, Notes, TagGroup } from './types.js'
-import type { CSL, CSLName, CSLDate } from '@citation-js/core'
+import { load } from 'js-yaml';
+import fs from 'fs';
+import { execFileSync } from 'child_process';
+import { marked } from 'marked';
+import { smartypants } from 'smartypants';
+import mustache from 'mustache';
+import { format } from 'prettier';
+import slugify from 'slugify';
+import { Cite, plugins } from '@citation-js/core';
+import '@citation-js/plugin-csl';
+import { parse as parseCslName } from '@citation-js/name';
+import escapeHtml from 'escape-html';
+import { parse as parseHtml, HTMLElement, TextNode } from 'node-html-parser';
+import type { Entry, Container, Film, GlossaryEntry, Notes, TagGroup } from './types.js';
+import type { CSL, CSLName, CSLDate } from '@citation-js/core';
 
 // Get pretty quotes, dashes, and ellipses
 marked.use({ hooks: { postprocess: html => smartypants(html, '2') } });
 
 plugins.config.get('@csl').styles.add(
     'chicago-author-date',
-    fs.readFileSync(new URL('./chicago-author-date-17th-edition.csl', import.meta.url), 'utf8')
+    fs
+        .readFileSync(new URL('./chicago-author-date-17th-edition.csl', import.meta.url), 'utf8')
         // Chicago replaces repeated authors in consecutive entries with a
         // 3-em dash, but our entries are displayed independently and in a
         // different order, so every entry needs its author spelled out.
-        .replace(/\s+subsequent-author-substitute(-rule)?="[^"]*"/g, '')
+        .replace(/\s+subsequent-author-substitute(-rule)?="[^"]*"/g, ''),
 );
 
 const collator = new Intl.Collator('en', { sensitivity: 'base', ignorePunctuation: true });
@@ -110,7 +111,7 @@ function linkifyUrls(element: HTMLElement) {
         } else if (node instanceof TextNode && node.rawText.includes('http')) {
             const linkified = node.rawText.replace(
                 /https?:\/\/\S*[^\s.,;)]/g,
-                url => `<a href="${url}" target="_blank" rel="noreferrer">${url}</a>`
+                url => `<a href="${url}" target="_blank" rel="noreferrer">${url}</a>`,
             );
             element.exchangeChild(node, parseHtml(linkified));
         }
@@ -125,14 +126,16 @@ function buildCitations(cslItems: CSL[]) {
         lang: 'en-US',
         asEntryArray: true,
     });
-    return new Map(entries.map(([id, html]) => {
-        // citeproc wraps each entry in <div class="csl-entry">...</div>, but
-        // the citation is placed in our own markup, so keep only the contents
-        const entry = parseHtml(html).querySelector('.csl-entry');
-        if (!entry) throw new Error(`citeproc returned no .csl-entry wrapper for "${id}"`);
-        linkifyUrls(entry);
-        return [id, entry.innerHTML.trim()];
-    }));
+    return new Map(
+        entries.map(([id, html]) => {
+            // citeproc wraps each entry in <div class="csl-entry">...</div>, but
+            // the citation is placed in our own markup, so keep only the contents
+            const entry = parseHtml(html).querySelector('.csl-entry');
+            if (!entry) throw new Error(`citeproc returned no .csl-entry wrapper for "${id}"`);
+            linkifyUrls(entry);
+            return [id, entry.innerHTML.trim()];
+        }),
+    );
 }
 
 function sectionCount(count: number, singular: string, plural = `${singular}s`, attributes = '') {
@@ -145,17 +148,19 @@ function generateGlossaryHtml(glossary: GlossaryEntry[]) {
     return `
       ${sectionCount(glossary.length, 'entry', 'entries')}
       <div id="glossary">
-        ${glossary.map((entry) => {
-        const notesHtml = entry.notes ? marked.parse(entry.notes) : '';
+        ${glossary
+            .map(entry => {
+                const notesHtml = entry.notes ? marked.parse(entry.notes) : '';
 
-        return `
+                return `
               <article class="glossary-card">
                 <h3>${escapeHtml(entry.name)}</h3>
                 <p>${escapeHtml(entry.definition || '')}</p>
                 ${notesHtml}
               </article>
             `;
-    }).join('\n')}
+            })
+            .join('\n')}
       </div>
     `;
 }
@@ -163,33 +168,43 @@ function generateGlossaryHtml(glossary: GlossaryEntry[]) {
 const entrySlug = (item: { title: string }) => slugify(item.title, { lower: true, strict: true });
 
 function generateToReadListHtml(reading_list: Entry[], citations: Map<string, string>) {
-    return sectionCount(reading_list.length, 'entry', 'entries') + reading_list.map((item) => {
-        return `
+    return (
+        sectionCount(reading_list.length, 'entry', 'entries') +
+        reading_list
+            .map(item => {
+                return `
             <article class="entry">
                 <h3 class="title">${escapeHtml(item.title)}</h3>
                 <p class="citation">${citations.get(`to-read-${entrySlug(item)}`)}</p>
             </article>
         `;
-    }).join('\n');
+            })
+            .join('\n')
+    );
 }
 
 function generateFilmographyHtml(films: Film[]) {
     if (!Array.isArray(films)) throw new Error('films must be a list');
 
-    return sectionCount(films.length, 'film') + films.map(film => {
-        const title = escapeHtml(film.title);
-        const tagsHtml = film.tags?.length
-            ? `<p class="tags">Tags: ${film.tags.map(escapeHtml).join(', ')}</p>`
-            : '';
-        const notesHtml = film.notes ? marked.parse(film.notes) : '';
-        return `
+    return (
+        sectionCount(films.length, 'film') +
+        films
+            .map(film => {
+                const title = escapeHtml(film.title);
+                const tagsHtml = film.tags?.length
+                    ? `<p class="tags">Tags: ${film.tags.map(escapeHtml).join(', ')}</p>`
+                    : '';
+                const notesHtml = film.notes ? marked.parse(film.notes) : '';
+                return `
             <article class="film-record">
                 <h3>${title} (${film.year})</h3>
                 ${tagsHtml}
                 ${notesHtml}
             </article>
         `;
-    }).join('\n');
+            })
+            .join('\n')
+    );
 }
 
 // I support two ways of specifying notes: `notes` and `notes_file`
@@ -207,39 +222,42 @@ function validateInternalAnchors(html: string) {
         .map(match => match[1])
         .filter(anchor => !ids.has(anchor));
     if (brokenAnchors.length) {
-        throw new Error(`Internal links to missing anchors: ${[...new Set(brokenAnchors)].map(a => `#${a}`).join(', ')}`);
+        throw new Error(
+            `Internal links to missing anchors: ${[...new Set(brokenAnchors)].map(a => `#${a}`).join(', ')}`,
+        );
     }
 }
 
 function generateBibliographyHtml(bibliography: Entry[], citations: Map<string, string>) {
     const usedIds = new Set();
 
-    return sectionCount(bibliography.length, 'result', 'results', ' id="results-count" aria-live="polite"') + bibliography.map((item) => {
-        const entryId = entrySlug(item);
-        if (usedIds.has(entryId)) {
-            throw new Error(`Duplicate bibliography slug "${entryId}" for title "${item.title}"`);
-        }
-        usedIds.add(entryId);
+    return (
+        sectionCount(bibliography.length, 'result', 'results', ' id="results-count" aria-live="polite"') +
+        bibliography
+            .map(item => {
+                const entryId = entrySlug(item);
+                if (usedIds.has(entryId)) {
+                    throw new Error(`Duplicate bibliography slug "${entryId}" for title "${item.title}"`);
+                }
+                usedIds.add(entryId);
 
-        const entryNotes = resolveEntryNotes(item);
-        const notesHtml = entryNotes
-            ? `<details class="notes-panel" open>
+                const entryNotes = resolveEntryNotes(item);
+                const notesHtml = entryNotes
+                    ? `<details class="notes-panel" open>
                 <summary>Notes</summary>
                 <div class="notes">${marked.parse(entryNotes)}</div>
               </details>`
-            : '';
+                    : '';
 
-        const tagsHtml = item.tags
-            ? `<p class="tags">Tags: ${item.tags.map(escapeHtml).join(', ')}</p>`
-            : '';
-        const filmsHtml = item.films
-            ? `<p class="films">Films: ${item.films.map(escapeHtml).join(', ')}</p>`
-            : '';
+                const tagsHtml = item.tags ? `<p class="tags">Tags: ${item.tags.map(escapeHtml).join(', ')}</p>` : '';
+                const filmsHtml = item.films
+                    ? `<p class="films">Films: ${item.films.map(escapeHtml).join(', ')}</p>`
+                    : '';
 
-        const tagsData = item.tags ? escapeHtml(item.tags.join('|')) : '';
-        const filmsData = item.films ? escapeHtml(item.films.join('|')) : '';
+                const tagsData = item.tags ? escapeHtml(item.tags.join('|')) : '';
+                const filmsData = item.films ? escapeHtml(item.films.join('|')) : '';
 
-        return `
+                return `
             <article class="entry" data-tags="${tagsData}" data-films="${filmsData}">
                 <h3 class="title" id="${entryId}"><a class="title-anchor" href="#${entryId}">${escapeHtml(item.title)}</a></h3>
                 <p class="citation">${citations.get(entryId)}</p>
@@ -248,7 +266,9 @@ function generateBibliographyHtml(bibliography: Entry[], citations: Map<string, 
                 ${notesHtml}
             </article>
         `;
-    }).join('\n');
+            })
+            .join('\n')
+    );
 }
 
 // Each content/*.yaml file holds distinct top-level keys of the site data
@@ -292,18 +312,25 @@ function generateTagFilterHtml(tagGroups: TagGroup[], tags: Set<string>): string
 
     return `
         <div id="tag-list">
-          ${tagGroups.map(group => `
+          ${tagGroups
+              .map(
+                  group => `
             <section class="tag-group">
               <h4>${escapeHtml(group.name)}</h4>
               <div class="filter-list">
                 ${group.tags
                     .filter(tag => tags.has(tag))
                     .sort(compareText)
-                    .map(tag => `<button type="button" class="tag" data-tag="${escapeHtml(tag)}" aria-pressed="false">${escapeHtml(tag)}</button>`)
+                    .map(
+                        tag =>
+                            `<button type="button" class="tag" data-tag="${escapeHtml(tag)}" aria-pressed="false">${escapeHtml(tag)}</button>`,
+                    )
                     .join('\n')}
               </div>
             </section>
-          `).join('\n')}
+          `,
+              )
+              .join('\n')}
         </div>
     `;
 }
@@ -311,7 +338,13 @@ function generateTagFilterHtml(tagGroups: TagGroup[], tags: Set<string>): string
 function generateFilmFilterHtml(films: Set<string>): string {
     return `
         <div class="filter-list">
-          ${Array.from(films).sort(compareText).map(film => `<button type="button" class="film" data-film="${escapeHtml(film)}" aria-pressed="false">${escapeHtml(film)}</button>`).join('\n')}
+          ${Array.from(films)
+              .sort(compareText)
+              .map(
+                  film =>
+                      `<button type="button" class="film" data-film="${escapeHtml(film)}" aria-pressed="false">${escapeHtml(film)}</button>`,
+              )
+              .join('\n')}
         </div>
     `;
 }
@@ -323,7 +356,9 @@ function writeStaticAssets() {
         fs.cpSync(`src/${asset}`, `dist/${asset}`, { recursive: true });
     }
 
-    execFileSync(process.execPath, ['node_modules/typescript/lib/tsc.js', '-p', 'tsconfig.app.json'], { stdio: 'inherit' });
+    execFileSync(process.execPath, ['node_modules/typescript/lib/tsc.js', '-p', 'tsconfig.app.json'], {
+        stdio: 'inherit',
+    });
 }
 
 async function buildSite() {
@@ -356,7 +391,9 @@ async function buildSite() {
     validateInternalAnchors(formatted);
 
     fs.writeFileSync('dist/index.html', formatted);
-    console.log(`Built dist/index.html: ${bibliography.length} bibliography entries, ${filmography.length} films, ${glossary.length} glossary terms, ${toReadList.length} to read.`);
+    console.log(
+        `Built dist/index.html: ${bibliography.length} bibliography entries, ${filmography.length} films, ${glossary.length} glossary terms, ${toReadList.length} to read.`,
+    );
 }
 
 try {

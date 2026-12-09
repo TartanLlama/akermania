@@ -99,9 +99,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (event.button !== 0) return;
         event.preventDefault();
         // Preserve the grab point on the thumb, or center it on a track click.
-        thumbOffset = event.target === filterScrollbarThumb
-            ? event.clientY - filterScrollbarThumb.getBoundingClientRect().top
-            : filterScrollbarThumb.offsetHeight / 2;
+        thumbOffset =
+            event.target === filterScrollbarThumb
+                ? event.clientY - filterScrollbarThumb.getBoundingClientRect().top
+                : filterScrollbarThumb.offsetHeight / 2;
         filterScrollbar.setPointerCapture(event.pointerId);
         scrollFiltersFromPointer(event);
     });
@@ -114,13 +115,26 @@ document.addEventListener('DOMContentLoaded', () => {
         if (event.target !== filterControls) return;
         const scrollRange = filterControls.scrollHeight - filterControls.clientHeight;
         switch (event.key) {
-            case 'ArrowDown': filterControls.scrollTop += 40; break;
-            case 'ArrowUp': filterControls.scrollTop -= 40; break;
-            case 'PageDown': filterControls.scrollTop += filterControls.clientHeight; break;
-            case 'PageUp': filterControls.scrollTop -= filterControls.clientHeight; break;
-            case 'Home': filterControls.scrollTop = 0; break;
-            case 'End': filterControls.scrollTop = scrollRange; break;
-            default: return;
+            case 'ArrowDown':
+                filterControls.scrollTop += 40;
+                break;
+            case 'ArrowUp':
+                filterControls.scrollTop -= 40;
+                break;
+            case 'PageDown':
+                filterControls.scrollTop += filterControls.clientHeight;
+                break;
+            case 'PageUp':
+                filterControls.scrollTop -= filterControls.clientHeight;
+                break;
+            case 'Home':
+                filterControls.scrollTop = 0;
+                break;
+            case 'End':
+                filterControls.scrollTop = scrollRange;
+                break;
+            default:
+                return;
         }
         event.preventDefault();
     });
@@ -282,7 +296,7 @@ document.addEventListener('DOMContentLoaded', () => {
         syncUrlWithState();
     }
 
-    searchInput.addEventListener('input', (event) => {
+    searchInput.addEventListener('input', event => {
         state.query = (event.target as HTMLInputElement).value;
         applyFilters();
     });
@@ -327,32 +341,68 @@ document.addEventListener('DOMContentLoaded', () => {
     expandAllButton.addEventListener('click', expandAll);
     collapseAllButton.addEventListener('click', collapseAll);
 
-    function makeFilterListNavigable(list: HTMLElement) {
-        const buttons = [...list.querySelectorAll('button')] as HTMLElement[];
-        if (!buttons.length) return;
+    const filterGroups = ([...document.querySelectorAll('.bibliography-actions, .filter-list')] as HTMLElement[])
+        .map(list => [...list.querySelectorAll('button')] as HTMLElement[])
+        .filter(buttons => buttons.length);
+    const allFilterButtons = filterGroups.flat();
+    for (const buttons of filterGroups) {
         for (const [index, button] of buttons.entries()) {
             button.tabIndex = index === 0 ? 0 : -1;
         }
-        list.addEventListener('keydown', event => {
-            const index = buttons.indexOf(document.activeElement as HTMLElement);
-            if (index === -1) return;
-            let nextIndex;
-            switch (event.key) {
-                case 'ArrowRight': case 'ArrowDown': nextIndex = (index + 1) % buttons.length; break;
-                case 'ArrowLeft': case 'ArrowUp': nextIndex = (index - 1 + buttons.length) % buttons.length; break;
-                case 'Home': nextIndex = 0; break;
-                case 'End': nextIndex = buttons.length - 1; break;
-                default: return;
-            }
-            event.preventDefault();
-            buttons[index].tabIndex = -1;
-            buttons[nextIndex].tabIndex = 0;
-            buttons[nextIndex].focus();
-        });
     }
-    for (const list of document.querySelectorAll('.filter-list')) {
-        makeFilterListNavigable(list as HTMLElement);
+    function focusFilterButton(button: HTMLElement) {
+        const group = filterGroups.find(buttons => buttons.includes(button));
+        for (const other of group) other.tabIndex = other === button ? 0 : -1;
+        button.focus();
     }
+    filterControls.addEventListener('keydown', event => {
+        const index = allFilterButtons.indexOf(document.activeElement as HTMLElement);
+        if (index === -1) return;
+        let next;
+        switch (event.key) {
+            case 'ArrowDown':
+                next = allFilterButtons[(index + 1) % allFilterButtons.length];
+                break;
+            case 'ArrowUp':
+                next = allFilterButtons[(index - 1 + allFilterButtons.length) % allFilterButtons.length];
+                break;
+            case 'Home':
+                next = allFilterButtons[0];
+                break;
+            case 'End':
+                next = allFilterButtons[allFilterButtons.length - 1];
+                break;
+            default:
+                return;
+        }
+        event.preventDefault();
+        focusFilterButton(next);
+    });
+
+    // Left/Right switch between the filter sidebar and the content pane on desktop.
+    // Up/Down move within filter lists.
+    const content = document.getElementById('content');
+    let lastSidebarFocus: HTMLElement | null = null;
+    filters.addEventListener('focusin', event => {
+        lastSidebarFocus = event.target as HTMLElement;
+    });
+    function focusSidebar() {
+        (lastSidebarFocus && document.contains(lastSidebarFocus) ? lastSidebarFocus : searchInput).focus();
+    }
+    filters.addEventListener('keydown', event => {
+        if (event.key !== 'ArrowRight' || mobileFilters.matches) return;
+        if (event.target instanceof HTMLInputElement) return;
+        event.preventDefault();
+        (sectionTabs.find(tab => tab.getAttribute('aria-selected') === 'true') ?? sectionTabs[0]).focus();
+    });
+    content.addEventListener('keydown', event => {
+        if (event.key !== 'ArrowLeft' || mobileFilters.matches || event.defaultPrevented) return;
+        const target = event.target as HTMLElement;
+        if (target instanceof HTMLInputElement || target.closest('[role="tablist"]')) return;
+        if (filters.inert) return;
+        event.preventDefault();
+        focusSidebar();
+    });
 
     // '/' jumps to the search box from anywhere outside a text field
     document.addEventListener('keydown', event => {
@@ -417,13 +467,28 @@ document.addEventListener('DOMContentLoaded', () => {
         tab.addEventListener('click', () => selectSection(tab, true));
         tab.addEventListener('keydown', event => {
             const index = sectionTabs.indexOf(tab);
+            // Go to the sidebar from the leftmost tab
+            if (event.key === 'ArrowLeft' && index === 0 && !mobileFilters.matches && !filters.inert) {
+                event.preventDefault();
+                focusSidebar();
+                return;
+            }
             let nextIndex;
             switch (event.key) {
-                case 'ArrowRight': nextIndex = (index + 1) % sectionTabs.length; break;
-                case 'ArrowLeft': nextIndex = (index - 1 + sectionTabs.length) % sectionTabs.length; break;
-                case 'Home': nextIndex = 0; break;
-                case 'End': nextIndex = sectionTabs.length - 1; break;
-                default: return;
+                case 'ArrowRight':
+                    nextIndex = (index + 1) % sectionTabs.length;
+                    break;
+                case 'ArrowLeft':
+                    nextIndex = (index - 1 + sectionTabs.length) % sectionTabs.length;
+                    break;
+                case 'Home':
+                    nextIndex = 0;
+                    break;
+                case 'End':
+                    nextIndex = sectionTabs.length - 1;
+                    break;
+                default:
+                    return;
             }
             event.preventDefault();
             const nextTab = sectionTabs[nextIndex];

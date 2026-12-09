@@ -17,9 +17,16 @@
     "node": ">=24"
   },
   "type": "commonjs",
+  "prettier": {
+    "tabWidth": 4,
+    "singleQuote": true,
+    "arrowParens": "avoid",
+    "printWidth": 120
+  },
   "scripts": {
     "build": "node scripts/build.mts",
     "check": "cspell --no-progress \"content/**/*.yaml\" \"content/**/*.md\" && html-validate --config .config/htmlvalidate.json dist/index.html && tsc",
+    "fmt": "prettier --write \"src/app.ts\" \"src/style.css\" \"scripts/**/*.mts\" \"scripts/**/*.d.ts\"",
     "serve": "concurrently -n build,serve \"node --watch-path=content --watch-path=src scripts/build.mts\" \"http-server dist -c-1\"",
     "extract-notes": "node scripts/extract-notes.mts",
     "test": "npm run build && npm run check"

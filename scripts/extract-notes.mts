@@ -45,12 +45,19 @@ for (let i = biblioStart + 1; i < biblioEnd; i++) {
     if (block.length < minLines) continue;
 
     // Find the owning entry's title by scanning backwards.
-    const titleLine = lines.slice(biblioStart, i).reverse().find(l => /^ {2}- title:/.test(l));
+    const titleLine = lines
+        .slice(biblioStart, i)
+        .reverse()
+        .find(l => /^ {2}- title:/.test(l));
     if (!titleLine) throw new Error(`No title found for the notes block at line ${i + 1}`);
     const title = (load(titleLine.replace(/^ {2}- /, '')) as { title: string }).title;
 
     const indent = Math.min(...block.filter(l => l.trim()).map(l => l.search(/\S/)));
-    const content = block.map(l => l.slice(indent)).join('\n').trimEnd() + '\n';
+    const content =
+        block
+            .map(l => l.slice(indent))
+            .join('\n')
+            .trimEnd() + '\n';
     const file = path.join('content/notes', `${slugify(title, { lower: true, strict: true })}.md`);
 
     extractions.push({ title, file, start: i, end, keyIndent, content, lineCount: block.length });
