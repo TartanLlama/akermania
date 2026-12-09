@@ -1,0 +1,42 @@
+to_read_list:
+  - title: "The Emergence of Cinematic Time: Modernity, Contingency, the Archive"
+    author: Mary Ann Doane
+    year: 2002
+    publisher: Harvard University Press
+  - title: "Powers of Horror: An Essay on Abjection"
+    author: Julia Kristeva
+    year: 1982
+    publisher: Columbia University Press
+  - title: "Black Sun: Depression and Melancholia"
+    author: Julia Kristeva
+    year: 1992
+    publisher: Columbia University Press
+  - title: The Poetics of Space
+    author: Gaston Bachelard
+    year: 1994
+    publisher: Beacon Press
+  - title: Thinking Cinema with Proust
+    author: Patrick ffrench
+    year: 2020
+    publisher: Legenda
+  - title: Blanchot and the Moving Image
+    author: Calum Watt
+    year: 2017
+    publisher: Legenda
+  - title: "Chantal Akerman: An Experience of Immersion and Duration"
+    author: Alice Blackhurst
+    in:
+      title: Luxury, Sensation and the Moving Image
+      year: 2021
+      publisher: Legenda
+    pages: 15-54
+  - title: "Third-Generation Voices: Memory and Identity in the Palestinian Diaspora"
+    author: Kristine Sheets
+    year: 2024
+    in:
+      title: Emotions and Society
+      volume: 6
+      issue: 3
+      publisher: Bristol University Press
+      year: 2024
+    pages: 383-402

@@ -1,8 +1,6 @@
-// Extracts large inline `notes: |` blocks from bibliography entries in
-// notes.yaml into their own files under notes/, replacing them with a
-// `notes_file:` reference.
+// Rip out big notes into their own files
 //
-// Usage: node extract-notes.mjs [--dry-run]
+// Usage: node scripts/extract-notes.mts [--dry-run]
 //   --dry-run      report what would be extracted without changing anything
 
 import fs from 'fs';
@@ -13,14 +11,24 @@ import slugify from 'slugify';
 const minLines = 25;
 const dryRun = process.argv.includes('--dry-run');
 
-const lines = fs.readFileSync('notes.yaml', 'utf8').split('\n');
+const lines = fs.readFileSync('content/bibliography.yaml', 'utf8').split('\n');
 
 // Only touch the bibliography section
 const biblioStart = lines.findIndex(l => l === 'bibliography:');
 const biblioEnd = lines.findIndex((l, i) => i > biblioStart && /^\S/.test(l));
 if (biblioStart === -1) throw new Error('bibliography: section not found');
 
-const extractions = [];
+interface Extraction {
+    title: string;
+    file: string;
+    start: number;
+    end: number;
+    keyIndent: number;
+    content: string;
+    lineCount: number;
+}
+
+const extractions: Extraction[] = [];
 for (let i = biblioStart + 1; i < biblioEnd; i++) {
     const match = lines[i].match(/^(\s+)notes:\s*\|[+-]?\s*$/);
     if (!match) continue;
@@ -37,12 +45,13 @@ for (let i = biblioStart + 1; i < biblioEnd; i++) {
     if (block.length < minLines) continue;
 
     // Find the owning entry's title by scanning backwards.
-    const titleLine = lines.slice(biblioStart, i).reverse().find(l => /^  - title:/.test(l));
-    const title = load(titleLine.replace(/^  - /, '')).title;
+    const titleLine = lines.slice(biblioStart, i).reverse().find(l => /^ {2}- title:/.test(l));
+    if (!titleLine) throw new Error(`No title found for the notes block at line ${i + 1}`);
+    const title = (load(titleLine.replace(/^ {2}- /, '')) as { title: string }).title;
 
     const indent = Math.min(...block.filter(l => l.trim()).map(l => l.search(/\S/)));
     const content = block.map(l => l.slice(indent)).join('\n').trimEnd() + '\n';
-    const file = path.join('notes', `${slugify(title, { lower: true, strict: true })}.md`);
+    const file = path.join('content/notes', `${slugify(title, { lower: true, strict: true })}.md`);
 
     extractions.push({ title, file, start: i, end, keyIndent, content, lineCount: block.length });
 }
@@ -65,6 +74,6 @@ for (const ex of extractions.reverse()) {
 }
 
 if (!dryRun) {
-    fs.writeFileSync('notes.yaml', lines.join('\n'));
-    console.log('\nnotes.yaml updated.');
+    fs.writeFileSync('content/bibliography.yaml', lines.join('\n'));
+    console.log('\ncontent/bibliography.yaml updated.');
 }

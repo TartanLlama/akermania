@@ -1,23 +1,23 @@
 document.addEventListener('DOMContentLoaded', () => {
     // WHEEEEEEEE
-    const searchInput = document.getElementById('search');
+    const searchInput = document.getElementById('search') as HTMLInputElement;
     const expandAllButton = document.getElementById('expand-all');
     const collapseAllButton = document.getElementById('collapse-all');
     const clearFiltersButton = document.getElementById('clear-filters');
-    const sectionTabList = document.querySelector('.section-tabs');
-    const sectionTabs = [...sectionTabList.querySelectorAll('[role="tab"]')];
-    const tagButtons = [...document.querySelectorAll('.tag')];
-    const filmButtons = [...document.querySelectorAll('.film')];
-    const entries = [...document.querySelectorAll('#bibliography .entry')];
+    const sectionTabList = document.querySelector('.section-tabs') as HTMLElement;
+    const sectionTabs = [...sectionTabList.querySelectorAll('[role="tab"]')] as HTMLElement[];
+    const tagButtons = [...document.querySelectorAll('.tag')] as HTMLElement[];
+    const filmButtons = [...document.querySelectorAll('.film')] as HTMLElement[];
+    const entries = [...document.querySelectorAll('#bibliography .entry')] as HTMLElement[];
     const resultCount = document.getElementById('results-count');
-    const filterSidebar = document.querySelector('.filter-sidebar');
-    const filterControls = document.querySelector('.filter-controls');
-    const filterScrollbar = document.querySelector('.filter-scrollbar');
-    const filterScrollbarThumb = document.querySelector('.filter-scrollbar-thumb');
+    const filterSidebar = document.querySelector('.filter-sidebar') as HTMLElement;
+    const filterControls = document.querySelector('.filter-controls') as HTMLElement;
+    const filterScrollbar = document.querySelector('.filter-scrollbar') as HTMLElement;
+    const filterScrollbarThumb = document.querySelector('.filter-scrollbar-thumb') as HTMLElement;
     const filters = document.getElementById('filters');
-    const filterToggle = document.querySelector('.filter-toggle');
-    const filterClose = document.querySelector('.filter-close');
-    const filterBackdrop = document.querySelector('.filter-backdrop');
+    const filterToggle = document.querySelector('.filter-toggle') as HTMLElement;
+    const filterClose = document.querySelector('.filter-close') as HTMLElement;
+    const filterBackdrop = document.querySelector('.filter-backdrop') as HTMLElement;
     const mobileFilters = window.matchMedia('(max-width: 900px)');
     let previousOverflow = '';
 
@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     let thumbOffset = 0;
-    function scrollFiltersFromPointer(event) {
+    function scrollFiltersFromPointer(event: PointerEvent) {
         const track = filterScrollbar.getBoundingClientRect();
         const thumbHeight = filterScrollbarThumb.offsetHeight;
         const thumbTravel = track.height - thumbHeight;
@@ -136,18 +136,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const state = {
         query: '',
-        tags: new Set(),
-        films: new Set(),
+        tags: new Set<string>(),
+        films: new Set<string>(),
     };
 
-    const normalise = (value = '') => String(value).trim().toLowerCase();
+    // The build renders fancy quotes; fold them so searches typed
+    // with straight quotes still match.
+    const foldQuotes = (value: string) => value.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"');
+    const normalise = (value = '') => foldQuotes(String(value).trim().toLowerCase());
 
-    function setFilterButtonState(button, active) {
+    function setFilterButtonState(button: HTMLElement, active: boolean) {
         button.classList.toggle('active', active);
         button.setAttribute('aria-pressed', String(active));
     }
-    let requestedSection = null;
-    const sectionName = tab => tab.id.replace(/-tab$/, '');
+    let requestedSection: string | null = null;
+    const sectionName = (tab: HTMLElement) => tab.id.replace(/-tab$/, '');
 
     function syncUrlWithState() {
         const params = new URLSearchParams();
@@ -180,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    function updateResultsCount(count) {
+    function updateResultsCount(count: number) {
         if (!resultCount) return;
         resultCount.textContent = `${count} ${count === 1 ? 'result' : 'results'}`;
     }
@@ -203,8 +206,8 @@ document.addEventListener('DOMContentLoaded', () => {
         applyFilters();
     }
 
-    function matchesFilters(entry) {
-        const entryText = entry.textContent.toLowerCase();
+    function matchesFilters(entry: HTMLElement) {
+        const entryText = foldQuotes(entry.textContent.toLowerCase());
         const query = normalise(state.query);
 
         if (query && !entryText.includes(query)) return false;
@@ -223,12 +226,55 @@ document.addEventListener('DOMContentLoaded', () => {
         return true;
     }
 
+    // Avoid highlighting single characters
+    const HIGHLIGHT_MIN_LENGTH = 2;
+
+    function clearHighlights(entry: HTMLElement) {
+        for (const mark of entry.querySelectorAll('mark.search-match')) {
+            const parent = mark.parentNode;
+            mark.replaceWith(document.createTextNode(mark.textContent));
+            parent.normalize();
+        }
+    }
+
+    function highlightMatches(entry: HTMLElement, query: string) {
+        const walker = document.createTreeWalker(entry, NodeFilter.SHOW_TEXT);
+        const textNodes: Text[] = [];
+        while (walker.nextNode()) textNodes.push(walker.currentNode as Text);
+
+        for (const node of textNodes) {
+            const text = node.nodeValue;
+            const lower = foldQuotes(text.toLowerCase());
+            let index = lower.indexOf(query);
+            if (index === -1) continue;
+
+            const fragment = document.createDocumentFragment();
+            let last = 0;
+            while (index !== -1) {
+                fragment.append(text.slice(last, index));
+                const mark = document.createElement('mark');
+                mark.className = 'search-match';
+                mark.textContent = text.slice(index, index + query.length);
+                fragment.append(mark);
+                last = index + query.length;
+                index = lower.indexOf(query, last);
+            }
+            fragment.append(text.slice(last));
+            node.replaceWith(fragment);
+        }
+    }
+
     function applyFilters() {
+        const query = normalise(state.query);
         let visible = 0;
 
         for (const entry of entries) {
             const visibleEntry = matchesFilters(entry);
             entry.classList.toggle('hidden', !visibleEntry);
+            clearHighlights(entry);
+            if (visibleEntry && query.length >= HIGHLIGHT_MIN_LENGTH) {
+                highlightMatches(entry, query);
+            }
             if (visibleEntry) visible += 1;
         }
 
@@ -237,7 +283,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     searchInput.addEventListener('input', (event) => {
-        state.query = event.target.value;
+        state.query = (event.target as HTMLInputElement).value;
         applyFilters();
     });
 
@@ -267,7 +313,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    function setAllPanels(open) {
+    function setAllPanels(open: boolean) {
         const panels = document.querySelectorAll('details');
         for (const panel of panels) {
             panel.open = open;
@@ -293,7 +339,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!filters.hidden) updateFilterScrollbar();
     }
 
-    function selectSection(selectedTab, reveal = false) {
+    function selectSection(selectedTab: HTMLElement, reveal = false) {
         const changed = selectedTab.getAttribute('aria-selected') !== 'true';
         const showFilters = selectedTab.getAttribute('aria-controls') === 'bibliography';
         for (const tab of sectionTabs) {
@@ -347,7 +393,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Anchor links can point into a hidden tabpanel (e.g. glossary notes
     // linking to bibliography entries), so reveal the right section first.
-    function revealHashTarget(hash, scroll) {
+    function revealHashTarget(hash: string, scroll: boolean) {
         if (!hash) return;
         const target = document.getElementById(decodeURIComponent(hash.replace(/^#/, '')));
         if (!target) return;
@@ -362,12 +408,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // On clicks, just unhide the panel; the browser then handles the hash
     // update and scrolling
     document.addEventListener('click', event => {
-        const anchor = event.target.closest('a[href^="#"]');
+        const anchor = (event.target as HTMLElement).closest('a[href^="#"]');
         if (anchor) revealHashTarget(anchor.getAttribute('href'), false);
     });
     window.addEventListener('hashchange', () => revealHashTarget(location.hash, true));
 
-    const backToTop = document.querySelector('.back-to-top');
+    const backToTop = document.querySelector('.back-to-top') as HTMLElement;
     const toggleBackToTop = () => {
         backToTop.hidden = window.scrollY < window.innerHeight;
     };

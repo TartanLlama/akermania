@@ -40,7 +40,7 @@
             <aside id="filters" class="filters" aria-label="Search and filters">
                 <button type="button" class="filter-close">Close filters</button>
                 <div class="filter-sidebar">
-                    <div class="filter-controls" role="region" aria-label="Filter controls" tabindex="0">
+                    <section class="filter-controls" aria-label="Filter controls" tabindex="0">
                         <div class="bibliography-actions">
                             <button id="expand-all" type="button" class="clear-button">Expand all</button>
                             <button id="collapse-all" type="button" class="clear-button">Collapse all</button>
@@ -52,13 +52,13 @@
 
                         <div id="tags" class="filter-group">
                             <h3>Tags</h3>
-                            {{tags}}
+                            {{{tags}}}
                         </div>
                         <div id="films" class="filter-group">
                             <h3>Films</h3>
-                            {{films}}
+                            {{{films}}}
                         </div>
-                    </div>
+                    </section>
                     <div class="filter-scrollbar" aria-hidden="true" hidden>
                         <div class="filter-scrollbar-thumb"></div>
                     </div>
@@ -73,23 +73,19 @@
                 </div>
                 <div id="bibliography" role="tabpanel" aria-labelledby="bibliography-tab" tabindex="0">
                     <h2>Bibliography</h2>
-                    <div id="results-count" class="section-count" aria-live="polite"></div>
-                    {{bibliography}}
+                    {{{bibliography}}}
                 </div>
                 <div id="glossary-section" role="tabpanel" aria-labelledby="glossary-tab" tabindex="0">
                     <h2>Glossary</h2>
-                    <div class="section-count">{{glossary_count}}</div>
-                    {{glossary}}
+                    {{{glossary}}}
                 </div>
                 <div id="filmography" role="tabpanel" aria-labelledby="films-tab" tabindex="0">
                     <h2>Films</h2>
-                    <div class="section-count">{{filmography_count}}</div>
-                    {{filmography}}
+                    {{{filmography}}}
                 </div>
                 <div id="to-read-list" role="tabpanel" aria-labelledby="to-read-list-tab" tabindex="0">
                     <h2>To Read</h2>
-                    <div class="section-count">{{to_read_list_count}}</div>
-                    {{to_read_list}}
+                    {{{to_read_list}}}
                 </div>
             </div>
         </div>

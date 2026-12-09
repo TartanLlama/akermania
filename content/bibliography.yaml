@@ -1,104 +1,6 @@
-films:
-  - title: "Bruxelles: À la Foire du Midi"
-    year: 1967
-  - title: "Bruxelles: La soeur et la mère de Marilyn"
-    year: 1967
-  - title: "Knokke: Une petite fiction"
-    year: 1967
-  - title: "Knokke: Une petite fiction 2"
-    year: 1967
-  - title: "Saute ma ville"
-    year: 1968
-  - title: "The Beloved Child, or I Play at Being a Married Woman"
-    year: 1971
-  - title: "La chambre"
-    year: 1972
-  - title: "Hanging Out Yonkers"
-    year: 1973
-  - title: "Le 15/8"
-    year: 1973
-  - title: "Hotel Monterey"
-    year: 1973
-  - title: Je Tu Il Elle
-    year: 1974
-  - title: "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles"
-    year: 1975
-  - title: News From Home
-    year: 1976
-  - title: "Les rendez-vous d'Anna"
-    year: 1978
-  - title: "Dis-moi"
-    year: 1980
-  - title: Toute une nuit
-    year: 1982
-  - title: The Eighties
-    year: 1983
-  - title: "One Day Pina Asked..."
-    year: 1983
-  - title: The Man with the Suitcase
-    year: 1983
-  - title: I’m Hungry, I’m Cold
-    year: 1984
-  - title: Family Business
-    year: 1984
-  - title: "Letter from a Filmmaker: Chantal Akerman"
-    year: 1984
-  - title: Golden Eighties
-    year: 1986
-  - title: Portrait of a Lazy Woman
-    year: 1986
-  - title: "Letters Home"
-    year: 1986
-  - title: "Mallet-Stevens Street"
-    year: 1986
-  - title: "The Hammer"
-    year: 1986
-  - title: "American Stories: Food, Family and Philosophy"
-    year: 1989
-  - title: "Three Stanzas on the Name of Sacher"
-    year: 1989
-  - title: "Franz Schubert’s Last Three Piano Sonatas"
-    year: 1989
-  - title: "Night and Day"
-    year: 1991
-  - title: "For Febe Elisabeth Velasquez, El Salvador"
-    year: 1991
-  - title: "From the East"
-    year: 1993
-  - title: "Moving In"
-    year: 1993
-  - title: "Portrait of a Young Girl at the End of the 60s in Brussels"
-    year: 1994
-  - title: "A Couch in New York"
-    year: 1996
-  - title: "Chantal Akerman by Chantal Akerman"
-    year: 1997
-  - title: "The Day When…"
-    year: 1997
-  - title: "South"
-    year: 1999
-  - title: "The Captive"
-    year: 2000
-  - title: "From the Other Side"
-    year: 2002
-  - title: "With Sonia Wieder-Atherton"
-    year: 2003
-  - title: "Tomorrow We Move"
-    year: 2004
-  - title: "Down There"
-    year: 2006
-  - title: "Nightfall in Shanghai"
-    year: 2007
-  - title: "East with Sonia Wieder-Atherton"
-    year: 2009
-  - title: "Almayer’s Folly"
-    year: 2011
-  - title: "No Home Movie"
-    year: 2015
-  
 bibliography:
   - title: La Captive
-    author: Smallwood, Christine
+    author: Christine Smallwood
     year: 2024
     publisher: Fireflies Press
     films:
@@ -117,7 +19,7 @@ bibliography:
       - desire
       - subjectivity
       - motherhood
-    notes_file: notes/la-captive.md
+    notes_file: content/notes/la-captive.md
   - title: 'The Captive: Frédéric Bonnaud talks to Chantal Akerman'
     in:
       title: Enthusiasm
@@ -132,20 +34,20 @@ bibliography:
         - Interesting to have Akerman say that she was more 'radical' earlier in her career than later
         - I would not necessarily agree with this, probably a better word is 'dogmatic'
   - title: 'Chantal Akerman: Filmmaker and Philosopher'
-    author: Novakovic, Andreja
+    author: Andreja Novakovic
     year: 2025
     publisher: Bloomsbury Academic
     tags:
       - Chantal Akerman
   - title: My Mother Laughs
-    author: Akerman, Chantal
-    translator: Shreir, Daniella
+    author: Chantal Akerman
+    translator: Daniella Shreir
     year: 2019
     publisher: Silver Press
     tags:
       - Chantal Akerman
   - title: "Nothing Happens: Chantal Akerman's Hyperrealist Everyday"
-    author: Margulies, Ivone
+    author: Ivone Margulies
     year: 1996
     publisher: Duke University Press
     tags:
@@ -156,8 +58,8 @@ bibliography:
   - title: 'Chantal Akerman: Afterlives'
     ref: afterlives
     editors:
-      - Schmid, Marion
-      - Wilson, Emma
+      - Marion Schmid
+      - Emma Wilson
     year: 2019
     publisher: Legenda
     tags:
@@ -177,7 +79,7 @@ bibliography:
         - [Light out of Joint](#light-out-of-joint)
         - [Chantal Akerman: Filmmaker, Video Artist, Writer](#chantal-akerman-filmmaker-video-artist-writer)
   - title: "Chantal Akerman Takes Emotional Path in Film About 'Maman'"
-    author: Rapold, Nicholas
+    author: Nicholas Rapold
     url: https://www.nytimes.com/2015/08/06/arts/international/chantal-akerman-takes-emotional-path-in-film-about-maman.html
     year: 2015
     tags:
@@ -194,7 +96,7 @@ bibliography:
       - “I was not mourning when I was doing that,” she said of the process of editing the film and its many images of her mother. “It was the other way around: I was living, and not mourning.”
 
   - title: Chantal Akerman's Eulogy
-    author: Horvilleur, Delphine
+    author: Delphine Horvilleur
     year: 2015
     tags:
       - Chantal Akerman
@@ -210,7 +112,7 @@ bibliography:
         - "Chantal had a tortured soul, tortured by illness and by the ghosts of a murdered world. But she also had the grace, and the light of a brilliant life, creativity, friendships, talent."
           
   - title: "A Tree in the Wind: Chantal Akerman's Later Self-Portraits in Installation and Film"
-    author: Flitterman-Lewis, Sandy
+    author: Sandy Flitterman-Lewis
     in: afterlives
     pages: 13-25
     tags:
@@ -227,10 +129,10 @@ bibliography:
       - La-bas
       - No Home Movie
       - News from Home
-    notes_file: notes/a-tree-in-the-wind.md
+    notes_file: content/notes/a-tree-in-the-wind.md
 
   - title: Moeder, Maman, Mom
-    author: Mavor, Carol
+    author: Carol Mavor
     in: afterlives
     pages: 26-40
     tags:
@@ -263,7 +165,7 @@ bibliography:
       - I really love this essay, it does a great job at mixing insights about Akerman's work, personal stories, Anne Frank, all in a way that makes something cohesive
       
   - title: 'Smokescreens: Notes on Cigarettes in Chantal Akerman'
-    author: Blackhurst, Alice
+    author: Alice Blackhurst
     in: afterlives
     pages: 41-53
     tags:
@@ -274,10 +176,10 @@ bibliography:
       - Portrait of a Lazy Woman
       - Jeanne Dielman
       - Toute une nuit
-    notes_file: notes/smokescreens.md
+    notes_file: content/notes/smokescreens.md
         
   - title: '"Paths That Wind through the Thicket of Things"'
-    author: Stern, Lesley
+    author: Lesley Stern
     in:
       title: Critical Inquiry
       volume: 28
@@ -289,10 +191,10 @@ bibliography:
       - Jacques Lacan
     films:
       - Jeanne Dielman
-    notes_file: notes/paths-that-wind-through-the-thicket-of-things.md
+    notes_file: content/notes/paths-that-wind-through-the-thicket-of-things.md
         
   - title: "Introduction: commodities and the politics of value"
-    author: Appadurai, Arjun
+    author: Arjun Appadurai
     in:
       title: "The Social Life of Things: Commodities in Cultural Perspective"
       year: 1986
@@ -310,70 +212,70 @@ bibliography:
         - That is, taking cultural items and commoditising them outwith their usual "path"
         
   - title: "Ageless: Akerman's Avatars"
-    author: Chamarette, Jenny
+    author: Jenny Chamarette
     in: afterlives
     pages: 54-65
     tags:
       - Chantal Akerman
   - title: "Real Estates: The Comedy of Spaces and Things in Chantal Akerman's Demain on déménage"
     authors:
-      - D'Haeyere, Hilde
-      - Jacobs, Steven
+      - Hilde D'Haeyere
+      - Steven Jacobs
     in: afterlives
     pages: 66-76
     tags:
       - Chantal Akerman
   - title: Diaries, Thresholds and Gazes as Anamnesis in Chantal Akerman's Cinema
-    author: Zanger, Anat
+    author: Anat Zanger
     in: afterlives
     pages: 77-89
     tags:
       - Chantal Akerman
   - title: Unknown Deaths in La Captive
-    author: Wilson, Emma
+    author: Emma Wilson
     in: afterlives
     pages: 90-101
     tags:
       - Chantal Akerman
   - title: "Texas (is not Paris) is Burning: The Drag of Dis/Orientation in Chantal Akerman's Sud"
-    author: Mayer, So
+    author: So Mayer
     in: afterlives
     pages: 102-114
     tags:
       - Chantal Akerman
   - title: "Vocal Landscapes: Framing Mutable Stories in De l'autre côté (2002) and Une voix dans le désert (2002)"
-    author: Fox, Albertine
+    author: Albertine Fox
     in: afterlives
     pages: 115-126
     tags:
       - Chantal Akerman
   - title: "'Like a Musical Piece': Akerman and Musicality"
-    author: Roberts, Adam
+    author: Adam Roberts
     in: afterlives
     pages: 127-138
     tags:
       - Chantal Akerman
   - title: Light out of Joint
-    author: Béghin, Cyril
+    author: Cyril Béghin
     in: afterlives
     pages: 139-149
     tags:
       - Chantal Akerman
   - title: 'Chantal Akerman: Filmmaker, Video Artist, Writer'
-    author: Schmid, Marion
+    author: Marion Schmid
     in: afterlives
     pages: 150-163
     tags:
       - Chantal Akerman
   - title: 'Identity and Memory: The Films of Chantal Akerman'
-    editor: Foster, Gwendolyn Audrey
+    editor: Gwendolyn Audrey Foster
     year: 1999
     publisher: Flicks Books
     ref: identity-memory
     tags:
       - Chantal Akerman
   - title: The Eyes of the Fourth Person Singular
-    author: Bradley, Joff
+    author: Joff Bradley
     in:
       title: Deleuze Studies
       volume: 9
@@ -397,7 +299,8 @@ bibliography:
         - The producer is that pure event, the fourth person singular
       - "Deleuze's take on Blanchot's analysis of death is to see it as having both a relation and nonrelation to the body, to my body. Death is incorporeal and infinitive; it is always elsewhere. It is impersonal and grounded only in itself. As such every event is like death, 'double and impersonal in its double'"
   - title: The Fourth Person Singular (Je Tu Il Elle)
-    author: Narboni, Jean
+    author: Jean Narboni
+    language: fr
     in:
       title: Cahiers du cinéma
       issue: 276
@@ -410,9 +313,9 @@ bibliography:
       - feminism
     films:
       - Je, tu, il, elle
-    notes_file: notes/the-fourth-person-singular-je-tu-il-elle.md
+    notes_file: content/notes/the-fourth-person-singular-je-tu-il-elle.md
   - title: "Women at the Keyhole: Feminism and Women's Cinema"
-    author: Mayne, Judith
+    author: Judith Mayne
     publisher: Indiana University Press
     year: 1990
     tags:
@@ -427,9 +330,9 @@ bibliography:
       - Jacques Lacan
     films:
       - Je, tu, il, elle
-    notes_file: notes/women-at-the-keyhole.md
+    notes_file: content/notes/women-at-the-keyhole.md
   - title: 'The Birth of a New Avant-Garde: La Caméra-Stylo'
-    author: Astruc, Alexandre
+    author: Alexandre Astruc
     in:
       title: 'The French New Wave: Critical Landmarks'
       publisher: BFI
@@ -457,15 +360,15 @@ bibliography:
         - Akerman was planning to adapt Dostoyevsky's *The Idiot* around the time that she died, so it's interesting to consider how she would have interacted with this assertion
         - Given her adaptations of Proust and Conrad, I don't believe that it would have fallen into the traps that Astruc describes here, as she was very much interested in what truth lay beneath the surface of the text, rather than a simple visual representation of the text 
   - title: Notes on Cinematography
-    author: Bresson, Robert
+    author: Robert Bresson
     publisher: Green Integer Books
     year: 1997
     tags:
       - authorship
       - acting
-    notes_file: notes/notes-on-cinematography.md
+    notes_file: content/notes/notes-on-cinematography.md
   - title: Personal pronouncements in I...You...He...She and Portrait of a Young Girl at the End of the 60s in Brussels
-    author: Turim, Maureen
+    author: Maureen Turim
     in: identity-memory
     pages: 9-26
     tags:
@@ -479,9 +382,9 @@ bibliography:
     films:
       - Je, tu, il, elle
       - Portrait of a Young Girl
-    notes_file: notes/personal-pronouncements.md
+    notes_file: content/notes/personal-pronouncements.md
   - title: What's beneath her smile? Subjectivity and desire in Germaine Dulac's The Smiling Madame Beudet and Chantal Akerman's Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles
-    author: Flitterman-Lewis, Sandy
+    author: Sandy Flitterman-Lewis
     in: identity-memory
     pages: 27-40
     tags:
@@ -512,7 +415,7 @@ bibliography:
         - "every single reading of the film's action unavoidably hinges on some dimension of the feminine, because each one of these complex narrative moments is strategically, if subtly, shaped by questions of female sexuality"
       - Uses the term "knot of speculation" to describe the way the film's action is structured, which I think is a very apt description
   - title: 'The feminine side of New York: travelogue, autobiography and architecture in News from Home'
-    author: Barker, Jennifer M
+    author: Jennifer M Barker
     in: identity-memory
     pages: 41-58
     tags:
@@ -552,8 +455,8 @@ bibliography:
       - News from Home
   - title: 'The Avant-Garde: History and Theories'
     authors:
-      - Penley, Constance
-      - Bergstrom, Janet
+      - Constance Penley
+      - Janet Bergstrom
     in:
       title: Screen
       volume: 19
@@ -565,7 +468,7 @@ bibliography:
     films:
       - News from Home
   - title: "Clichés of Identity: Chantal Akerman's Musicals"
-    author: Shaviro, Steven
+    author: Steven Shaviro
     in:
       title: Quarterly Review of Film and Video
       volume: 24
@@ -575,7 +478,7 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: My Mother's Prison
-    author: Shreir, Daniella
+    author: Daniella Shreir
     in:
       title: London Review of Books
       volume: 48
@@ -586,7 +489,7 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: "Veil the Transparent Vision: From Lacanian Registers to the Images of Chantal Akerman"
-    author: Wei, Boyang
+    author: Boyang Wei
     in:
       title: Proceedings of the 3rd International Conference on Education, Language and Art (ICELA 2023)
       year: 2023
@@ -595,7 +498,7 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: "Vertigo of presence: Chantal Akerman's NOW, nomadic dwelling and the 'war machine' within the context of contemporary moving image works"
-    author: Thoma, Andrea
+    author: Andrea Thoma
     in:
       title: Journal of Visual Art Practice
       volume: 19
@@ -605,7 +508,7 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: "'A Pedagogy of the Image': Chantal Akerman's Ethics Across Film and Art"
-    author: Rennebohm, Kate
+    author: Kate Rennebohm
     in:
       title: The Moving Image Review & Art Journal
       volume: 8
@@ -615,7 +518,7 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: "Chantal Akerman's Là-bas: the suspended image and the politics of anti-messianism"
-    author: Nigianni, Chrysanthi
+    author: Chrysanthi Nigianni
     in:
       title: Senses of Cinema
       issue: 67
@@ -625,6 +528,7 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: Entretien avec Jean-Luc Godard
+    language: fr
     in:
       title: Ça cinéma
       issue: 19
@@ -634,7 +538,7 @@ bibliography:
       - Chantal Akerman
       - interview
   - title: "A Nothing: The potential for a feminist psychoanalysis of Chantal Akerman's La Captive"
-    author: Blondin-Doan, Emily
+    author: Emily Blondin-Doan
     in:
       title: Journal of Undergraduate Studies at Trent (JUST)
       volume: 3
@@ -644,23 +548,23 @@ bibliography:
     tags:
       - Chantal Akerman
   - title: "The Generation of Postmemory: Writing and Visual Culture After the Holocaust"
-    author: Hirsch, Marianne
+    author: Marianne Hirsch
     year: 2012
     publisher: Columbia University Press
     tags:
       - postmemory
   - title: "Jacques Lacan: The Basics"
-    author: Neill, Calum
+    author: Calum Neill
     year: 2023
     publisher: Routledge
     tags:
       - Jacques Lacan
       - subjectivity
       - desire
-    notes_file: notes/jacques-lacan-the-basics.md
+    notes_file: content/notes/jacques-lacan-the-basics.md
   - title: Sculpting in Time
-    author: Tarkovsky, Andrei
-    translator: Hunter-Blair, Kitty
+    author: Andrei Tarkovsky
+    translator: Kitty Hunter-Blair
     year: 1985
     publisher: University of Texas Press
     tags:
@@ -670,12 +574,12 @@ bibliography:
       - symbolism
       - time
   - title: Poetics of Cinema
-    author: Ruiz, Raúl
-    translator: Holmes, Brian
+    author: Raúl Ruiz
+    translator: Brian Holmes
     year: 1995
     publisher: Dis Voir
   - title: Jeanne Dielman, 23 Quai du Commerce, 1080 Bruxelles
-    author: Bergstrom, Janet
+    author: Janet Bergstrom
     in:
       title: Camera Obscura
       volume: 1
@@ -726,7 +630,7 @@ bibliography:
       - "**It was never shot from the point of view of the son or anyone else. It's always me. Because the other way is manipulation.** The son is not the camera; the son is her son. If the son looks at his mother, it's because you asked him to do it. So you should look at the son looking at the mother, and not have the camera in place of the son looking at the mother."
       - "The fact that she was frigid was almost a protection of the one place where she was not alienated"
   - title: 'Getting Ready for the Golden Eighties: A Conversation with Chantal Akerman'
-    author: Indiana, Gary
+    author: Gary Indiana
     in:
       title: Artforum
       volume: 21
@@ -762,7 +666,7 @@ bibliography:
       - News from Home
       - Je, tu, il, elle
   - title: 'Antifascism and the Avant-Garde: Radical Documentary in the 1960s'
-    author: Alekseyeva, Julia
+    author: Julia Alekseyeva
     publisher: University of California Press
     year: 2025
     tags:
@@ -774,7 +678,7 @@ bibliography:
       - Like Akerman, he **denied a purely objective truth, and instead focused on the viewer's subjectivity, unsettling their habitual perception, and implicating them in the construction of meaning**
       - The sections on Vertov and Godard would also be relevant, but I find the connection to Matsumoto more compelling
   - title: In Search of Lost Time
-    author: Proust, Marcel
+    author: Marcel Proust
     tags:
       - Marcel Proust
       - time
@@ -783,15 +687,15 @@ bibliography:
       - Volumes:
         - [The Way by Swann's](#in-search-of-lost-time-the-way-by-swanns)
   - title: "In Search of Lost Time: The Way by Swann's"
-    author: Proust, Marcel
-    translator: Davis, Lydia
+    author: Marcel Proust
+    translator: Lydia Davis
     year: 2003
     publisher: Penguin Classics
     tags:
       - Marcel Proust
       - time
       - memory
-    notes_file: notes/in-search-of-lost-time-the-way-by-swanns.md
+    notes_file: content/notes/in-search-of-lost-time-the-way-by-swanns.md
 tag_groups:
   - name: People
     tags:
@@ -844,113 +748,3 @@ tag_groups:
       - autobiography
       - sound
       - slow cinema
-glossary:
-  - name: postmemory
-    definition: The relationship that the "generation after" bears to the personal, collective, and cultural trauma of those who came before—to experiences they "remember" only by means of the stories, images, and behaviors among which they grew up.
-    notes: |
-      - From Marianne Hirsch
-      - I think this is a theme that runs through almost all of Akerman's work
-      - The Holocaust is an obvious instance of postmemory, which I think you can see as far back as Hotel Monterey, counter to some essays I have seen that only see it from D'Est (1993) onwards (which is absurd to me)
-  - name: postmemorial objects/landscapes
-    definition: Objects/places that serve as a means of transmitting postmemory, such as photographs, letters, and other artifacts that carry the weight of historical trauma and memory.
-    notes: |
-      - I haven't seen this term discussed in relation to Akerman's work, but I've seen it in other essays, such as "Third-Generation Voices: Memory and Identity in the Palestinian Diaspora"
-      - This is an area I'd very much like to explore further
-  - name: transitional object
-  - name: hauntology
-    definition: The way the past, or lost ideas of the future, refuse to stay dead and instead haunt our present reality. The feeling that a modern space is crowded with the invisible presence of what used to be there.
-    notes: |
-      - From Jacques Derrida
-      - Very relevant to Akerman's work, especially in terms of the way she captures spaces that are haunted by the past, such as in Sud and D'Est
-  - name: jetztzeit
-    definition: time that is ripe with revolutionary possibility, time that has been detached from the continuum of history. It is time at a standstill, poised, filled with energy, and ready to take the 'tiger's leap' into the future.
-    notes: |
-      - From Walter Benjamin
-      - I don't quite understand this concept yet, but I think because of the way Akerman's work captures time and a moment's place in a complex history, it seems relevant
-  - name: mi-dire (half-said)
-    definition: 'no truth can be spoken: like the subject which it comprises, it can only be half-spoken'
-    notes: |
-      - From Jacques Lacan
-      - Akerman invokes this concept in Autoportrait en cinéaste: 'I'll put the camera there, in front, as long as is necessary and the truth will appear. [...] that cannot be said except by taking it to the end, saying it in halves, as Lacan suggests.'
-  - name: Lacanian gaze
-    notes: |
-      - From Jacques Lacan
-      - I'll be honest, this concept makes very little sense to me, but given Akerman's interest in both Lacan and ways of looking, it seems important to include and read more about
-  - name: talk blocks
-    definition: Dialogues so distended that they work as monologues
-    notes: |
-      - From Ivone Margulies
-  - name: Lacanian orders
-    definition: 'The three orders of the psyche as defined by Jacques Lacan: the Imaginary, the Symbolic, and the Real'
-    notes: |
-      - A useful framework for evaluating the different dimensions of subjectivity and desire in Akerman's work
-  - name: Brechtian alienation/distancing effect/verfremdungseffekt
-    definition: A technique used in theater and film to prevent the audience from becoming emotionally involved in the narrative, instead encouraging critical detachment and reflection on the social and political implications of the work.
-    notes: |
-      - From Bertolt Brecht
-      - I think this is a very useful concept for understanding Akerman's work, especially in terms of her use of long takes and static shots that create a sense of distance and objectivity
-  - name: anti-illusionism
-  - name: destinerrance
-  - name: chora
-  - name: bilderverbot
-  - name: dialectical image
-  - name: corporeal cinema
-  - name: abjection
-  - name: jouissance
-  - name: acting out
-    definition: Actions taken by a subject in the grip of their unconscious wishes and fantasies
-  - name: traumascape
-  - name: quotidian/histrionic
-    definition: "Lesley Stern's terms for 'two fundamental but paradoxical cinematic propensities': a pull towards the everyday and habitual (quotidian), and a pull towards the demonstrative and theatrical (histrionic). Not opposed modalities but 'two impulses always and to varying degrees present in cinema'."
-    notes: |
-      - From Lesley Stern's essay [*"Paths That Wind through the Thicket of Things"*](#paths-that-wind-through-the-thicket-of-things)
-      - Every film mixes both in differing proportions, which is what makes the pair useful for Akerman: *Jeanne Dielman* is "a fiction film preoccupied by the quotidian" whose direction is nevertheless "more demonstrative, more ostensive"
-  - name: inflation/deflation
-    definition: "Stern's second axis, separate from quotidian/histrionic, describing a film's handling of its own cinematic codes: inflation exaggerates or foregrounds the codes (an ostensive propensity), deflation plays them down (an intensive propensity)."
-    notes: |
-      - From Lesley Stern's essay [*"Paths That Wind through the Thicket of Things"*](#paths-that-wind-through-the-thicket-of-things)
-      - Again co-present impulses rather than a binary; because the two axes are independent, a film can be quotidian yet inflationary — Stern's reading of *Jeanne Dielman*, which plays down drama while ostensively foregrounding its framing
-
-
-to_read_list:
-  - title: "The Emergence of Cinematic Time: Modernity, Contingency, the Archive"
-    author: Doane, Mary Ann
-    year: 2002
-    publisher: Harvard University Press
-  - title: "Powers of Horror: An Essay on Abjection"
-    author: Kristeva, Julia
-    year: 1982
-    publisher: Columbia University Press
-  - title: "Black Sun: Depression and Melancholia"
-    author: Kristeva, Julia
-    year: 1992
-    publisher: Columbia University Press
-  - title: The Poetics of Space
-    author: Bachelard, Gaston
-    year: 1994
-    publisher: Beacon Press
-  - title: Thinking Cinema with Proust
-    author: ffrench, Patrick
-    year: 2020
-    publisher: Legenda
-  - title: Blanchot and the Moving Image
-    author: Watt, Calum
-    year: 2017
-    publisher: Legenda
-  - title: "Chantal Akerman: An Experience of Immersion and Duration"
-    author: Blackhurst, Alice
-    in:
-      title: Luxury, Sensation and the Moving Image
-      year: 2021
-      publisher: Legenda
-    pages: 15-54
-  - title: "Third-Generation Voices: Memory and Identity in the Palestinian Diaspora"
-    author: Sheets, Kristine
-    year: 2024
-    in:
-      title: Emotions and Society
-      volume: 6
-      issue: 3
-      publisher: Bristol University Press
-      year: 2024
-    pages: 383-402

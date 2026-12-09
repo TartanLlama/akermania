@@ -369,6 +369,11 @@ figcaption {
     border-bottom: 1px solid var(--light-border);
 }
 
+mark.search-match {
+    background: var(--control-active);
+    color: var(--background);
+}
+
 .back-to-top {
     position: fixed;
     right: 1.5rem;
