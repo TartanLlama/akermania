@@ -16,6 +16,7 @@
 - "**In me, too, many things have been destroyed that I thought were bound to last forever and new ones have formed that have given birth to new sorrows and joys which I could not have foreseen then, just as the old ones have become difficult for me to understand**"
   - I love this way of capturing the way that we constantly reconstruct our ideas, memories, experiences, and selves
 - "when my anxieties were soothed, I no longer understood them"
+  - Mood
 - Proust describes how the first novel we read is something so singular, I feel like the same can be said of new formal structures in cinema, like Akerman's work
   - Imagine watching a new film without having seen Boss Baby
 - Marcel's mother reads to him, but elides the love scenes, thus replacing love with a kind of profound mystery
@@ -44,7 +45,93 @@
 - The Narrator is constantly considering how he can give or receive kisses
 - "I am turning a corner... but... I am doing so in my heart"
 - "[none of those engravings evoke] the feeling that makes us not consider a thing a spectacle, but believe in it as in a creature without equivalent, none of them holds in subjection an entire profound part of my life"
+  - The difference between seeing an image and feeling it as an inhabitable world.
 - "You have a lovely soul, of a rare quality, an artist's nature, don't ever let it go without what it needs"
 - "she had taken some insignificant remark of my father's, had worked it delicately, turned it, given it a precious appellation, and enchasing it with one of her glances of the finest water, tinged with humility and gratitude, had given it back changed into an artistic jewel, into something 'completely exquisite'"
 - "The kitchen-maid was an abstract entity, a permanent institution whose invariable set of attributes assured her a sort of continuity and identity, through the succession of temporary forms in which she was incarnated."
-  - TODO more
+  - The substitutability of identity
+- "When I saw an external object, my awareness that I was seeing it would remain between me and it, lining it with a thin spiritual border that prevented me from ever directly touching its substance"
+- "all the feelings we are made to experience by the joy or the misfortune of a real person are produced in us only through the intermediary of an image of that joy or that misfortune; the ingeniousness of the first novelist consisted in understanding that in the apparatus of our emotions, the image being the only essential element, the simplification that would consist in purely and simply abolishing real people would be a decisive improvement."
+- **"A real human being, however profoundly we sympathize with him, is in large part perceived by our senses, that is to say, remains opaque to us, presents a dead weight which our sensibility cannot lift."**
+  - Very relevant to Akerman's work, especially *La captive*, in the impenetrability of people
+- "There must have been in those Virtues and Vices of Padua a good deal of reality, since they appeared to me as alive as the pregnant servant, and since she herself did not seem to me much less allegorical"
+  - Art becoming real based on how real its images are
+- **"This dim coolness of my room was to the full sun of the street what a shadow is to a ray of light, that is to say, it was just as luminous and offered my imagination the full spectacle of summer, which my senses, had I been out walking, could have enjoyed only piecemeal"**
+  - Full beauty requires a level of abstraction for us to be able to appreciate it without being overwhelmed by it
+- "For even if we have the sensation of being always surrounded by our own soul, it is not as though by a motionless prison: rather, we are in some sense borne along with it in a perpetual leap to go beyond it, to reach the outside, with a sort of discouragement as we hear around us always that same resonance, which is not an echo from outside but the resounding of an internal vibration."
+  - We can never fully escape ourselves.
+  - Even though we want to reach the outside world, we cannot, as we see only what our senses tell us
+- "dreams of travel and of love were only moments [...] in a single inflexible upsurge of all the forces of my life"
+- (Of the first novelist) **"[we] see how, for the space of an hour, he sets loose in us all possible happiness and all possible unhappiness, just a few of which we would spend years of our lives coming to know and the most intense of which would never be revealed to us because the slowness with which they occur prevents us from perceiving them"**
+  - Reminds me of this quote from Yi Yi:
+    - "My uncle says we live three times as long since man invented movies... It means movies give us twice what we get from daily life."
+  - Relevant to the way time is used in Akerman's films
+- Visiting places mentioned in books, and how "we try to rediscover in things, now precious because of it, the glimmer that our soul projected on them"
+- "I would not be able to believe that **sixty minutes were held in that little blue arc comprised between their two marks of gold**"
+  - Time being stored in some object
+- "We were still close to the age when one believes one creates what one names"
+  - Names appear to be very closely related to possession in this book
+- "he told me that fine lines of poetry were all the finer if they meant nothing at all"
+- "I never allow myself to be influenced either by atmospheric perturbations or by conventional divisions of time"
+  - This is what I'm going to say when I'm late to things
+- "the sterile and delicious torment of understanding and loving"
+- "with one image he would make that beauty explode into me"
+- "when by chance I happened to encounter in one of his books a thought that I had already had myself, my heart would swell as though a god in his goodness had given it back to me, had declared it legitimate and beautiful."
+- "I no longer had the impression I was in the presence of a particular passage from a certain book by Bergotte, tracing on the surface of my mind a purely linear figure, but rather of the 'ideal passage' by Bergotte, common to all his books, to which all the analogous passages that merged with it had added a sort of thickness, a sort of volume, by which my mind seemed enlarged"
+  - I feel like this watching Akerman now, because my viewing of a particular scene can't help being coloured by my experience of her entire work
+- "Our belief that a person takes part in an unknown life which his or her love would allow us to enter is, of all that love demands in order to come into being, what it prizes the most, and what makes it care little for the rest."
+  - Very Simon-coded
+- "A little tap against the windowpane, as though something had struck it, followed by a copious light spill, as of grains of sand dropping from a window above, then the spill extending, becoming regular, finding a rhythm, turning fluid, resonant, musical, immeasurable, universal: it was the rain."
+  - Maybe the most beautiful description of rain I have read
+- "...those exceptional moments when we thirst for something other than that we have, and when people who from a lack of energy or imagination cannot find a source of renewal in themselves ask the next minute that comes, the postman as he rings, to bring them something new, even if it is something worse, some emotion, some sorrow; when our sensibility, which happiness has silenced like an idle harp, wants to resonate under some hand, even a brutal one, and even if it might be broken by it; when the will, which has with such difficulty won the right to surrender unimpeded to its desires, to its afflictions, would like to throw the reins into the hands of imperious events, even if they may be cruel."
+- "everything that bears the imprint of a real death, so different from its logical, abstract possibility"
+  - Reminds me of Blanchot's writings about death in The Space of Literature which I discuss in [The Fourth Person Singular](#the-fourth-person-singular-je-tu-il-elle).
+- **"in life there comes a time [...] when our weary eyes can tolerate only one light, [...] when our ears cannot listen to any other music but that which is played by the moonlight on the flute of silence."**
+- "in pronouncing this name I was assuming a sort of power over it, by the mere fact of bringing it out of my daydreams and giving it an objective existence in the world of sound"
+  - Again, names as power/ownership
+- "he was not the first Legrandin to answer, but the second, because another Legrandin whom he kept carefully concealed deep inside himself [...] had already answered by the wound in his eyes"
+  - Very psychoanalytic
+- Of Legrandin being a snob: "he could not be aware, at least from his own knowledge,  that he was one, since we are familiar only with the passions of others, and what we come to know about our own, we have been able to learn only from them."
+  - This too, very mirror stage in particular
+- When someone asks you if you have friends in an area and you say "I have friends wherever there are companies of trees, wounded but not vanquished, which huddle together with touching obstinacy to implore an inclement and pitiless sky"
+- "the sealed and uncommunicating vessels of different afternoons"
+- **"certain places will always impose their own particular empire on their surroundings"**
+  - Soooo Akerman
+- "Suddenly I stopped, I could not move, as happens when something we see does not merely address our eyes, but requires a deeper kind of perception and possesses our entire being"
+- More on names: "So it was that this name Gilberte passed by close to me, given to me like a talisman that might one day enable me to find her again, this girl whom it had just turned into a person and who, a moment before had been merely an uncertain image"
+- "the unknown territory of her life which I would never be able to enter"
+  - Very Simon in *La captive*
+- "Then I had to catch my breath, so effectively did that name, coming to rest as it did on the spot where it was always written inside me, oppress  me to the point of suffocation, that name which, at the moment I heard it, seemed to me more massive than any other name because it was heavy with all the times I had uttered it before in my mind"
+  - Names, once again
+- "I saw a single gust of wind, coming from the farthest horizon, first bend the most distant wheat, then roll like a wave through all that vast expanse and come to lie down murmuring and warm among the sainfoin and clover at my feet, this plain which was shared by both of us seemed to bring us together, join us, and I would imagine that this breath of wind had passed close to her, that what it had whispered to me was some message from her though I could not understand it, and I would kiss it as it went by"
+  - This is soooooo beautiful, like the wind sequence from Tarkovsky's *Mirror*
+- On developing an eye for beauty: "they probably regarded aesthetic merits as material objects which an open eye could not help perceiving, without one's needing to ripen equivalents of them slowly in one's own heart."
+- On feeling our feelings: "Most of the supposed expressions of our feelings merely relieve us of them in this way by drawing them out of us in an indistinct form that does not teach us to know them"
+- "And I would have liked to be able to sit down and stay there the whole day reading while I listened to the bells; because it was so lovely and tranquil that when the hour rang, you would have said not that it broke the calm of the day, but that it relieved the day of what it contained and that the steeple, with the indolent, painstaking precision of a person who has nothing else to do, had merely—in order to squeeze out and let fall the few golden drops slowly and naturally amassed there by the heat—pressed at the proper moment the fullness of the silence."
+  - Beautiful
+- On the challenge of an empty page: "It was time to find out what I meant to write. But as soon as I asked myself this, trying to find a subject in which I could anchor some infinite philosophical meaning, my mind would stop functioning, I could no longer see anything but empty space before my attentive eyes, I felt that I had no talent or perhaps a disease of the brain kept it from being born."
+- "Suddenly a roof, a glimmer of sun on a stone, the smell of the road would stop me because of a particular pleasure they gave me, and also because they seemed to be concealing, beyond what I could see, something which they were inviting me to come and take and which despite my efforts I could not manage to discover."
+  - *L'objet petit a"
+- "Soon their lines and their sunlit surfaces split apart, as if they were a sort of bark, a little of what was hidden from me inside them appeared to me, I had a thought which had not existed a moment before, which took shape in words in my head, and the pleasure I had just recently experienced at the sight of them was so increased by this that, seized by a sort of drunkenness, I could no longer think of anything else."
+  - This reminds me of the Akerman quote about Hotel Monterey, where sometimes you see the hotel, sometimes you see just lines and colours
+- On memory deepening our experience of the world: "When on summer evenings the melodious sky growls like a wild animal and everyone grumbles at the storm, it is because of the Méséglise way that I am the only one in ecstasy inhaling, through the noise of the falling rain, the smell of invisible, enduring lilacs
+  - In this way, Simon being "without memory" does not get the smell of invisible, enduring lilacs
+- On memory: "All these memories added to one another now formed a single mass, but one could still distinguish between them—between the oldest, and those that were more recent, born of a fragrance, and then those that were only memories belonging to another person from whom I had learned them—if not fissures, if not true faults, at least that veining, that variegation of colouring, which in certain rocks, in certain marbles, reveal differences in origin, in age, in 'formation'"
+
+#### Chapter 3
+
+- Dr. Cottard is so autistic, I love him
+- After hearing a piece of music that so moves you: "suddenly charmed, he had tried to gather up and hold on to the phrase or harmony [...] that was passing by him and that had opened his soul so much wider, the way the smells of certain roses circulating in the damp evening air have the property of dilating our nostrils."
+- More on names being linked to possession: "But now he could ask the name of his stranger, he possessed it, he could have it in his house as often as he liked, try to learn its language and its secret" 
+- More Simon-coded behaviour: "he translated it into physical attractions which he rejoiced to find united in a creature whom he could possess."
+- On becoming a new person when your emotions change: **He was obliged to acknowledge that in this same carriage which was taking him to Prévost's he himself was no longer the same, and that he was no longer alone, that a new person was there with him, attached to him, amalgamated to him, one from whom he might not be able to free himself, whom he was going to have to treat with circumspection, like a master or an illness."**
+- The guys in this book sure love possessing women
+- Names = creation again: " "a pleasure that had not existed until then, that he was seeking to create, a pleasure—signaled by the special name he gave it—entirely individual and new"
+- Swann kisses Odette one time and immediately transforms into Wife Guy
+- **"the loveliest vision of a work of art that stays with us is often the one that transcended the wrong notes coaxed by unskillful fingers from an out-of-tune piano"**
+  - This is exactly like Ariane's out-of-tune singing in *La captive*
+- Simon behaviour again: "This simple sketch was greatly disturbing to Swann because it suddenly made him see that Odette had a life which did not belong entirely to him"
+- Cottard making a joke and then looking around to see if it lands, he is too pure for this world
+- The Verdurins can be totally obliterated just by suggesting that someone in the group also hangs out with others
+- Cottard hearing the word "tripe" and just shouting "tripe with onions?", he needs protected
+- TODO more

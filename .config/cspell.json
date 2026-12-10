@@ -1,10 +1,24 @@
 {
   "version": "0.2",
   "language": "en-GB",
-  "import": ["@cspell/dict-fr-fr/cspell-ext.json"],
-  "dictionaries": ["en-gb", "en_us", "fr-fr"],
-  "ignoreRegExpList": ["/#[-\\w]+/g", "/\\bHm+\\b/g"],
-  "ignorePaths": ["node_modules", "index.html", "package-lock.json"],
+  "import": [
+    "@cspell/dict-fr-fr/cspell-ext.json"
+  ],
+  "dictionaries": [
+    "en-gb",
+    "en_us",
+    "fr-fr"
+  ],
+  "ignoreRegExpList": [
+    "/#[-\\w]+/g",
+    "/\\b[hH]m+\\b/g",
+    "/\\b[sS]o+\\b/g"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "index.html",
+    "package-lock.json"
+  ],
   "words": [
     "Abramović",
     "agalma",
@@ -22,6 +36,7 @@
     "Astruc",
     "Bashevis",
     "Béghin",
+    "Bergotte",
     "Bertolt",
     "Beudet",
     "Bilderverbot",
@@ -39,6 +54,7 @@
     "chora",
     "Chrysanthi",
     "Così",
+    "Cottard",
     "D'Haeyere",
     "daughterhood",
     "Deren",
@@ -70,10 +86,12 @@
     "Kracauer",
     "Kristeva",
     "Kurys",
+    "Legrandin",
     "Luchino",
     "Mansa",
     "Margulies",
     "Mavor",
+    "Méséglise",
     "misrecognition",
     "Moeder",
     "Mumsie",
@@ -116,6 +134,8 @@
     "troublement",
     "Turim",
     "unadaptability",
+    "uncommunicating",
+    "Verdurins",
     "verfremdungseffekt",
     "Vertov",
     "Vitti",
