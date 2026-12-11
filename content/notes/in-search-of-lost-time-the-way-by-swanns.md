@@ -134,4 +134,7 @@
 - Cottard making a joke and then looking around to see if it lands, he is too pure for this world
 - The Verdurins can be totally obliterated just by suggesting that someone in the group also hangs out with others
 - Cottard hearing the word "tripe" and just shouting "tripe with onions?", he needs protected
+- "He could not study this idea in greater depth, because an attack of that mental laziness which in him was congenital, intermittent and providential, happened at that moment to extinguish all light in his intelligence"
+  - Gotta remember this for times of writer's block
+- On possession: **"a painful need to master her entirely even in the smallest parts of her heart"**
 - TODO more
