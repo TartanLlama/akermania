@@ -111,7 +111,7 @@
   - Beautiful
 - On the challenge of an empty page: "It was time to find out what I meant to write. But as soon as I asked myself this, trying to find a subject in which I could anchor some infinite philosophical meaning, my mind would stop functioning, I could no longer see anything but empty space before my attentive eyes, I felt that I had no talent or perhaps a disease of the brain kept it from being born."
 - "Suddenly a roof, a glimmer of sun on a stone, the smell of the road would stop me because of a particular pleasure they gave me, and also because they seemed to be concealing, beyond what I could see, something which they were inviting me to come and take and which despite my efforts I could not manage to discover."
-  - *L'objet petit a"
+  - *L'objet petit a*
 - "Soon their lines and their sunlit surfaces split apart, as if they were a sort of bark, a little of what was hidden from me inside them appeared to me, I had a thought which had not existed a moment before, which took shape in words in my head, and the pleasure I had just recently experienced at the sight of them was so increased by this that, seized by a sort of drunkenness, I could no longer think of anything else."
   - This reminds me of the Akerman quote about Hotel Monterey, where sometimes you see the hotel, sometimes you see just lines and colours
 - On memory deepening our experience of the world: "When on summer evenings the melodious sky growls like a wild animal and everyone grumbles at the storm, it is because of the Méséglise way that I am the only one in ecstasy inhaling, through the noise of the falling rain, the smell of invisible, enduring lilacs
@@ -126,7 +126,7 @@
 - More Simon-coded behaviour: "he translated it into physical attractions which he rejoiced to find united in a creature whom he could possess."
 - On becoming a new person when your emotions change: **He was obliged to acknowledge that in this same carriage which was taking him to Prévost's he himself was no longer the same, and that he was no longer alone, that a new person was there with him, attached to him, amalgamated to him, one from whom he might not be able to free himself, whom he was going to have to treat with circumspection, like a master or an illness."**
 - The guys in this book sure love possessing women
-- Names = creation again: " "a pleasure that had not existed until then, that he was seeking to create, a pleasure—signaled by the special name he gave it—entirely individual and new"
+- Names = creation again: "a pleasure that had not existed until then, that he was seeking to create, a pleasure—signaled by the special name he gave it—entirely individual and new"
 - Swann kisses Odette one time and immediately transforms into Wife Guy
 - **"the loveliest vision of a work of art that stays with us is often the one that transcended the wrong notes coaxed by unskillful fingers from an out-of-tune piano"**
   - This is exactly like Ariane's out-of-tune singing in *La captive*

@@ -1,6 +1,6 @@
 #### Installations and the self
 - "[The themes she explores] radiate from Akerman's central project of continually defining and communicating her complex and contradictory self, a self profoundly embedded in history and intensely cognizant of contemporary realities, especially those impacting on her life as a Jewish woman."
-- "*No Home Movie* and *La-bas* are also the films that most reflect an inner subjective core at one with a landscape that Akerman doesn't wholly own"
+- "*No Home Movie* and *Là-bas* are also the films that most reflect an inner subjective core at one with a landscape that Akerman doesn't wholly own"
   - Hmmmmmmmm
   - Hmmmmmmmmmmmmm
   - Hmmmmmmmmmmmmmmmmmmmmmmmmmmm
@@ -34,10 +34,10 @@
   - She describes it as "the culmination of the injunction against image-idolatry that shaped the final sequence of *Bordering on Fiction* [...], and it finally makes sense as a guiding principle of Akerman's art."
   - "Here the brutalities of the memory of the Shoah [...] are suggested in a refusal of representation as the viewer is made to question the significance of these long travelling shots [...] while Akerman diffuses herself among the perplexing images, present only in the suggestions of authorship and a few whispered lines."
 #### Exile, strangled space, no home
-- She describes *La-bas* as a "'subjective documentary', as much about Akerman's own complex histories as it is about the place that evokes them."
+- She describes *Là-bas* as a "'subjective documentary', as much about Akerman's own complex histories as it is about the place that evokes them."
 - She quotes Dana Gilerman's essay *In Exile: Here, There, and Everywhere*, who describes the film as creating "a **sense of strangled space**"
   - This notion of "strangled space" seems a good descriptor for the space in many of her films. As if the space is not just confining the characters, but is also itself constricted. This also contributes to the idea of a character and their environment reciprocally shaping each other.
-- She also quotes Akerman from *La-bas*: **"I don't feel like I belong. And that's without real pain, without pride. No, I'm just disconnected. From practically everything. I have a few anchors. And sometimes I let them go or they let me go and I drift. That's most of the time. Sometimes I hang on. For a few days, minutes, seconds. Then I let go again."**
+- She also quotes Akerman from *Là-bas*: **"I don't feel like I belong. And that's without real pain, without pride. No, I'm just disconnected. From practically everything. I have a few anchors. And sometimes I let them go or they let me go and I drift. That's most of the time. Sometimes I hang on. For a few days, minutes, seconds. Then I let go again."**
   - Such a deeply sad and poignant quote
   - It could also describe the state of many of her characters (or rather, the substitution of a character for Akerman is often clear in their sense of rootlessness)
   - On the anchors, Flitterman-Lewis quotes the Pajama interview: "The only subject of my films is my mother"

@@ -142,7 +142,7 @@ bibliography:
       - subjectivity
     films:
       - D'Est
-      - La-bas
+      - Là-bas
       - No Home Movie
       - News from Home
     notes_file: content/notes/a-tree-in-the-wind.md
@@ -185,6 +185,56 @@ bibliography:
       - **"to write history is to breathe into the dead - to push onto their stony heart - is Hope."**
       - I really love this essay, it does a great job at mixing insights about Akerman's work, personal stories, Anne Frank, all in a way that makes something cohesive
       
+  - title: "Deaths of Cinema: La Ressasseuse: Chantal Akerman, 1950–2015"
+    author: Kate Rennebohm
+    in: 
+      title: Cinema Scope
+      issue: 65
+      year: 2015
+    tags:
+      - Chantal Akerman
+      - death
+      - bilderverbot
+      - fact/fiction
+      - Shoah
+      - feminism
+      - slow cinema
+      - time
+    films:
+      - One Day Pina Asked...
+      - Jeanne Dielman
+      - Je, tu, il, elle
+      - Sud
+      - D'Est
+      - American Stories
+      - Là-bas
+      - No Home Movie
+      - La captive
+    notes: |
+      - *On One Day Pina Asked...*, she quotes a part near the end of the film:
+        - "I was overcome by an emotion I can't quite define…but it was very, very strong, and had something to do with happiness. [And after seeing more of her work,] there really have been moments during which I felt I had to defend myself against what was being expressed, moments in the performance when I had to close my eyes. And at the same time, I can't understand why."
+        - She notes that the fact that Akerman's words could " apply just as well to her own films indicates an affinity between these two women that goes beyond shared themes or sensibilities"
+        - They share a **" rigorous presentism that nonetheless speaks to a traumatic history, one inscribed in faces, bodies, and landscapes; gender as a line to be probed rather than a division to be drawn; repetition—of movements, gestures, words—as a phenomenological tool for showing the very impossibility of repetition, the ineffaceable singularity of every action or moment."**
+      - She notes that Akerman's works that build on other artists are always that artist "and" Akerman; that her sensibilities always come through strongly
+      - "Akerman was, simultaneously, a documentarian and a narrative filmmaker; a maker of comedies and films of existential horror; a dry, minimalist filmmaker and one who made films full of song, laughter, and joy."
+      - Rennebohm draws the comparison between this "and" and Akerman's long takes, the sense of continuation.
+      - She notes that Akerman called herself a "ressasseuse" (repeater, reprocessor) in *Autoportrait en cineaste*.
+      - "rich potential of Akerman's conjunctive approach"
+      - She discusses the application of "feminist" to Jeanne Dielman, and how it is "right" but not "right enough".
+      - On *Je, tu, il, elle*: "[Julie] departs from a space of repetitive actions and opaque investigations—how many different positions can a body and a mattress occupy in a room?—for a space of uncontainable dynamism"
+      - On *Sud*'s ending shot: "The horror of this and other 'empty' images resonates across Akerman's films"
+        - I like the "empty" here, because it is physically empty, but very full of memory, history, trauma
+      - On *bilderverbot*: **"Denying herself the act of representation, Akerman instead sought to create what she called 'distilled images,' evoking the presence of a traumatic history through its seeming absence."**
+      - On *D'Est*'s formal style: **"Akerman's 'emptied-out' formalism speaks to greater, sometimes monstrous emptyings: in these idling, obscurely waiting crowds, we see not only the endless lines that waited outside the perpetually understocked government shops, but the lines for the trains bound for deportation and death."**
+      - She briefly discusses the Jewish themes of *American Stories*, *Là-bas*, and *No Home Movie*, how they all reflect the Shoah in some way.
+      - On *La captive*'s opening: "Simon moves into the projector's light, altering Ariane's image even as he seeks to merge with it; he traces Ariane's light-skin with his hand, but, as in his actual physical encounters with her, contact only makes him more aware of the barrier between them. **Akerman always reminds us that we are sharing our time and space with her images; whether they be of an empty road where a man died, a crowd of obscurely waiting East Germans, or a woman sitting at a dining-room table after committing a murder, she compels us to think both about the distance between us and them, and about whether we can or should connect to them.**"
+        - That "sharing our time and space with her images" in particular is great
+      - Rennebohm makes the connection between the projection sequence in *La captive* and the Skype conversations in *No Home Movie*, which is not a connection I had made, but I think there's a lot to this:
+        - It suggests that there's some level of desire for possession in Akerman's conversations with her mother
+        - **Perhaps possession is a way to put off death**, although, of course, we find out in both *La captive* and *No Home Movie* that this is ineffective
+      - "sometimes, this world of concrete things, bodies, and images is enough, and there is joy to be found there. And sometimes, heartbreakingly, there is not."
+
+
   - title: 'Smokescreens: Notes on Cigarettes in Chantal Akerman'
     author: Alice Blackhurst
     in: afterlives
@@ -573,7 +623,7 @@ bibliography:
       issue: 67
       year: 2013
     accessed: '2026-11-14'
-    url: https://www.sensesofcinema.com/2013/feature-articles/chantal-akermans-la-bas-the-suspended-image-and-the-politics-of-anti-messianism/
+    url: https://www.sensesofcinema.com/2013/feature-articles/chantal-akermans-Là-bas-the-suspended-image-and-the-politics-of-anti-messianism/
     tags:
       - Chantal Akerman
   - title: Entretien avec Jean-Luc Godard

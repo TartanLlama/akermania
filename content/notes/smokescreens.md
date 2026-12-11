@@ -1,3 +1,5 @@
+#### Introduction
+
 - Blackhurst argues that the usage of cigarettes in Akerman's films "mobilizes perennial Akerman questions of embodied experience --- or of how to confront the temporality and spatiality of existing as a body in the world --- alongside other, less theorized concerns."
 - "A recurrent thematisation of smoking --- and specifically, of women smoking --- I argue, **hazes Akerman's persistent labeling as a minimalist formalist, and, via questions of gratuitousness, time-wasting, and feckless indulgence that smoking unfolds, opens space to conceive her as a sensualist**, or as someone who invests cinematic time in the afterlives of gestural desire."
   - "hazes" is a word well-chosen here
@@ -31,4 +33,7 @@
       - The "images between the images" is a reference to [Margulies' book](#nothing-happens-chantal-akermans-hyperrealist-everyday)
   - She says that Akerman had the ability to **"locate lyricism in the ordinary, and vitality in finite, perishable objects which circumscribe desires to withdraw from the world through temporal suspension, and reaffirm connection with it via an embodied, sensory and tactile act."**
     - This also brings corporeal cinema to mind
-  - TODO more
+
+#### Maternal Ambivalence
+
+- 
