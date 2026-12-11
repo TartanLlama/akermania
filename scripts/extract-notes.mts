@@ -11,12 +11,16 @@ import slugify from 'slugify';
 const minLines = 25;
 const dryRun = process.argv.includes('--dry-run');
 
-const lines = fs.readFileSync('content/bibliography.yaml', 'utf8').split('\n');
+const bibliographyPath = 'content/bibliography.yaml';
+const bibliography = fs.readFileSync(bibliographyPath, 'utf8');
+const newline = bibliography.includes('\r\n') ? '\r\n' : '\n';
+const lines = bibliography.split(/\r?\n/);
 
 // Only touch the bibliography section
 const biblioStart = lines.findIndex(l => l === 'bibliography:');
-const biblioEnd = lines.findIndex((l, i) => i > biblioStart && /^\S/.test(l));
 if (biblioStart === -1) throw new Error('bibliography: section not found');
+const nextSection = lines.findIndex((l, i) => i > biblioStart && /^\S/.test(l));
+const biblioEnd = nextSection === -1 ? lines.length : nextSection;
 
 interface Extraction {
     title: string;
@@ -56,9 +60,9 @@ for (let i = biblioStart + 1; i < biblioEnd; i++) {
     const content =
         block
             .map(l => l.slice(indent))
-            .join('\n')
-            .trimEnd() + '\n';
-    const file = path.join('content/notes', `${slugify(title, { lower: true, strict: true })}.md`);
+            .join(newline)
+            .trimEnd() + newline;
+    const file = path.posix.join('content/notes', `${slugify(title, { lower: true, strict: true })}.md`);
 
     extractions.push({ title, file, start: i, end, keyIndent, content, lineCount: block.length });
 }
@@ -81,6 +85,6 @@ for (const ex of extractions.reverse()) {
 }
 
 if (!dryRun) {
-    fs.writeFileSync('content/bibliography.yaml', lines.join('\n'));
+    fs.writeFileSync(bibliographyPath, lines.join(newline));
     console.log('\ncontent/bibliography.yaml updated.');
 }
