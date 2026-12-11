@@ -165,17 +165,41 @@ function generateGlossaryHtml(glossary: GlossaryEntry[]) {
     `;
 }
 
-const entrySlug = (item: { title: string }) => slugify(item.title, { lower: true, strict: true });
+const entrySlug = (item: { title: string; slug?: string }) =>
+    item.slug || slugify(item.title, { lower: true, strict: true });
+
+function validateEntrySlugs(bibliography: Entry[], toReadList: Entry[]) {
+    const usedIds = new Map<string, string>();
+    for (const item of [...bibliography, ...toReadList]) {
+        const entryId = entrySlug(item);
+        const existingTitle = usedIds.get(entryId);
+        if (existingTitle) {
+            throw new Error(`Duplicate entry slug "${entryId}" for "${existingTitle}" and "${item.title}"`);
+        }
+        usedIds.set(entryId, item.title);
+    }
+}
 
 function generateToReadListHtml(reading_list: Entry[], citations: Map<string, string>) {
     return (
         sectionCount(reading_list.length, 'entry', 'entries') +
         reading_list
             .map(item => {
+                const entryId = entrySlug(item);
+
+                const entryNotes = resolveEntryNotes(item);
+                const notesHtml = entryNotes
+                    ? `<details class="notes-panel" open>
+                <summary>Notes</summary>
+                <div class="notes">${marked.parse(entryNotes)}</div>
+              </details>`
+                    : '';
+
                 return `
             <article class="entry">
-                <h3 class="title">${escapeHtml(item.title)}</h3>
-                <p class="citation">${citations.get(`to-read-${entrySlug(item)}`)}</p>
+                <h3 class="title" id="${entryId}"><a class="title-anchor" href="#${entryId}">${escapeHtml(item.title)}</a></h3>
+                <p class="citation">${citations.get(entryId)}</p>
+                ${notesHtml}
             </article>
         `;
             })
@@ -229,17 +253,11 @@ function validateInternalAnchors(html: string) {
 }
 
 function generateBibliographyHtml(bibliography: Entry[], citations: Map<string, string>) {
-    const usedIds = new Set();
-
     return (
         sectionCount(bibliography.length, 'result', 'results', ' id="results-count" aria-live="polite"') +
         bibliography
             .map(item => {
                 const entryId = entrySlug(item);
-                if (usedIds.has(entryId)) {
-                    throw new Error(`Duplicate bibliography slug "${entryId}" for title "${item.title}"`);
-                }
-                usedIds.add(entryId);
 
                 const entryNotes = resolveEntryNotes(item);
                 const notesHtml = entryNotes
@@ -367,12 +385,13 @@ async function buildSite() {
     const toReadList = [...notes.to_read_list].sort(byTitle);
     const glossary = [...notes.glossary].sort(byName);
     const filmography = [...notes.films].sort(byYear);
-    const refLookup = buildRefLookup(notes.bibliography);
+    validateEntrySlugs(bibliography, toReadList);
+    const refLookup = buildRefLookup([...notes.bibliography, ...notes.to_read_list]);
     const { tags, films } = collectFilterValues(bibliography);
 
     const citations = buildCitations([
         ...bibliography.map(item => toCslItem(item, entrySlug(item), refLookup)),
-        ...toReadList.map(item => toCslItem(item, `to-read-${entrySlug(item)}`, refLookup)),
+        ...toReadList.map(item => toCslItem(item, entrySlug(item), refLookup)),
     ]);
 
     writeStaticAssets();

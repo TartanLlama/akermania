@@ -36,4 +36,19 @@
 
 #### Maternal Ambivalence
 
-- 
+- Blackhurst discusses Akerman's relationship with her mother's refusal to talk about Auschwitz, quoting her from *Autoportrait en cinéaste* as saying that she had a sense of selfhood "full of holes"
+  - She goes on to suggest that these holes manifest directly in her films, such as in *News from Home* with the "asymmetric rendering of the mother-daughter bond as Akerman obscures her own replies."
+- She pulls on Madeleine Klein's essay *Mourning and Its Relation to Manic-Depressive States* in its discussion of how Akerman's relationship with Nelly is "a constant dialectical shuttling between affective poles of hate and love".
+- **"As ventilating practice, reaffirming links between the body and the vital life-force of the breath, smoking in this context might be theorized as a mode of auto-poesis and of self-fabulation, becoming a gesture that literally ex-presses agency but also, when exercised by mothers, a delineation of a space of pause and of contemplation in which visions of the self independent of maternity can begin to be ignited and emerge."**
+  - Holy sentence, Batman
+  - I had to re-read this several times, but I think this is really the core of the essay, so I've pulled it apart a bit:
+    - Smoking connects the body to the breath: breath is life-giving, so smoking is connected to life (ironic)
+      - Auto-poesis -> self-creation
+      - Self-fabulation -> storytelling the self
+      - Therefore, smoking as actively making who you are (seems a tenuous claim at first, but I think she backs it up)
+    - "ex-presses" as a pun on to describe something and to physically expel it
+    - Smoking draws a clear line around some amount of "alone time"
+    - In creating this alone time as a mother, you are re-imagining what being a mother can be ("ignited" is a nice pun)
+    - In this way, **smoking is a gestural deconstruction and reconstruction of motherhood, and therefore is involved in the creation of the self**
+- TODO more
+    

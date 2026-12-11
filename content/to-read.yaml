@@ -40,3 +40,151 @@ to_read_list:
       publisher: Bristol University Press
       year: 2024
     pages: 383-402
+  - title: "A Neon Sign, A Soup Tureen: The Jeanne Dielman Universe"
+    author: Laura Mulvey
+    in: film-quarterly-70-1
+    pages: 25-31
+  - title: "Chantal Akerman, Between the Mother and the World"
+    author: Mateus Araujo
+    translator: Mark Cohen
+    in: film-quarterly-70-1
+    pages: 32-38
+  - title: "Walking, Talking, Singing, Exploding...and Silence: Chantal Akerman's Soundtracks"
+    author: Barbara McBane
+    in: film-quarterly-70-1
+    pages: 39-47
+  - title: "The Long Take, Mastery"
+    author: Cyril Béghin
+    translator: Mark Cohen
+    in: film-quarterly-70-1
+    pages: 48-53
+  - title: "Identity Slips: The Autobiographical Register in the Work of Chantal Akerman"
+    author: Alisa Lebow
+    in: film-quarterly-70-1
+    pages: 54-60
+  - title: "Elemental Akerman: Inside and Outside No Home Movie"
+    author: Ivone Margulies
+    in: film-quarterly-70-1
+    pages: 61-69
+  - title: "Two Rooms, Monologues, Imaginaries, as Seen Through Their Texts"
+    author: Chantal Akerman
+    in: film-quarterly-70-1
+    pages: 70
+  - title: "Senses of Cinema"
+    ref: senses-of-cinema-77
+    issue: 77
+    year: 2015
+    notes: |
+      - Essays:
+        - [Tribute to Chantal Akerman by Claire Atherton](#tribute-to-chantal-akerman-by-claire-atherton)
+        - [Chantal Akerman: Heartfelt](#chantal-akerman-heartfelt)
+        - [Chantal and Some Comrades: Fragments](#chantal-and-some-comrades-fragments)
+        - [Projection: On Chantal Akerman’s Screens, from Cinema to the Art Gallery](#projection-on-chantal-akermans-screens-from-cinema-to-the-art-gallery)
+        - [About Saute ma ville (1968), Chantal Akerman’s First Film](#about-saute-ma-ville-1968-chantal-akermans-first-film)
+        - [Speech Read Out during the Funeral Ceremony for Chantal Akerman at the Père Lachaise Cemetery, Tuesday, 13 October 2015](#speech-read-out-during-the-funeral-ceremony-for-chantal-akerman-at-the-pere-lachaise-cemetery-tuesday-13-october-2015)
+        - [The Loudness of the World: Listening to What Is Out There: Sound Strategies in Akerman’s Fiction and Documentary Films](#the-loudness-of-the-world-listening-to-what-is-out-there-sound-strategies-in-akermans-fiction-and-documentary-films)
+        - [A Last Conversation with Chantal Akerman](#a-last-conversation-with-chantal-akerman)
+        - [I Didn’t See Time Go By](#i-didnt-see-time-go-by)
+        - [Dear Chantal](#dear-chantal)
+        - [In Memoriam—Chantal Akerman: La Passion de L’Intime / An Intimate Passion](#in-memoriam-chantal-akerman-la-passion-de-lintime-an-intimate-passion)
+        - [With Chantal](#with-chantal)
+  - title: "Tribute to Chantal Akerman by Claire Atherton"
+    author: Claire Atherton
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/chantal-akerman-claire-atherton/"
+  - title: "Chantal Akerman: Heartfelt"
+    author: Janet Bergstrom
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/heartfelt/"
+  - title: "Chantal and Some Comrades: Fragments"
+    author: Nicole Brenez
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/fragments/"
+  - title: "Projection: On Chantal Akerman’s Screens, from Cinema to the Art Gallery"
+    slug: projection-on-chantal-akermans-screens-from-cinema-to-the-art-gallery
+    author: Giuliana Bruno
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/projection/"
+  - title: "About Saute ma ville (1968), Chantal Akerman’s First Film"
+    slug: about-saute-ma-ville-1968-chantal-akermans-first-film
+    author: Nicole Fernandez Ferrer
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/saute-ma-ville/"
+  - title: "Speech Read Out during the Funeral Ceremony for Chantal Akerman at the Père Lachaise Cemetery, Tuesday, 13 October 2015"
+    author: Delphine Horvilleur
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/funeral-speech/"
+  - title: "The Loudness of the World: Listening to What Is Out There: Sound Strategies in Akerman’s Fiction and Documentary Films"
+    slug: the-loudness-of-the-world-listening-to-what-is-out-there-sound-strategies-in-akermans-fiction-and-documentary-films
+    author: Babette Mangolte
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/sound-strategies/"
+  - title: "A Last Conversation with Chantal Akerman"
+    author: Esther Orner
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/a-last-conversation-with-chantal-akerman/"
+  - title: "I Didn’t See Time Go By"
+    slug: i-didnt-see-time-go-by
+    author: Vivian Ostrovsky
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/vivianostrovsky-tribute/"
+  - title: "Dear Chantal"
+    author: Yvonne Rainer
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/dear-chantal/"
+  - title: "In Memoriam—Chantal Akerman: La Passion de L’Intime/ An Intimate Passion"
+    slug: in-memoriam-chantal-akerman-la-passion-de-lintime-an-intimate-passion
+    author: Bérénice Reynaud
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/introductionchantal-akerman-an-intimate-passion/"
+  - title: "With Chantal"
+    author: Marilyn Watelot
+    in: senses-of-cinema-77
+    url: "http://sensesofcinema.com/2015/chantal-akerman/with-chantal/"
+  - title: "Remembering Chantal Akerman: A Dry and Moving Intensity"
+    author: Ivone Margulies
+    in: Criterion
+    date: 2016-03-23
+    url: "www.criterion.com/current/posts/3986-remembering-chantalakerman-a-dry-and-moving-intensity"
+  - title: "'It Gets Dislocated': The Evocative Cinema of Chantal Akerman"
+    author: Paula Rabinowitz
+    in: Crosscuts
+    date: 2016-03-28
+    url: "http://blogs.walkerart.org/filmvideo/2016/03/28/it-getsdislocated-the-evocative-cinema-of-chantal-akerman/"
+  - title: "Held Captive in Frames: Reconstructing 1970s New York through Chantal Akerman’s Hotel Monterey and News from Home"
+    author: Marion T. L. Fink
+    in: Journal of Urban Cultural Studies
+    volume: 3
+    issue: 1
+    date: 2016-03
+    pages: 93-111
+    url: "www.intellectbooks.co.uk/journals/view-Article,id=21435/"
+  - title: "Into the Fog: On the Last Shot of Chantal Akerman’s News from Home"
+    author: Eric Hynes
+    in: Reverseshot.org
+    date: 2015-10-06
+    url: "http://reverseshot.org/features/2105/news_from_home"
+  - title: "Chantal Akerman, Resolutely Upending the Ordinary"
+    author: J. Hoberman
+    in: New York Times
+    date: 2015-10-06
+    url: "www.nytimes.com/2015/10/07/movies/chantal-akerman-resolutely-upending-the-ordinary.html"
+  - title: "On Chantal Akerman"
+    slug: on-chantal-akerman-kent-jones
+    author: Kent Jones
+    in: Filmlinc Daily
+    date: 2015-10-07
+    url: "www.filmlinc.org/nyff2015/daily/on-chantalakerman/"
+  - title: "Femme Verité: The Films of Chantal Akerman"
+    author: Michelle Orange
+    in: Virginia Quarterly Review
+    volume: 92
+    issue: 2
+    date: 2016-Spring
+    pages: 203-206
+  - title: "On Chantal Akerman"
+    slug: on-chantal-akerman-daniella-shreir
+    author: Daniella Shreir
+    in: London Review of Books
+    date: 2015-10-22
+    url: "www.lrb.co.uk/blog/2015/10/22/daniella-shreir/on-chantal-akerman/"

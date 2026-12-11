@@ -10,9 +10,13 @@
     "fr-fr"
   ],
   "ignoreRegExpList": [
+    "/^\\s*slug:\\s.*$/gm",
     "/#[-\\w]+/g",
+    "/https?:\\/\\/[^\\s\"']+/g",
+    "/(?:www\\.)?[a-zA-Z0-9-]+\\.[a-zA-Z]{2,}(?:\/[^\\s\"']*)?/g",
     "/\\b[hH]m+\\b/g",
-    "/\\b[sS]o+\\b/g"
+    "/\\b[sS]o+\\b/g",
+    "/\\b[wW]a+y\\b/g"
   ],
   "ignorePaths": [
     "node_modules",
@@ -46,6 +50,7 @@
     "Bonnaud",
     "Borromean",
     "Boyang",
+    "Brenez",
     "Calum",
     "Certeau",
     "Chamarette",
@@ -87,14 +92,18 @@
     "Kracauer",
     "Kristeva",
     "Kurys",
+    "Lebow",
+    "Lachaise",
     "Legrandin",
     "Luchino",
     "Mansa",
     "Margulies",
+    "Mateus",
     "Mavor",
     "Méséglise",
     "misrecognition",
     "Moeder",
+    "Mulvey",
     "Mumsie",
     "Narboni",
     "Nigianni",
@@ -104,6 +113,7 @@
     "ostensively",
     "Ottinger",
     "pathologising",
+    "poesis",
     "postmemorial",
     "postmemory",
     "poubellication",
@@ -141,9 +151,16 @@
     "verfremdungseffekt",
     "Vertov",
     "Vitti",
-    "waaaaay",
+    "Watelet",
     "Wieder",
     "Winnicott",
-    "Zanger"
+    "Watelot",
+    "Rabinowitz",
+    "Hynes",
+    "Reverseshot",
+    "Verité",
+    "Filmlinc",
+    "Zanger",
+    "Mangolte"
   ]
 }

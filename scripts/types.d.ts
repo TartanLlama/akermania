@@ -12,6 +12,8 @@ export interface Container {
 
 export interface Entry {
     title: string;
+    /** Optional explicit anchor and citation slug */
+    slug?: string;
     /** Identifier other entries can reference via `in` */
     ref?: string;
     author?: string;
