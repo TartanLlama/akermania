@@ -202,6 +202,32 @@ document.addEventListener('DOMContentLoaded', () => {
         resultCount.textContent = `${count} ${count === 1 ? 'result' : 'results'}`;
     }
 
+    function captureEntryAnchor() {
+        for (const entry of entries) {
+            if (entry.classList.contains('hidden')) continue;
+            const rect = entry.getBoundingClientRect();
+            if (rect.bottom > 0 && rect.top < window.innerHeight) {
+                return { entry, offset: rect.top };
+            }
+        }
+        return null;
+    }
+
+    function restoreEntryAnchor(anchor: { entry: HTMLElement; offset: number } | null) {
+        if (!anchor || anchor.entry.classList.contains('hidden')) return;
+        requestAnimationFrame(() => {
+            if (anchor.entry.classList.contains('hidden')) return;
+            const offset = anchor.entry.getBoundingClientRect().top;
+            window.scrollBy(0, offset - anchor.offset);
+        });
+    }
+
+    function applyFiltersPreservingPosition() {
+        const anchor = captureEntryAnchor();
+        applyFilters();
+        restoreEntryAnchor(anchor);
+    }
+
     function clearAllFilters() {
         state.query = '';
         state.tags.clear();
@@ -217,7 +243,7 @@ document.addEventListener('DOMContentLoaded', () => {
             setFilterButtonState(button, false);
         }
 
-        applyFilters();
+        applyFiltersPreservingPosition();
     }
 
     function matchesFilters(entry: HTMLElement) {
@@ -298,7 +324,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     searchInput.addEventListener('input', event => {
         state.query = (event.target as HTMLInputElement).value;
-        applyFilters();
+        applyFiltersPreservingPosition();
     });
 
     for (const button of tagButtons) {
@@ -310,7 +336,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 state.tags.add(tag);
             }
             setFilterButtonState(button, state.tags.has(tag));
-            applyFilters();
+            applyFiltersPreservingPosition();
         });
     }
 
@@ -323,7 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 state.films.add(film);
             }
             setFilterButtonState(button, state.films.has(film));
-            applyFilters();
+            applyFiltersPreservingPosition();
         });
     }
 
@@ -427,7 +453,7 @@ document.addEventListener('DOMContentLoaded', () => {
             event.stopPropagation();
             searchInput.value = '';
             state.query = '';
-            applyFilters();
+            applyFiltersPreservingPosition();
         } else {
             searchInput.blur();
         }
