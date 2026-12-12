@@ -51,4 +51,18 @@
     - In creating this alone time as a mother, you are re-imagining what being a mother can be ("ignited" is a nice pun)
     - In this way, **smoking is a gestural deconstruction and reconstruction of motherhood, and therefore is involved in the creation of the self**
 - She references Penny Tinkler's book on women smoking where she refers to smoking as a "safety valve" to release pressure before it becomes destructive
+- She references Giorgio Agamben's [Notes on Gesture](#notes-on-gesture) and his concept of the "gag":
+  - "The cigarette is taken into the mother's body and her mouth both as a means of taking time for the self and extracting pleasure from inoperativity, but also [...] of avoiding 'having to give an account of oneself'" 
+- She discusses *Jeanne Dielman*, in the role that "domestic repetition [plays] in safeguarding the mental hygiene of the traumatized post-Auschwitz subject"
+  - She references Margulies' writing on how Akerman's removed camera can be read as a "measure of the abstract *froideur* [coldness] assimilated by new waves of minimalist film-making"...
+  - ...but then quotes Akerman herself in saying "For me, the way I looked at what was going on was a look of love and respect.... I let [Jeanne] Live her life in the middle of the frame": respectful distance rather than coldness
+- Blackhurst discusses the mother who leaves her baby with Jeanne (played by Akerman), who says "Now that I smoke, I've lost my appetite... I would have been fine with a tartine, but the kids need meat."
+  - She notes that this sentence explicitly sums up smoking "as a mode of displacement and substitution"
+  - "The mother smokes, exhumes her carnophilic appetite, in order to be able to prioritize the child, rehearsing typically maternal sacrificial economies."
+- She moves on to talk about *Toute une nuit*, and the sequence where Nelly smokes as a child calls "Maman, Maman" from inside:
+    - "In not responding to the child's calls immediately, one senses that Natalia as on-screen mother is attempting to cling on to this transitory moment in her day that is not devoted to the ceaseless reproduction of domestic life"
+  - She discusses how ritualized gestures "fashion subjectivity", by way of Agamben's *The Use of Bodies*:
+    - Ritualized gestures, Agamben suggests, grants man a space "to contemplate himself and his potential for acting"
+    - Blackhurst follows with "habit makes crucial room for the self to emerge and come into existence"
+  - Because Nelly carefully puts the lighter back into the packet before going inside, the scene "transcends any status as an idle, throwaway endeavour to become a brief structural support for the evanescences of dispersed subjectivity."
 - TODO more

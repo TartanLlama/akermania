@@ -293,9 +293,6 @@ bibliography:
       - memory
       - language
     notes_file: content/notes/notes-on-gesture.md
-      
-
-    
 
   - title: 'Smokescreens: Notes on Cigarettes in Chantal Akerman'
     author: Alice Blackhurst
@@ -309,6 +306,8 @@ bibliography:
       - gesture
       - desire
       - motherhood
+      - respectful distance
+      - subjectivity
     films:
       - Portrait of a Lazy Woman
       - Jeanne Dielman
