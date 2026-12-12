@@ -50,5 +50,5 @@
     - Smoking draws a clear line around some amount of "alone time"
     - In creating this alone time as a mother, you are re-imagining what being a mother can be ("ignited" is a nice pun)
     - In this way, **smoking is a gestural deconstruction and reconstruction of motherhood, and therefore is involved in the creation of the self**
+- She references Penny Tinkler's book on women smoking where she refers to smoking as a "safety valve" to release pressure before it becomes destructive
 - TODO more
-    
