@@ -65,4 +65,29 @@
     - Ritualized gestures, Agamben suggests, grants man a space "to contemplate himself and his potential for acting"
     - Blackhurst follows with "habit makes crucial room for the self to emerge and come into existence"
   - Because Nelly carefully puts the lighter back into the packet before going inside, the scene "transcends any status as an idle, throwaway endeavour to become a brief structural support for the evanescences of dispersed subjectivity."
-- TODO more
+- She then moves on to *My Mother Laughs*, and a section where Akerman talks about going out to buy cigarettes, how it makes her feel like a real person.
+  - Blackhurst notes that, in this way, smoking "is invested with resuscitating powers"
+  - Instead of situating Akerman within an addiction, it instead becomes something that connects her to the world.
+  - "To smoke a cigarette obligates stepping outside, being in the world, interfacing with exteriority"
+- She discusses Judith Butler's conception of "enthrallment" and quotes from *Precarious Life*:
+  - "it seems better [...] to be enthralled with what is impoverished or abusive than not to be enthralled at all and so to lose the condition of one's being and becoming"
+  - **If you're breathing in smoke, at least you're breathing**
+- "smoking is envisaged [...] as a generative mode of self-absorption, a form of temporal 'drag' that reverses or at least momentarily suspends maternal and domestic temporal economies, and a means of reconnecting with the sensory world"
+  - "Drag" here references Elizabeth Freeman's ["Time Binds: Queer Temporalities, Queer Histories"](#time-binds-queer-temporalities-queer-histories)
+
+#### *Femmes d'Anvers en novembre*: Webs of Relation
+
+- Blackhurst begins the section with a quote from Corrine Rondeu's book *Chantal Akerman: Passer la nuit* (translated):
+  - "To keep a hold of the present is to make fragile, simple, poor, repeated gestures in order to live day after day"
+- The subject of this part is Akerman's installation *Femmes d'Anvers en novembre*
+  - This consisted of 20 vignettes based on women smoking at night in Antwerp
+  - Akerman described it as thinking about "how you can express different things with the same or similar images"
+- Stories flit between the different screens, such that the viewer is immersed in the texture of them rather than witnessing a strict narrative
+- Blackhurst notes that the women in the scenes are rarely smoking alone. They smoke together in silence, such that **the gestures of smoking themselves become the communication" (lighting a cigarette for another, sharing an ashtray)
+- She again references Penny Tinkler, this time in relation to her assertion that smoking "helped women to construct a more active, assertive persona in public", due to the form of its gestures
+- She says that the fact that the women bear fashionable, personal objects in addition to their smoking marks the cigarette as an "index of self-fashioning", but that it is also "deployed as a baton to apportion time"
+- In a last burst of references, she brings in Jonathan Crary, Deleuze, Foucault, and again Agamben to draw lines between several of their ideas:
+  - "Disciplinary societies" and "control societies", strict demarcation of work and leisure, hyper-productivity, neo-liberalism 
+  - This ends with the idea that smoking in the installation "feels sporadically suffused with the melancholy of anachronism; proffered as an ode to a strangely antiquated pastime, coextensive with Agamben's thesis that contemporary life has surrendered its main repertoire of gestures to the unilateralism of technology"
+- To bring in the ideas from earlier in the essay (auto-poesis, self-fabulation), the reclaiming of gesture in a communal manner such as this can be seen as the creation of a shared subjectivity
+- I found a lot of interesting ideas in this essay, but found it incredibly dense with reference and needlessly opaque writing

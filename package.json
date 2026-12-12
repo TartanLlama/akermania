@@ -29,6 +29,7 @@
     "fmt": "prettier --write \"src/app.ts\" \"src/style.css\" \"scripts/**/*.mts\" \"scripts/**/*.d.ts\"",
     "serve": "concurrently -n build,serve \"node --watch-path=content --watch-path=src scripts/build.mts\" \"http-server dist -c-1\"",
     "extract-notes": "node scripts/extract-notes.mts",
+    "add-words": "cspell --no-progress --words-only --unique \"content/**/*.yaml\" \"content/**/*.md\" >> .config/project-words.txt; sort -fo .config/project-words.txt .config/project-words.txt",
     "test": "npm run build && npm run check"
   },
   "dependencies": {
