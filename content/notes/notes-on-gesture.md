@@ -1,0 +1,44 @@
+- This essay is the originator of the idea of "loss of gesture"
+- "By the end of the nineteenth century, the Western bourgeoisie had definitely lost its gestures."
+- Begins by looking at Tourette's syndrome and how it involves involuntary gestures that may interrupt or interfere with intentional ones, but also how people like Gilles de la Tourette studied human gait and broke it into isolated snapshots.
+- Gathering his reasoning behind the loss requires reading between the lines a bit, but it appears to be for reasons such as:
+  - The dissection of human movement due to advances in scientific observation and analysis
+  - Industrialisation and fascism as forces that regiment human behaviour and suppress individual gestures
+  - Obsession with utility, eliminating **"pure means": action without goal**
+- "In the cinema, a society that has lost its gestures tries at once to reclaim what it has lost and to record its loss"
+- He suggests that since we have lost our gestures, we are obsessed by them.
+- "For human beings who have lost every sense of naturalness, each single gesture becomes a destiny."
+- "the silent movie [traces] the magic circle in which humanity tried for the last time to evoke what was slipping through its fingers forever."
+- **"The element of cinema is gesture and not image."**
+- He references Deleuze's [*Cinema 1: The Movement-Image*](#cinema-1-the-movement-image) in the argument that **"cinema erases the fallacious psychological distinction between image as psychic reality and movement as physical reality"**
+  - Cinematographic images are not *poses éternelles* (eternal poses), nor *coupes immobiles* (motionless cuts), but rather *coupes mobiles* (moving cuts), which Deleuze calls "movement-images"
+- "on the one hand, **images are the reification and obliteration of a gesture** (it is the imago as death mask or as symbol); on the other hand, **they preserve the dynamism intact** (as in Muybridge's snapshots or in any sports photograph)"
+  - "The former corresponds to the recollection seized by voluntary memory, while the latter corresponds to the image flashing in the epiphany of involuntary memory. And while the former lives in magical isolation, the latter always refers beyond itself to a whole of which it is a part"
+    - Oh I love this distinction. **If we try to conjure up a memory ourselves, it is a frozen fragment. If it comes to us through a madeleine, it is somehow alive and full of connections and reference.**
+  - Agamben argues that every image is caught in a *litigatio*, a struggle, between these two poles
+- "But this is also the intention that philosophy entrusts to the idea, which is not at all an immobile archetype as common interpretations would have it, but rather a constellation in which phenomena arrange themselves in a gesture."
+  - The "constellation" is likely a Walter Benjamin reference: "ideas are to objects as constellations are to stars"
+  - The idea of "phenomena arranging themselves in a gesture" is very evocative, if a bit abstract
+    - The "arrange themselves" suggests that true philosophical insights spring up naturally rather than being imposed externally
+    - The "gesture" here as I understand it is the natural expression that falls out of the arrangement, like the gesture we have lost, as opposed to forced action. This ties it back to the start of the essay.
+- **"Cinema leads images back to the homeland of gesture. [...] it is the dream of a gesture. The duty of the director is to introduce into this dream the element of awakening."**
+  - This is so beautiful
+  - In other words, films rescue images from the static, frozen state, and give them back their naturality and dynamism.
+  - The "awakening" is likely also a Walter Benjamin reference, of society awakening from the dream of capitalism through understanding its illusions and history
+- **"Because cinema has its center in the gesture and not in the image, it belongs essentially to the realm of ethics and politics (and not simply to that of aesthetics)."**
+  - This is a great quote, and brings to mind the idea of all art being political
+- "What characterizes gesture is that in it nothing is being produced or acted, but rather something is being endured and supported."
+- He argues that we can fall into a trap of seeing non-gestures as a means of achieving a goal, and gestures as movement that has "an end in itself"
+  - E.g. seeing dance as a purely aesthetic performance
+- **"The gesture is the exhibition of a mediality: it is the process of making a means visible as such."**
+  - That is, gesture does not achieve some goal, nor does it exist purely for itself. Instead, a **gesture reveals the way of being and living in the world, showing how we relate to our surroundings, to others, and to ourselves**.
+- He connects his thesis to the classic Kantian "purposiveness without purpose"
+- "The gesture is, in this sense, communication of a communicability. It has precisely nothing to say because what it shows is the being-in-language of human beings as pure mediality."
+- He draws on the idea of a "gag", both as something that hinders speech, as well as an actor's improvisation to "compensate a loss of memory or an inability to speak"
+- Finally, he invokes Wittgenstein's "mystic", where Wittgenstein writes: "There are, indeed, things that cannot be put into words. They make themselves manifest. They are what is mystical."
+  - Agamben suggests that the "gag", the gesture, is exactly this appearing of what cannot be said.
+  - Furthermore, he says "every great philosophical text is the *gag* exhibiting language itself, being-in-language itself as a gigantic loss of memory, as an incurable speech defect."
+    - In other words, great **philosophical texts aren't about conveying a fixed, transparent meaning, they instead gesture; they are the appearing of what cannot be said.**
+- **"Politics is the sphere of pure means, that is, of the absolute and complete gesturality of human beings."**
+  - Drawing the connection between the false dichotomy of means and ends from earlier, this suggests that politics are not a means to an end (way to gain power), nor an end in itself (politics as spectacle), but rather an exhibition of our capacity for life.
+- Wow I love this essay.
