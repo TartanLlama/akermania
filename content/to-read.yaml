@@ -145,12 +145,12 @@ to_read_list:
     author: Ivone Margulies
     in: Criterion
     date: 2016-03-23
-    url: "www.criterion.com/current/posts/3986-remembering-chantalakerman-a-dry-and-moving-intensity"
+    url: "https://www.criterion.com/current/posts/3986-remembering-chantal-akerman-a-dry-and-moving-intensity"
   - title: "'It Gets Dislocated': The Evocative Cinema of Chantal Akerman"
     author: Paula Rabinowitz
     in: Crosscuts
     date: 2016-03-28
-    url: "http://blogs.walkerart.org/filmvideo/2016/03/28/it-getsdislocated-the-evocative-cinema-of-chantal-akerman/"
+    url: "https://www.walkerart.org/reader/it-gets-dislocated-the-evocative-cinema-of-chantal-akerman"
   - title: "Held Captive in Frames: Reconstructing 1970s New York through Chantal Akerman’s Hotel Monterey and News from Home"
     author: Marion T. L. Fink
     in: Journal of Urban Cultural Studies
@@ -158,7 +158,6 @@ to_read_list:
     issue: 1
     date: 2016-03
     pages: 93-111
-    url: "www.intellectbooks.co.uk/journals/view-Article,id=21435/"
   - title: "Into the Fog: On the Last Shot of Chantal Akerman’s News from Home"
     author: Eric Hynes
     in: Reverseshot.org
@@ -168,13 +167,13 @@ to_read_list:
     author: J. Hoberman
     in: New York Times
     date: 2015-10-06
-    url: "www.nytimes.com/2015/10/07/movies/chantal-akerman-resolutely-upending-the-ordinary.html"
+    url: "https://www.nytimes.com/2015/10/07/movies/chantal-akerman-resolutely-upending-the-ordinary.html"
   - title: "On Chantal Akerman"
     slug: on-chantal-akerman-kent-jones
     author: Kent Jones
     in: Filmlinc Daily
     date: 2015-10-07
-    url: "www.filmlinc.org/nyff2015/daily/on-chantalakerman/"
+    url: "https://www.filmlinc.org/nyff2015/daily/on-chantal-akerman/"
   - title: "Femme Verité: The Films of Chantal Akerman"
     author: Michelle Orange
     in: Virginia Quarterly Review
@@ -187,7 +186,7 @@ to_read_list:
     author: Daniella Shreir
     in: London Review of Books
     date: 2015-10-22
-    url: "www.lrb.co.uk/blog/2015/10/22/daniella-shreir/on-chantal-akerman/"
+    url: "https://www.lrb.co.uk/blog/2015/october/on-chantal-akerman"
   - title: Becoming-Woman
     author: Camilla Griggers
     publisher: University of Minnesota Press
