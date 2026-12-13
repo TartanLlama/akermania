@@ -8,7 +8,7 @@
 - Desire seems formulated in a similar way to many of Akerman's films, in that it is unattainable, but deeply yearned for, like the dream of a lover that is shattered upon waking
 - Marcel describes his mother's leaving him with the phrase "gone back downstairs" (redescendue), which is a very evocative phrase
 - "my mother [...] watched [my father] with a tender respect, but not so intently as to try to penetrate the mystery of his superior qualities"
-  - This reminded me of the conversation between Simon and Ariane in La captive, where Simon is frustrated that Ariane does not seem to understand him, and he cannot understand her. The idea of a "mystery" that cannot be penetrated, and the frustration that comes with that, seems very relevant to Akerman's work.
+  - This reminded me of the conversation between Simon and Ariane in La Captive, where Simon is frustrated that Ariane does not seem to understand him, and he cannot understand her. The idea of a "mystery" that cannot be penetrated, and the frustration that comes with that, seems very relevant to Akerman's work.
 - Proust directly references the idea that we don't have the true version of someone in our head, it's a version of them that we have constructed based on our own experiences and perceptions, which is very relevant to Akerman's work, especially in terms of the way she captures subjectivity and the interiority of her characters
 - On the value of constraints in creating art: "**Like good poets forced by the tyranny of rhyme to find their most beautiful lines**"
 - I'm very struck by the phrase "there is no answer" (Il n'y a pas de réponse) when Marcel gives his mother a letter to try and make her come upstairs
@@ -53,7 +53,7 @@
 - "When I saw an external object, my awareness that I was seeing it would remain between me and it, lining it with a thin spiritual border that prevented me from ever directly touching its substance"
 - "all the feelings we are made to experience by the joy or the misfortune of a real person are produced in us only through the intermediary of an image of that joy or that misfortune; the ingeniousness of the first novelist consisted in understanding that in the apparatus of our emotions, the image being the only essential element, the simplification that would consist in purely and simply abolishing real people would be a decisive improvement."
 - **"A real human being, however profoundly we sympathize with him, is in large part perceived by our senses, that is to say, remains opaque to us, presents a dead weight which our sensibility cannot lift."**
-  - Very relevant to Akerman's work, especially *La captive*, in the impenetrability of people
+  - Very relevant to Akerman's work, especially *La Captive*, in the impenetrability of people
 - "There must have been in those Virtues and Vices of Padua a good deal of reality, since they appeared to me as alive as the pregnant servant, and since she herself did not seem to me much less allegorical"
   - Art becoming real based on how real its images are
 - **"This dim coolness of my room was to the full sun of the street what a shadow is to a ray of light, that is to say, it was just as luminous and offered my imagination the full spectacle of summer, which my senses, had I been out walking, could have enjoyed only piecemeal"**
@@ -100,7 +100,7 @@
 - "Suddenly I stopped, I could not move, as happens when something we see does not merely address our eyes, but requires a deeper kind of perception and possesses our entire being"
 - More on names: "So it was that this name Gilberte passed by close to me, given to me like a talisman that might one day enable me to find her again, this girl whom it had just turned into a person and who, a moment before had been merely an uncertain image"
 - "the unknown territory of her life which I would never be able to enter"
-  - Very Simon in *La captive*
+  - Very Simon in *La Captive*
 - "Then I had to catch my breath, so effectively did that name, coming to rest as it did on the spot where it was always written inside me, oppress  me to the point of suffocation, that name which, at the moment I heard it, seemed to me more massive than any other name because it was heavy with all the times I had uttered it before in my mind"
   - Names, once again
 - "I saw a single gust of wind, coming from the farthest horizon, first bend the most distant wheat, then roll like a wave through all that vast expanse and come to lie down murmuring and warm among the sainfoin and clover at my feet, this plain which was shared by both of us seemed to bring us together, join us, and I would imagine that this breath of wind had passed close to her, that what it had whispered to me was some message from her though I could not understand it, and I would kiss it as it went by"
@@ -129,7 +129,7 @@
 - Names = creation again: "a pleasure that had not existed until then, that he was seeking to create, a pleasure—signaled by the special name he gave it—entirely individual and new"
 - Swann kisses Odette one time and immediately transforms into Wife Guy
 - **"the loveliest vision of a work of art that stays with us is often the one that transcended the wrong notes coaxed by unskillful fingers from an out-of-tune piano"**
-  - This is exactly like Ariane's out-of-tune singing in *La captive*
+  - This is exactly like Ariane's out-of-tune singing in *La Captive*
 - Simon behaviour again: "This simple sketch was greatly disturbing to Swann because it suddenly made him see that Odette had a life which did not belong entirely to him"
 - Cottard making a joke and then looking around to see if it lands, he is too pure for this world
 - The Verdurins can be totally obliterated just by suggesting that someone in the group also hangs out with others

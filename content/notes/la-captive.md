@@ -151,10 +151,10 @@
 ### Chapter 6
 - "In the novel, Marcel's Grandmother is dead by the time of the events of *The Prisoner* and his mother is in mourning. In *La Captive*, Akerman eliminates the mother and resurrects the grandmother."
   - Smallwood notes that Akerman usually does not shy away from involving the mother in the erotic, e.g. in *Tomorrow We Move*'s mother-daughter sharing of erotic words, in the bedroom scene of *Les rendez-vous d'Anna*
-- She quotes J. Hoberman: "[*La captive* is] a great negative love story and so in a sense is *No Home Movie*. As Simon interrogates Ariane, so (far more gently) Chantal questions her mother, and as Ariane leaves Simon, so (with a terrible finality) Nelly will leave her daughter. And then Chantal left us."
+- She quotes J. Hoberman: "[*La Captive* is] a great negative love story and so in a sense is *No Home Movie*. As Simon interrogates Ariane, so (far more gently) Chantal questions her mother, and as Ariane leaves Simon, so (with a terrible finality) Nelly will leave her daughter. And then Chantal left us."
   - Oof, this quote made me a bit emotional
   - The quote is from the article [Motherless Brussels: Notes on Chantal Akerman's *No Home Movie*](https://www.tabletmag.com/sections/arts-letters/articles/chantal-akermans-no-home-movie)
-  - "Negative love story" is a great way to describe *La captive*
+  - "Negative love story" is a great way to describe *La Captive*
 - **"Perhaps Akerman's experiments with time across her work, the way she slows time to a crawl, feeling each second and taking its measure, is an attempt to get enough."**
   - This is a beautiful and bittersweet quote
 - "The last grandmother in *Dis-moi* is the same type as Proust's. She makes it difficult to say goodbye. [Akerman sleeps, the grandmother wakes her.] The grandmother should have let Akerman sleep. Once she is awake, she stands up. She leaves [...]. Maybe she was pretending to sleep. [...] In any case, the spell is broken."
@@ -191,13 +191,13 @@
       - You could read the constraints of classical formalism as a kind of captivity; a self-consciousness that is imposed by the rules of the art form, whereas Ariane's singing is unencumbered, a kind of liberation
       - To draw this back to Smallwood's original point, you could say that it's not making art in itself that is the fifth way to avoid being possessed, but rather the act of making art in a way that is free and unencumbered by rules and constraints
     - Simon is watching them from below, seemingly without their noticing. He is physically and emotionally shut off from their shared moment.
-    - She doesn't mention the fact that *Così fan tutte* is a story about two men testing the fidelity of their lovers, which is a clear parallel to the story of *La captive*
+    - She doesn't mention the fact that *Così fan tutte* is a story about two men testing the fidelity of their lovers, which is a clear parallel to the story of *La Captive*
     - Smallwood does make a great connection between Akerman's untrained, unpolished singing performance in *Les Années 80* (also a scene that I adore) and Ariane's, and how it's not a particularly "good" performance, "but the main appeal of her singing is how we glimpse her personality through it. [...] This is also how Testud sings as Ariane. She is just untrained enough. [...] By failing to be great singers, Akerman and Ariane gesture at what greatness might be."
 - Although Simon is a writer and Ariane is clearly not the most technically accomplished artist, Smallwood says "Ariane, not Simon, is Akerman's model of the artist. Ariane the singer, not Simon the writer. She is the artist as student, as hobbyist, as dilettante, as liar."
     - There's a quote in [The Way by Swann's](#in-search-of-lost-time-the-way-by-swanns) that is very relevant here:
       - **"the loveliest vision of a work of art that stays with us is often the one that transcended the wrong notes coaxed by unskillful fingers from an out-of-tune-piano"**
 - "To not know what we are missing, but to know that we are missing something, is a special kind of torture."
-- "*La captive* is not an argument that lesbianism is superior to heterosexuality"
+- "*La Captive* is not an argument that lesbianism is superior to heterosexuality"
   - Just like *Je, tu, il, elle*
 
 ### Chapter 8
