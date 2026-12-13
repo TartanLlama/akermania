@@ -5,7 +5,7 @@
 - "The figure-avatar of the young woman floats through very many of Akerman's films. This ageless figure stands in, over and again, for Akerman."
 - **"Ageing is, in a sense, the opposite of death, even as it draws death nearer."**
 - "**There is a particular temptation to claim only one type of creative space for women artists**, to deny their polymorphic creative pursuits."
-- Simon de Beauvoir looks at aging as "another lived experience that differentiates the expressions of power between men and women."
+- Simone de Beauvoir looks at aging as "another lived experience that differentiates the expressions of power between men and women."
   - That is, old age is a diminishment of power, and power is heavily gendered
 - "throughout Akerman's prolific filmmaking career, aging is something refused, denied, exchanged in an oddly permanent and strangely replaceable relation between generations of on-screen women"
   - She contrasts this with agelessness, which is a "suspension of life and death"
