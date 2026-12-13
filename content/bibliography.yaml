@@ -80,7 +80,7 @@ bibliography:
         - [Moeder, Maman, Mom](#moeder-maman-mom)
         - [Smokescreens: Notes on Cigarettes in Chantal Akerman](#smokescreens-notes-on-cigarettes-in-chantal-akerman)
         - [Ageless: Akerman's Avatars](#ageless-akermans-avatars)
-        - [Real Estates: The Comedy of Spaces and Things in Chantal Akerman's Demain on déménage](#real-estates-the-comedy-of-spaces-and-things-in-chantal-akermans-demain-on-demenage)
+        - [Real Estates: The Comedy of Spaces and Things in Chantal Akerman's Demain on déménage](#real-estates)
         - [Diaries, Thresholds and Gazes as Anamnesis in Chantal Akerman's Cinema](#diaries-thresholds-and-gazes-as-anamnesis-in-chantal-akermans-cinema)
         - [Unknown Deaths in La Captive](#unknown-deaths-in-la-captive)
         - [Texas (is not Paris) is Burning: The Drag of Dis/Orientation in Chantal Akerman's Sud](#texas-is-not-paris-is-burning-the-drag-of-disorientation-in-chantal-akermans-sud)
@@ -377,6 +377,7 @@ bibliography:
       - Hilde D'Haeyere
       - Steven Jacobs
     in: afterlives
+    slug: real-estates
     pages: 66-76
     tags:
       - Chantal Akerman
@@ -386,71 +387,26 @@ bibliography:
       - motherhood
       - postmemory
       - postmemorial objects
+      - exile
+      - Shoah
     films: 
       - Tomorrow We Move
       - Dis-moi
+    notes_file: content/notes/real-estates.md
+
+  - title: "Anamnesis of the Visible"
+    author: Jean-François Lyotard
+    in: 
+      title: Theory, Culture & Society
+      volume: 21
+      issue: 1
+      year: 2004
+    pages: 107-119
+    tags:
+      - memory
+      - postmemory
     notes: |
-      #### A Couch in Ménilmontant
-
-      - The authors discuss the many of Akerman's films that take place in domestic spaces
-      - "Akerman presents her spaces as complex configurations of domestic rooms and corridors [...] In these spaces, composed characters find themselves in a state of absorption, turning the interior into a place of isolation, silence, introspection, and meditation"
-        - While I do like the idea of "absorption" into these domestic spaces, I think the relationship is more reciprocal than that, with the characters and spaces mutually shaping each other, in the "writing-on" process discussed in [The Feminine Side of New York](#the-feminine-side-of-new-york).
-  
-      #### Cramped Loft
-
-      - The authors note that the domestic spaces in *Tomorrow We Move* are quite removed from external reality, and that the mother's apartment in particular is "sunken deep into the entrails of the apartment building"
-      - They note the small window whose opening lets in "a disproportionate amount of city noise"; the intrusion of the external environment into the otherwise isolated interior world of the characters
-        - This highlights the notion of a house as a protective space of comfort that can be disrupted by the external
-      - They bring in Walter Benjamin's thoughts on domestic interiors being "the ultimate domain of the private individual, serving to sustain individuals in a cocoon of peace and comfort, amidst the brutal forces of the industrial metropolis"
-      - They keenly observe how, in many of Akerman's films, **the domestic space additionally carries with it a sense of imprisonment and constraint** (e.g. *Saute ma ville*, *Jeanne Dielman*, *La Captive*, and *Là-bas*)
-
-      #### Family Shrine
-
-      - The private house being "a site of clutter and things" is in line with Benjamin's "phantasmagoria of the interior":
-        - A quote from *Arcades Project* that describes the notion the authors previously outlined regarding a space becoming an escape from the industrial world
-      - By means of objects, the home is "transformed into a shine to family, a space in which the memory of loved ones and ancestors is kept alive"
-        - The notion of objects being charged with memory
-      - They note that the contents of the dead father's suitcase "assemble as the empty shell of the absent father figure, confirming the home as a pre-eminently feminine space"
-        - This furthers the tradition of domestic interiors being the "habitat of women, more particularly the habitat of mothers"
-      - They bring in *Dis-moi*, noting that it focuses on the passing down of stories from women to women in domestic interiors
-      - "The duplex apartment's layout with the floor of the mother situated under the level of the daughter, suggests the impact of a maternal subconscious in Charlotte's life"
-        - I like this idea of the **spatial arrangement reflecting the psychological and emotional dynamics between mother and daughter**
-        - It also more generally resonates with the idea of the mutual shaping of space and identity
-      
-      #### Domestic Blisters
-
-      - Great title, good job
-      - "Despite the fact that domestic rooms are predominant in Akerman's oeuvre, dwelling in them is often problematic"
-        - Brings to mind Rosenbaum's description of Akerman's work as "the discomfort of bodies in rooms"
-      - On Charlotte both sharing an apartment with her mother and sharing a studio space elsewhere: "Akerman characters simply distribute their personal needs over different places"
-      - "Living, for Akerman, in short, is just staying over, passing by, swapping or zoning spaces"
-        - I like how this captures not only that Akerman often focuses on transitory spaces (hotels, train stations, etc.) **but also that she treats spaces that are usually seen as stable as sites of flux and impermanence**
-        - This reflects the idea of "not feeling at home anywhere", which Charlotte says herself ("je ne me sens nulle part chez moi")
-      - The authors use Marc Augé's concept of **"non-places"**: "spaces that are primarily zones of transience and that do not have a special meaning for their users"
-        - This is from his book [*Non-Places: Introduction to an Anthropology of Supermodernity*](#non-places-introduction-to-an-anthropology-of-supermodernity).
-      - "In *Demain on déménage*, the characters do not really live on the sixth and seventh floors of the apartment block, they rather have created a transitory campsite, nestling between unpacked boxes in a tent constructed with blankets."
-      
-      #### Comedy of Moving
-
-      - Interestingly, the authors identify the shot of Charlotte smoking, flanked by two empty chairs, as a moment of comedy, where I think it's one of the most haunting images in the film: a figure flanked by absence, echoes of the Shoah.
-      - They note that many European words for furniture (e.g. *meubles*) "evoke the mobility of the way of life of the upper classes, moving from one castle to another taking their portable furnishings along with them."
-        - These words do indeed stem from the Latin *rēs mōbilis*: movable object
-        - They bring into this the shots of the grand piano suspended in midair that bookend the film
-        - "the grand piano is as restless as the humans [...] the piano's location in between places, types of usage, and states of aliveness" 
-
-      #### Comedy of Cleaning
-
-      - "Even in the new places Charlotte and Catherine consider moving to, objects and places are haunted by the tangible presence of the past"
-        - Postmemory reference
-      - "the motif of the empty fridge is connected to the theme of cleanliness that runs through the film"
-        - They don't mention this, but I imagine it's also connected to Akerman's installation *To Walk Beside One's Shoelaces in an Empty Fridge*, which also involves Akerman's grandmother's diary
-      - **"the characters' inability to find a home not only connects to the themes of migration and exile, but also to the sanitization of the past"**
-      - "The centrality of bathing and cleaning in *Demain on déménage* , then, displays the comic, yet painfully vain attempts to wipe out the dirt traces of the past"
-        - Much like how **attempting to hoover the apartment or cook dinner are simple domestic tasks that become haunted by the Holocaust through the smoke**
-
-      #### Triple Return to Origins
-
-      - "**Fundamentally, all Akerman films are battles with time**, told in narratives that are not fluent or logical, but episodic and fragmentary, filled with blanks and repeats."
+      - TODO
 
   - title: Diaries, Thresholds and Gazes as Anamnesis in Chantal Akerman's Cinema
     author: Anat Zanger
@@ -458,6 +414,38 @@ bibliography:
     pages: 77-89
     tags:
       - Chantal Akerman
+      - Shoah
+      - postmemory
+    films: 
+      - Tomorrow We Move
+      - D'Est
+    notes: |
+      #### Introduction
+
+      - "Critics and scholars have identified Akerman's film *D'Est* and the subsequent installation *D'Est: au bord de la fiction* as her first works to be understood in the context of the Holocaust.
+        - This is an absurd claim to me, I think almost all of her films find some way to be about the Holocaust.
+      - "I argue, however, that Akerman's involvement with Holocaust memory began in an earlier work --- her 1982 documentary *Dis-moi*."
+        - That's certainly more convincing, but I think you can argue it's explicitly present in *Les Rendez-vous d'Anna* and obliquely present in even her earlier works, like in how the rootless, transitory spaces of *Hotel Monterey* evoke a sense of post-Holocaust displacement
+      - **"The presence of Holocaust traces in this early film attests to the centrality of the Holocaust and post-memory in Akerman's work."**
+        - Explicit postmemory reference, let's goooooooo
+        - This is a term from Marianne Hirsch, referring to the transmission of traumatic memories from one generation to the next, and I think one of the key aspects of Akerman's work.
+      - Zanger situates Akerman's work alongside Resnais' *Night and Fog* and Lanzmann's *Shoah*, which respectively "visually articulate [...] through archival materials" and "[reject] the possibility to portray the 'unimaginable' [...] he uses instead numerous, diverse and even contradictory testimonies as 'micro histories'".
+        - She asserts that Akerman's films offer a third possibility: "they do not attempt to portray the past or to reveal the indexicality of it, but to allow traces of the past to be present as a 'secret' from one generation to another."
+      - She suggests that Akerman creates "an alternative means of telling history: an *anamnesis*."
+        - Anamnesis is a very overloaded term, with uses in philosophy, theology, and medicine, with different meanings and nuances
+        - In this case, Zanger is using the version defined by Jean-François Lyotard across several of his works, including in [Anamnesis of the Visible](#anamnesis-of-the-visible).
+        - TODO
+
+      #### Thresholds
+
+      #### Objects and Remains of the Past
+
+      #### The Diary
+
+      #### Gazes
+
+      #### Anamnesis: Towards a Conclusion
+
   - title: Unknown Deaths in La Captive
     author: Emma Wilson
     in: afterlives

@@ -17,7 +17,8 @@
     "/(?:www\\.)?[a-zA-Z0-9-]+\\.[a-zA-Z]{2,}(?:/[^\\s\"']*)?/g",
     "/\\b[hH]m+\\b/g",
     "/\\b[sS]o+\\b/g",
-    "/\\b[wW]a+y\\b/g"
+    "/\\b[wW]a+y\\b/g",
+    "/\\b[g]o+\\b/g"
   ],
   "ignorePaths": [
     "node_modules",
