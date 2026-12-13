@@ -59,6 +59,7 @@ to_read_list:
     in: film-quarterly-70-1
     pages: 48-53
   - title: "Identity Slips: The Autobiographical Register in the Work of Chantal Akerman"
+    slug: identity-slips
     author: Alisa Lebow
     in: film-quarterly-70-1
     pages: 54-60
@@ -203,3 +204,15 @@ to_read_list:
     author: Elizabeth Freeman
     publisher: Duke University Press
     year: 2010
+  - title: "Phenomenology and the Future of Film: Rethinking Subjectivity Beyond French Cinema"
+    author: Jenny Chamarette
+    year: 2012
+    publisher: Palgrave Macmillan
+  - title: "The Radical Politics of Possibility: Towards a Queer Existential Phenomenology Through Chantal Akerman's Je tu il elle"
+    author: Ros Murray
+    slug: the-radical-politics-of-possibility
+    in:
+      title: Feral Feminisms
+      issue: 5
+      year: 2016
+    pages: 44-56
