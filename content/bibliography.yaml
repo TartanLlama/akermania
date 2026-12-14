@@ -406,7 +406,7 @@ bibliography:
       - memory
       - postmemory
     notes: |
-      - TODO
+      - 
 
   - title: Diaries, Thresholds and Gazes as Anamnesis in Chantal Akerman's Cinema
     author: Anat Zanger
@@ -491,6 +491,17 @@ bibliography:
     ref: identity-memory
     tags:
       - Chantal Akerman
+    notes: |
+      - Chapters
+        - [Personal pronouncements in I...You...He...She and Portrait of a Young Girl at the End of the 60s in Brussels](#personal-pronouncements)
+        - [The feminine side of New York: travelogue, autobiography and architecture in News from Home](#the-feminine-side-of-new-york)
+        - [Echo and voice in Meetings with Anna](#echo-and-voice-in-meetings-with-anna)
+        - [All Night Long: the ambivalent text of 'Belgianicity'](#all-night-long)
+        - [Invented memories](#invented-memories)
+        - [Night and Day: a Parisian fairy tale](#night-and-day)
+        - [The mechanics of the performative body in The Eighties](#the-mechanics-of-the-performative-body-in-the-eighties)
+        - [Girl talk: Portrait of a Young Girl at the End of the 60s in Brussels](#girl-talk)
+        - [Bordering on fiction: Chantal Akerman's From the East](#bordering-on-fiction)
   - title: The Eyes of the Fourth Person Singular
     author: Joff Bradley
     in:
@@ -601,6 +612,7 @@ bibliography:
     notes_file: content/notes/notes-on-cinematography.md
   - title: Personal pronouncements in I...You...He...She and Portrait of a Young Girl at the End of the 60s in Brussels
     author: Maureen Turim
+    slug: personal-pronouncements
     in: identity-memory
     pages: 9-26
     tags:

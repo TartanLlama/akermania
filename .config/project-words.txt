@@ -16,6 +16,7 @@ Astruc
 Augé
 Bashevis
 Béghin
+Belgianicity
 Bergotte
 Bertolt
 Beudet
@@ -149,6 +150,7 @@ Verdurins
 verfremdungseffekt
 Verité
 Vertov
+Vincendeau
 Vitti
 Watelet
 Watelot

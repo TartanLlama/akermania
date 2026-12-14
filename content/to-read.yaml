@@ -219,4 +219,159 @@ to_read_list:
   - title: "Non-Places: Introduction to an Anthropology of Supermodernity"
     author: Marc Augé
     publisher: Verso
-    year: 1995
+    year: 1995  
+  - title: "Echo and voice in Meetings with Anna"
+    slug: echo-and-voice-in-meetings-with-anna
+    author: Ivone Margulies
+    in: identity-memory
+    pages: 59-76
+  - title: "All Night Long: the ambivalent text of 'Belgianicity'"
+    slug: all-night-long
+    author: Catherine Fowler
+    in: identity-memory
+    pages: 77-93
+  - title: "Invented memories"
+    slug: invented-memories
+    author: Janet Bergstrom
+    in: identity-memory
+    pages: 94-116
+  - title: "Night and Day: a Parisian fairy tale"
+    slug: night-and-day
+    author: Ginette Vincendeau
+    in: identity-memory
+    pages: 117-131
+  - title: "The mechanics of the performative body in The Eighties"
+    slug: the-mechanics-of-the-performative-body-in-the-eighties
+    author: Gwendolyn Audrey Foster
+    in: identity-memory
+    pages: 132-149
+  - title: "Girl talk: Portrait of a Young Girl at the End of the 60s in Brussels"
+    slug: girl-talk
+    author: Judith Mayne
+    in: identity-memory
+    pages: 150-161
+  - title: "Bordering on fiction: Chantal Akerman's From the East"
+    slug: bordering-on-fiction
+    author: Kristine Butler
+    in: identity-memory
+    pages: 162-178
+  - title: "Chantal Akerman"
+    author: Marian Schmid
+    year: 2010
+    publisher: Manchester University Press
+    slug: chantal-akerman-marian-schmid
+  - title: Illuminations
+    author: Walter Benjamin
+    year: 1999
+    publisher: Pimlico
+    slug: illuminations-walter-benjamin
+  - title: Travelling
+    year: 2024
+    publisher: Bozar
+    slug: travelling-bozar
+    ref: travelling-bozar
+    notes: |
+      - Chapters
+        - [Travelling](#travelling-introduction)
+        - [News from Chantal: The Maternal Territory and the Novelistic Landscape](#news-from-chantal)
+        - ['My name is Jan and I play the role of Sylvain in Chantal's film, called Jeanne Dielman'](#my-name-is-jan)
+        - [Trying to Dismantle the Home with the Tools of the Trade](#trying-to-dismantle-the-home)
+        - [Phantom Gestures](#phantom-gestures)
+        - [inside 'i, you, he, she'](#inside-i-you-he-she)
+        - [Chantal and the Cello](#chantal-and-the-cello)
+        - [The River](#the-river)
+        - [The Golden Fleece --- Summer 2023](#the-golden-fleece-summer-2023)
+        - [Resonances](#resonances)
+        - [From the East: Space as Question, Time as Border](#from-the-east-space-as-question-time-as-border)
+        - [Of Place and Performance](#of-place-and-performance)
+        - [Traces](#traces-wang-bing)
+        - [Dear Chantal](#dear-chantal)
+        - ["Don't worry. Whatever you do, don't worry. Everything will be fine."](#dont-worry-whatever-you-do)
+        - [Subjective Filmo-biography](#subjective-filmo-biography)
+  
+  - title: Travelling
+    authors:
+      - Céline Brouwez
+      - Marta Ponsa
+      - Laurence Rassel
+      - Alberta Sessa
+    in: travelling-bozar
+    pages: 9-16
+    slug: travelling-introduction
+  - title: "News from Chantal: The Maternal Territory and the Novelistic Landscape"
+    slug: news-from-chantal
+    author: Jacqueline Aubenas
+    in: travelling-bozar
+    pages: 17-22
+  - title: "'My name is Jan and I play the role of Sylvain in Chantal's film, called Jeanne Dielman'"
+    slug: my-name-is-jan
+    in: travelling-bozar
+    pages: 23-34
+  - title: "Trying to Dismantle the Home with the Tools of the Trade"
+    author: Verónica Gago
+    slug: trying-to-dismantle-the-home
+    in: travelling-bozar
+    pages: 35-42
+  - title: Phantom Gestures
+    author: Latifa Laâbissi
+    slug: phantom-gestures
+    in: travelling-bozar
+    pages: 43-48
+  - title: "inside 'i, you, he, she'"
+    author: Eileen Myles
+    slug: inside-i-you-he-she
+    in: travelling-bozar
+    pages: 49-68
+  - title: "Chantal and the Cello"
+    author: Sonia Wieder-Atherton
+    slug: chantal-and-the-cello
+    in: travelling-bozar
+    pages: 69-82
+  - title: "The River"
+    author: Luc Benhamou
+    slug: the-river
+    in: travelling-bozar
+    pages: 83-100
+  - title: "The Golden Fleece --- Summer 2023"
+    author: Christophe Honoré
+    slug: the-golden-fleece-summer-2023
+    in: travelling-bozar
+    pages: 101-108
+  - title: Resonances
+    author: Claire Atherton
+    slug: resonances
+    in: travelling-bozar
+    pages: 109-122
+  - title: "From the East: Space as Question, Time as Border"
+    author: Sylvie Lindeperg
+    slug: from-the-east-space-as-question-time-as-border
+    in: travelling-bozar
+    pages: 123-132
+  - title: Of Place and Performance
+    author: Sharon Lockhart
+    slug: of-place-and-performance
+    in: travelling-bozar
+    pages: 133-142
+  - title: "Traces"
+    author: Wang Bing
+    slug: traces-wang-bing
+    in: travelling-bozar
+    pages: 143-148
+  - title: "Dear Chantal"
+    author: Nicolás Pereda
+    slug: dear-chantal
+    in: travelling-bozar
+    pages: 149-158
+  - title: "'Don't worry. Whatever you do, don't worry. Everything will be fine.'"
+    author: Marilyn Watelet
+    slug: dont-worry-whatever-you-do
+    in: travelling-bozar
+    pages: 159-162
+  - title: "Subjective Filmo-biography"
+    authors: 
+      - Marilyn Watelet
+      - Jacqueline Aubenas
+    slug: subjective-filmo-biography
+    in: travelling-bozar
+    pages: 163-192
+  
