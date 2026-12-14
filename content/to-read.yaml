@@ -86,7 +86,7 @@ to_read_list:
         - [The Loudness of the World: Listening to What Is Out There: Sound Strategies in Akerman’s Fiction and Documentary Films](#the-loudness-of-the-world-listening-to-what-is-out-there-sound-strategies-in-akermans-fiction-and-documentary-films)
         - [A Last Conversation with Chantal Akerman](#a-last-conversation-with-chantal-akerman)
         - [I Didn’t See Time Go By](#i-didnt-see-time-go-by)
-        - [Dear Chantal](#dear-chantal)
+        - [Dear Chantal](#dear-chantal-rainer)
         - [In Memoriam—Chantal Akerman: La Passion de L’Intime / An Intimate Passion](#in-memoriam-chantal-akerman-la-passion-de-lintime-an-intimate-passion)
         - [With Chantal](#with-chantal)
   - title: "Tribute to Chantal Akerman by Claire Atherton"
@@ -130,6 +130,7 @@ to_read_list:
     in: senses-of-cinema-77
     url: "http://sensesofcinema.com/2015/chantal-akerman/vivianostrovsky-tribute/"
   - title: "Dear Chantal"
+    slug: dear-chantal-rainer
     author: Yvonne Rainer
     in: senses-of-cinema-77
     url: "http://sensesofcinema.com/2015/chantal-akerman/dear-chantal/"
@@ -285,7 +286,7 @@ to_read_list:
         - [From the East: Space as Question, Time as Border](#from-the-east-space-as-question-time-as-border)
         - [Of Place and Performance](#of-place-and-performance)
         - [Traces](#traces-wang-bing)
-        - [Dear Chantal](#dear-chantal)
+        - [Dear Chantal](#dear-chantal-pereda)
         - ["Don't worry. Whatever you do, don't worry. Everything will be fine."](#dont-worry-whatever-you-do)
         - [Subjective Filmo-biography](#subjective-filmo-biography)
   
@@ -359,7 +360,7 @@ to_read_list:
     pages: 143-148
   - title: "Dear Chantal"
     author: Nicolás Pereda
-    slug: dear-chantal
+    slug: dear-chantal-pereda
     in: travelling-bozar
     pages: 149-158
   - title: "'Don't worry. Whatever you do, don't worry. Everything will be fine.'"

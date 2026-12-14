@@ -17,6 +17,7 @@ Augé
 Bashevis
 Béghin
 Belgianicity
+Benhamou
 Bergotte
 Bertolt
 Beudet
@@ -27,7 +28,10 @@ Blanchot
 Bonnaud
 Borromean
 Boyang
+Bozar
+bozar
 Brenez
+Brouwez
 Calum
 carnophilic
 Certeau
@@ -39,11 +43,11 @@ Chrysanthi
 Così
 Cottard
 Crary
-D'Haeyere
 daughterhood
 Deren
 deserto
 destinerrance
+D'Haeyere
 Dielman
 Doan
 Doane
@@ -57,6 +61,7 @@ ffrench
 Filmlinc
 Flitterman
 Fyodor
+Gago
 gesturality
 Gilerman
 Giuliana
@@ -78,10 +83,12 @@ Knokke
 Kracauer
 Kristeva
 Kurys
+Laâbissi
 Lachaise
 Lanzmann's
 Lebow
 Legrandin
+Lindeperg
 litigatio
 Luchino
 Mangolte
@@ -99,6 +106,7 @@ Mumsie
 Muybridge's
 Narboni
 naturality
+Nicolás
 Nigianni
 nonrelation
 Novakovic
@@ -106,12 +114,15 @@ nurturance
 ostensively
 Ottinger
 pathologising
+Pereda
 poesis
+Ponsa
 postmemorial
 postmemory
 poubellication
 Rabinowitz
 Rapold
+Rassel
 Raúl
 reconceived
 Rennebohm
@@ -123,6 +134,7 @@ rosso
 Sacher
 Schlöndorff
 Schmid
+Sessa
 Seyrig
 shama
 Shaviro
@@ -149,6 +161,7 @@ uncommunicating
 Verdurins
 verfremdungseffekt
 Verité
+Verónica
 Vertov
 Vincendeau
 Vitti
